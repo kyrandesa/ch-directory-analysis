@@ -95926,7 +95926,7 @@
 10244218;Summerweid;6063 Stalden (Sarnen);1407;Sarnen;OW;Area;real;false;23.07.2024;2657879.305;1191832.726;;
 10061435;Turren;6063 Stalden (Sarnen);1407;Sarnen;OW;Area;real;false;23.07.2024;2656433.251;1191410.864;;
 10156062;Weid;4495 Zeglingen;2868;Zeglingen;BL;Area;real;true;23.07.2024;2637696.288;1252069.058;;
-10264638;Corticiasca;6958 Corticiasca;5192;Lugano;TI;Area;real;false;04.12.2026;2722667.624;1105662.504;;
+10264638;Corticiasca;6958 Corticiasca;5192;Lugano;TI;Area;real;false;05.12.2026;2722667.649;1105662.543;;
 10104942;Rue du Pré-Salomon;1242 Satigny;6638;Satigny;GE;Street;real;true;27.07.2026;2493846.72;1117011.491;;
 10049102;Chemin du Chasselas;1246 Corsier GE;6619;Corsier (GE);GE;Street;real;true;23.07.2024;2505774.588;1124091.992;;
 10115959;Chemin de Paris;1233 Bernex;6607;Bernex;GE;Street;real;true;23.07.2024;2494072.552;1114999.282;;
@@ -97606,6 +97606,7 @@
 10222364;Chemin du Petit-Bouchet;1202 Genève;6621;Genève;GE;Street;real;true;31.08.2026;2498302.239;1119185.165;;
 10105163;Chemin des Tanquons;1237 Avully;6603;Avully;GE;Street;real;true;23.07.2024;2490101.625;1113811.365;;
 10101432;Rue Rodolphe-TOEPFFER;1206 Genève;6621;Genève;GE;Street;real;true;23.07.2024;2500808.742;1117164.961;;
+10235336;Parc Surville;1213 Petit-Lancy;6628;Lancy;GE;Street;real;true;05.12.2026;2498665.422;1116466.038;;
 10046924;Chemin de la Planche-d'Aire;1212 Grand-Lancy;6631;Onex;GE;Street;real;true;23.07.2024;2497083.545;1114828.255;;
 10133721;Rue De-CHATEAUBRIAND;1202 Genève;6621;Genève;GE;Street;real;true;29.07.2024;2500628.455;1119151.203;;
 10101302;Chemin de la Fruitière;1239 Collex;6615;Collex-Bossy;GE;Street;real;true;23.07.2024;2498547.764;1125292.017;;
@@ -130257,12 +130258,12 @@
 10264526;Rue Pauline-Buisson;1400 Yverdon-les-Bains;5938;Yverdon-les-Bains;VD;Street;planned;true;15.10.2026;2539319.349;1181439.956;;
 10264570;Bruggwäg;7075 Churwalden;3911;Churwalden;GR;Street;real;true;10.10.2026;2760748.739;1182808.499;;
 10264605;Rue Edouard-Verdan;1442 Montagny-près-Yverdon;5922;Montagny-près-Yverdon;VD;Street;real;true;20.11.2026;2537812.035;1182246.75;;
-10264632;Siwibachweg;3922 Eisten;6282;Eisten;VS;Street;real;true;03.12.2026;2636382.75;1114552.2;;
-10264633;Schopfineweg;3922 Eisten;6282;Eisten;VS;Street;real;true;03.12.2026;2637399;1114620.805;;
+10264632;Siwibachweg;3922 Eisten;6282;Eisten;VS;Street;real;true;05.12.2026;2636382.75;1114552.15;;
+10264633;Schopfineweg;3922 Eisten;6282;Eisten;VS;Street;real;true;05.12.2026;2637399;1114620.855;;
 10264635;Mattwaldweg;3922 Eisten;6282;Eisten;VS;Street;real;true;03.12.2026;2637490.101;1115028.404;;
-10264634;Geitiweg;3922 Eisten;6282;Eisten;VS;Street;real;true;03.12.2026;2637518.251;1114799.849;;
-10264636;Schwarzwaldweg;3922 Eisten;6282;Eisten;VS;Street;real;true;03.12.2026;2636420.25;1116407.85;;
-10264637;Tirbjaweg;3922 Eisten;6282;Eisten;VS;Street;real;true;03.12.2026;2634722.253;1115612.576;;
+10264634;Geitiweg;3922 Eisten;6282;Eisten;VS;Street;real;true;05.12.2026;2637518.251;1114799.899;;
+10264636;Schwarzwaldweg;3922 Eisten;6282;Eisten;VS;Street;real;true;05.12.2026;2636420.25;1116407.9;;
+10264637;Tirbjaweg;3922 Eisten;6282;Eisten;VS;Street;real;true;05.12.2026;2634722.253;1115612.626;;
 10264587;Am Birsigbogen;4051 Basel;2701;Basel;BS;Street;real;true;18.11.2026;2611286.818;1266812.046;;
 10264585;Milchsuppeweg;4055 Basel;2701;Basel;BS;Street;real;true;18.11.2026;2609325.387;1268778.573;;
 10215026;Jetée d'Osches;1006 Lausanne;5586;Lausanne;VD;Street;real;false;27.08.2026;2537622.606;1150784.252;;
@@ -130275,7 +130276,7 @@
 10215012;Pont Chauderon;1003 Lausanne;5586;Lausanne;VD;Street;real;false;27.08.2026;2537488.283;1152667.372;;
 10215030;Capitainerie;1007 Lausanne;5586;Lausanne;VD;Street;real;false;27.08.2026;2537271.634;1151011.691;;
 10264559;Teufelbach;4246 Wahlen b. Laufen;2792;Wahlen;BL;Street;real;true;09.10.2026;2606100.38;1249463.781;;
-10264592;Promenade Anya-BERGER;1217 Meyrin;6630;Meyrin;GE;Street;real;true;05.11.2026;2495313.4;1120882.95;;
+10264592;Promenade Anya-BERGER;1217 Meyrin;6630;Meyrin;GE;Street;real;true;05.12.2026;2495309.341;1120869.564;;
 10264590;Chemin Louise-LAFENDEL;1206 Genève, 1208 Genève;6621;Genève;GE;Street;real;true;18.11.2026;2501956.149;1116487.616;;
 10264589;Chemin Fossaz;1242 Satigny, 1281 Russin;6637;Russin;GE;Street;real;true;18.11.2026;2489361.429;1118465.056;;
 10264606;Jovanovitsweg;9000 St. Gallen;3203;St. Gallen;SG;Street;real;true;21.11.2026;2746698.447;1255148.266;;
@@ -164767,6 +164768,7 @@
 10226855;Gasenzerrietweg;9473 Gams;3272;Gams;SG;Street;real;true;22.08.2026;2752939.502;1231204.664;;
 10229710;Chupferhammerstrasse;9601 Lütisburg Station;3394;Mosnang;SG;Street;real;true;22.08.2026;2722753.742;1250090.406;;
 10174273;Gallenwerchweg;8886 Mädris-Vermol;3293;Mels;SG;Street;real;true;22.08.2026;2747015.567;1210471.605;;
+10264008;Chemin des Crécerelles;1252 Meinier;6629;Meinier;GE;Street;real;true;05.12.2026;2505888.135;1122385.664;;
 10234848;Fabrikweg;9622 Krinau;3379;Wattwil;SG;Street;real;true;22.08.2026;2722410.558;1242301.449;;
 10232210;Rünggelstrasse;9655 Stein SG;3360;Nesslau;SG;Street;real;true;22.08.2026;2735598.173;1229100.448;;
 10226373;Gwadtweg;8735 St. Gallenkappel;3342;Eschenbach (SG);SG;Street;real;true;22.08.2026;2715413.633;1233689.092;;
@@ -172019,7 +172021,7 @@
 10255804;Les Charbonnières;1669 Neirivue;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2568830.266;1153039.343;;
 10254221;Ober Vorsass;1716 Schwarzsee;2299;Plaffeien;FR;Area;real;true;12.11.2025;2586864.185;1168904.423;;
 10252763;Chemin du Creux-Blanc;1617 Tatroz;2321;Attalens;FR;Area;real;true;11.06.2025;2556084.796;1154400.941;;
-10068228;Les Gottes;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2580157.227;1165629.747;;
+10068228;Les Gottes;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2580117;1165596;;
 10157469;Côtes-à-Bugnon;1663 Pringy;2135;Gruyères;FR;Area;real;true;12.11.2025;2570946.674;1158291.046;;
 10253040;Au Pèrê;1625 Maules;2152;Sâles;FR;Area;real;true;12.11.2025;2566348.354;1164848.145;;
 10253983;Les Planches;1635 La Tour-de-Trême;2125;Bulle;FR;Area;real;true;12.11.2025;2569754.223;1161236.37;;
@@ -172109,7 +172111,7 @@
 10253182;Hellgraben;1634 La Roche FR;2149;La Roche;FR;Area;real;true;11.06.2025;2578668.032;1172936.535;;
 10255808;La Brâ;1669 Lessoc;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2571570.386;1148835.777;;
 10254204;Tägelmoos;1718 Rechthalten;2301;Rechthalten;FR;Area;real;true;22.09.2025;2586920;1179042;;
-10256191;Pra Riondet;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2579592.775;1164819.574;;
+10256191;Pra Riondet;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2579409;1164717;;
 10255798;Petit Chabloz;1669 Lessoc;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2571583.213;1150164.182;;
 10253615;Moosboden;1654 Cerniat FR;2163;Val-de-Charmey;FR;Area;real;true;18.05.2026;2584449;1171371;;
 10252820;Chablets Dessous;1666 Grandvillard;2134;Grandvillard;FR;Area;real;true;06.12.2025;2573849;1153616;;
@@ -172125,7 +172127,7 @@
 10026354;Chamanna Tuoi;7545 Guarda;3762;Scuol;GR;Area;real;false;23.07.2024;2805490;1190148;;
 10249584;Place de la Gare;1618 Châtel-St-Denis;2325;Châtel-Saint-Denis;FR;Place;real;true;11.06.2025;2558392.044;1153062.39;;
 10255894;Saugerua;1669 Lessoc;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2572416.391;1149645.146;;
-10256130;Fréjima Dèvan;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583555.993;1156421.731;;
+10256130;Fréjima Dèvan;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583539;1156338;;
 10252911;Grosse Gîte;1623 Semsales;2336;Semsales;FR;Area;real;true;23.07.2024;2562411;1160184;;
 10253225;Les Ciernes;1689 Le Châtelard-près-Romont;2067;Le Châtelard;FR;Area;real;true;12.11.2025;2566799.213;1169093.609;;
 10252713;Pré de la Joux-du-Milieu;1635 La Tour-de-Trême;2125;Bulle;FR;Area;real;true;12.11.2025;2569307.927;1160311.132;;
@@ -172241,7 +172243,7 @@
 10019943;Hohe Zelg;3185 Schmitten FR;2305;Schmitten (FR);FR;Area;real;true;22.11.2025;2584259;1187018;;
 10056133;Strittacker;3186 Düdingen;2293;Düdingen;FR;Area;real;true;22.11.2025;2583075;1190457;;
 10068158;Devant Torny;1748 Torny-le-Grand;2115;Torny;FR;Street;real;true;13.11.2025;2563909;1179908;;
-10256095;Combi;1716 Schwarzsee;2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2586052.599;1164187.534;;
+10256095;Combi;1716 Schwarzsee;2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2585959;1164414;;
 10255810;Petite Chia;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2569857.923;1147522.034;;
 10253523;Creux-de-Praz;1786 Sugiez;2284;Mont-Vully;FR;Area;real;true;12.11.2025;2573878.064;1200778.828;;
 10252097;La Rochetta;1484 Aumont;2050;Les Montets;FR;Area;real;true;01.07.2025;2554844;1184305;;
@@ -172387,13 +172389,13 @@
 10258107;Gross Tosse;1656 Im Fang;2138;Jaun;FR;Area;real;true;11.06.2025;2582346.126;1160326.774;;
 10114953;Staad;3186 Düdingen;2293;Düdingen;FR;Area;real;true;22.11.2025;2578229;1188468;;
 10253332;Gros Pas;1666 Grandvillard;2134;Grandvillard;FR;Area;real;true;06.12.2025;2573970;1152688;;
-10256119;Gros Ganet;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581582.851;1163066.588;;
+10256119;Gros Ganet;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581720;1163230;;
 10207210;Gantrischli;1738 Sangernboden;2299;Plaffeien;FR;Area;real;true;12.11.2025;2593152.82;1169321.561;;
 10072495;Knäl;3182 Ueberstorf;2308;Ueberstorf;FR;Area;real;true;22.11.2025;2592084;1190523;;
 10253956;Petit Vela;1634 La Roche FR;2149;La Roche;FR;Area;real;true;11.06.2025;2579104.997;1170344.836;;
-10256157;Plan Paccot;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583358.637;1164980.282;;
+10256157;Plan Paccot;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583318;1165014;;
 10252058;Semorau;1541 Bussy FR;2054;Estavayer;FR;Area;real;true;11.06.2025;2559321.704;1187317.359;;
-10256173;Chaux du Vent Devant;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581950.425;1165308.806;;
+10256173;Chaux du Vent Devant;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582019;1165164;;
 10253600;Les Machurées;1786 Sugiez;2284;Mont-Vully;FR;Area;real;true;12.11.2025;2574931.441;1201298.679;;
 10122421;La Gottala;1669 Les Sciernes-d'Albeuve;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2569723.566;1149590.177;;
 10253522;Le Tey;1666 Grandvillard;2134;Grandvillard;FR;Area;real;true;11.06.2025;2574151.905;1153070.432;;
@@ -172493,7 +172495,7 @@
 10253061;Leiteborcard;1665 Estavannens;2162;Bas-Intyamon;FR;Area;real;true;12.11.2025;2575852.296;1157750.13;;
 10255830;La Cerniaula;1669 Les Sciernes-d'Albeuve;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2569360.33;1150381.883;;
 10024117;Les Troncs;1628 Vuadens;2160;Vuadens;FR;Area;real;true;14.11.2025;2565314;1162390;;
-10253716;La Campagne;1742 Autigny;2173;Autigny;FR;Area;real;true;12.11.2025;2567823;1177741;;
+10253716;La Campagne;1742 Autigny;2173;Autigny;FR;Area;real;true;12.11.2025;2567825.051;1177819.833;;
 10050597;Jordanna des Joncs;1619 Les Paccots;2325;Châtel-Saint-Denis;FR;Area;real;true;12.11.2025;2561990;1151189;;
 10253202;Prâ Puri;1684 Mézières FR;2087;Mézières (FR);FR;Area;real;true;11.06.2025;2560140.169;1169299.649;;
 10255875;Combe à la Loge;1669 Les Sciernes-d'Albeuve;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2568707.694;1149530.669;;
@@ -172556,7 +172558,7 @@
 10158451;Vordere Stalden;1716 Schwarzsee;2138;Jaun;FR;Area;real;true;01.07.2025;2588614;1168516;;
 10172106;Bösingerhubel;1654 Cerniat FR;2163;Val-de-Charmey;FR;Area;real;true;18.05.2026;2583795;1171352;;
 10253808;La Poferda;1634 La Roche FR;2149;La Roche;FR;Area;real;true;12.11.2025;2582246.827;1171811.282;;
-10256187;L'Hépetauda Dessous;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581112.777;1161198.233;;
+10256187;L'Hépetauda Dessous;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581266;1161252;;
 10253744;Les Esserpis;1652 Villarbeney;2123;Botterens;FR;Area;real;true;11.06.2025;2575029.232;1164632.1;;
 10253269;Le Petit Creux;1724 Montévraz;2220;Le Mouret;FR;Area;real;true;30.06.2025;2580864;1172851;;
 10158588;Gurli;1716 Plaffeien;2299;Plaffeien;FR;Area;real;true;12.11.2025;2588509.76;1173210.447;;
@@ -172593,7 +172595,7 @@
 10250575;Unner der Flüo;3947 Ergisch;6104;Ergisch;VS;Area;real;true;11.06.2025;2620939.513;1126885.149;;
 10085319;Fülbärg;3984 Fieschertal;6058;Fieschertal;VS;Area;real;false;04.12.2024;2647176;1150087;;
 10046679;Riffelberg;3920 Zermatt;6300;Zermatt;VS;Street;real;false;23.07.2024;2624145;1093926;;
-10261043;Les Marindes;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2578779.33;1153976.91;;
+10261043;Les Marindes;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2578779.333;1153976.911;;
 10255916;Soréblia;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2567506.523;1148205.046;;
 10022610;Derrey Beauté;1724 Bonnefontaine;2220;Le Mouret;FR;Area;real;true;30.06.2025;2582728.443;1175687.405;;
 10253209;Côte à Rami;1618 Châtel-St-Denis;2325;Châtel-Saint-Denis;FR;Area;real;true;12.11.2025;2561833.55;1154677.669;;
@@ -172701,14 +172703,14 @@
 10252000;Pré-du-Château;1470 Estavayer-le-Lac;2054;Estavayer;FR;Area;real;true;11.06.2025;2555108.241;1189122.14;;
 10253205;Les Esserts Derrey;1782 La Corbaz;2235;La Sonnaz;FR;Area;real;true;12.11.2025;2575782.643;1188152.94;;
 10255759;Le Plan Carré;1669 Neirivue;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2568604.893;1153791.502;;
-10256105;Grattavache Dessus;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2584655.316;1166453.494;;
+10256105;Grattavache Dessus;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2584538;1166432;;
 10091657;Undere Chlöwena;1737 Plasselb;2300;Plasselb;FR;Area;real;true;12.11.2025;2586077.354;1172508.906;;
 10253261;Les Arquinces;1636 Broc;2124;Broc;FR;Area;real;true;12.11.2025;2575636;1161066;;
 10255904;Les Recards;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2569857.922;1148908.43;;
 10241306;Hölzli;3186 Düdingen;2293;Düdingen;FR;Area;real;true;22.11.2025;2583490;1188597;;
 10252126;Biberenbach;3210 Kerzers;2276;Ried bei Kerzers;FR;Area;real;true;13.11.2025;2581383;1201159;;
 10251879;Grossmoos;3285 Galmiz;2275;Murten;FR;Area;real;true;12.11.2025;2578362.666;1203036.801;;
-10256174;L'Arpille;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2584437.928;1163145.826;;
+10256174;L'Arpille;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2584406;1163146;;
 10255845;La Cuvigne Derrey;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2567631.931;1146710.336;;
 10255819;Les Dovales;1669 Neirivue;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2570400.802;1153826.284;;
 10253116;La Brillaz;1756 Lovens;2234;La Brillaz;FR;Area;real;true;12.11.2025;2567176.858;1180188.503;;
@@ -172758,7 +172760,7 @@
 10253871;L'Epinette;1634 La Roche FR;2149;La Roche;FR;Area;real;true;11.06.2025;2579119.11;1173318.882;;
 10253365;Aux Cloisons;1623 Semsales;2336;Semsales;FR;Area;real;true;12.11.2025;2561643.48;1156612.243;;
 10253268;Les Plains;1636 Broc;2124;Broc;FR;Area;real;true;12.11.2025;2575152;1160751;;
-10256147;Jaquetta Dessus;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583416.184;1162573.631;;
+10256147;Jaquetta Dessus;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583345;1162541;;
 10255914;Les Sauges;1669 Lessoc;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2572844.853;1149307.102;;
 10253330;Bois de Boulogne;1680 Romont FR;2096;Romont (FR);FR;Area;real;true;11.06.2025;2559422.612;1173443.113;;
 10252123;La Combetta;1721 Cournillens;2272;Misery-Courtion;FR;Area;real;true;11.06.2025;2574304.104;1189017.182;;
@@ -172796,7 +172798,7 @@
 10253431;Filistorfena;1654 Cerniat FR;2163;Val-de-Charmey;FR;Area;real;true;06.12.2025;2581318;1169583;;
 10122264;Friseneit;3185 Schmitten FR;2295;Bösingen;FR;Area;real;true;22.11.2025;2584988;1190694;;
 10252141;Terreaux;1774 Montagny-les-Monts;2029;Montagny (FR);FR;Area;real;true;12.11.2025;2565620.874;1184469.962;;
-10204751;Chaux du Vent Derrière;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582090.736;1164966.57;;
+10204751;Chaux du Vent Derrière;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581956;1164769;;
 10261022;Im untern Fang;1656 Jaun;2138;Jaun;FR;Area;real;true;01.07.2025;2588770;1161671;;
 10085043;Chrüzzelg;3182 Ueberstorf;2308;Ueberstorf;FR;Area;real;true;22.11.2025;2590114;1190773;;
 10254207;Salzmatt;1716 Schwarzsee, 1738 Sangernboden;2299;Plaffeien;FR;Area;real;true;11.06.2025;2590428.325;1167517.704;;
@@ -172812,7 +172814,7 @@
 10251981;Prâ Monsieu;1486 Vuissens;2054;Estavayer;FR;Area;real;true;12.11.2025;2547700;1175623;;
 10157474;Gros-Moléson;1663 Moléson-sur-Gruyères;2135;Gruyères;FR;Area;real;true;12.11.2025;2568504.451;1154870.778;;
 10253854;Litemard;1665 Estavannens;2162;Bas-Intyamon;FR;Area;real;true;12.11.2025;2577168.661;1159184.443;;
-10018353;Les Rots;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2580697.968;1165781.209;;
+10018353;Les Rots;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2580838;1165832;;
 10098250;La Cua;1732 Arconciel;2238;Bois-d'Amont;FR;Area;real;true;11.06.2025;2574289.438;1178150.846;;
 10253797;Gîte de Joux;1636 Broc;2124;Broc;FR;Area;real;true;12.11.2025;2577258;1161620;;
 10251882;Les Esserts Particuliers;1486 Vuissens;2054;Estavayer;FR;Area;real;true;12.11.2025;2547876;1175947;;
@@ -172829,7 +172831,7 @@
 10252205;Krümmi;3216 Ried b. Kerzers;2276;Ried bei Kerzers;FR;Area;real;true;11.06.2025;2578576.177;1203404.114;;
 10252191;Grossholz;3212 Gurmels;2262;Gurmels;FR;Area;real;true;12.11.2025;2580990;1192858;;
 10253862;Le Sapin;1634 La Roche FR;2149;La Roche;FR;Area;real;true;11.06.2025;2577685.881;1169525.1;;
-10256190;Les Raveires Dessus;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583217.108;1161849.661;;
+10256190;Les Raveires Dessus;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583189.562;1161872.029;;
 10212046;Gerbematte;3178 Bösingen;2295;Bösingen;FR;Area;real;true;11.06.2025;2585279.336;1194190.072;;
 10255884;La Gaula;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2569095.667;1148530.091;;
 10254422;Le Chaney;1688 Sommentier;2113;Vuisternens-devant-Romont;FR;Area;real;true;12.11.2025;2559172.736;1164579.303;;
@@ -173031,7 +173033,7 @@
 10023267;Fréty;1724 Le Mouret;2220;Le Mouret;FR;Area;real;true;30.06.2025;2581156.002;1177843.508;;
 10253149;Cierne du Grand Pra;1634 La Roche FR;2149;La Roche;FR;Area;real;true;11.06.2025;2577314.865;1169851.9;;
 10012745;Le Lanciau;1648 Hauteville;2137;Hauteville;FR;Area;real;true;11.06.2025;2575909.231;1168810.919;;
-10256146;La Générale;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2578859.789;1158213.146;;
+10256146;La Générale;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2578879;1158120;;
 10253314;Gros Liéry;1666 Grandvillard;2134;Grandvillard;FR;Area;real;true;11.06.2025;2575096.305;1150910.383;;
 10158593;Setzli;3285 Galmiz;2275;Murten;FR;Area;real;true;11.06.2025;2576567.278;1201133.856;;
 10253734;Le Pelleret;1652 Villarbeney;2123;Botterens;FR;Area;real;true;11.06.2025;2574535.175;1163989.411;;
@@ -173105,7 +173107,7 @@
 10253788;Les Rez;1665 Estavannens;2162;Bas-Intyamon;FR;Area;real;true;12.11.2025;2573692.736;1157342.362;;
 10253568;Les Eterpas;1654 Cerniat FR;2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2579402.288;1165378.157;;
 10253502;Le Chavuty;1665 Estavannens;2162;Bas-Intyamon;FR;Area;real;true;12.11.2025;2574900.777;1158578.811;;
-10256135;Férédetse;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583896.256;1163344.183;;
+10256135;Férédetse;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583809;1163282;;
 10255933;Le Marais;1669 Neirivue;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2567723.779;1153302.628;;
 10254426;Pré du Bois;1697 La Joux FR;2113;Vuisternens-devant-Romont;FR;Area;real;true;12.11.2025;2562256.887;1163415.338;;
 10253373;Belle Joux;1623 Semsales, 1630 Bulle;2336;Semsales;FR;Area;real;true;12.11.2025;2564269.482;1155747.225;;
@@ -173121,7 +173123,7 @@
 10254233;Neuhaus;1716 Oberschrot;2299;Plaffeien;FR;Area;real;true;20.05.2026;2585890;1177323;;
 10261061;Bentschenried;3185 Schmitten FR;2305;Schmitten (FR);FR;Area;real;true;13.11.2025;2585227;1189262;;
 10146938;Riggisalp;1716 Schwarzsee;2138;Jaun;FR;Area;real;true;01.07.2025;2589221;1167326;;
-10256123;Ossère Dessus;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583995.227;1162709.778;;
+10256123;Ossère Dessus;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583778;1162761;;
 10051377;Les Forny;1634 La Roche FR;2137;Hauteville;FR;Area;real;true;11.06.2025;2577034.408;1169651.36;;
 10253414;En Crausaz;1673 Gillarens;2097;Rue;FR;Area;real;true;12.11.2025;2553029;1159695;;
 10252115;Esserts de Montborget;1468 Cheyres;2055;Cheyres-Châbles;FR;Area;real;true;11.06.2025;2550302.313;1183293.657;;
@@ -173154,7 +173156,7 @@
 10253288;Praz Domingeo;1628 Vuadens;2160;Vuadens;FR;Area;real;true;11.06.2025;2565788.613;1162915.117;;
 10254122;Wuhrsmatta;1719 Brünisried;2292;Brünisried;FR;Area;real;true;09.09.2025;2587696;1178027;;
 10253898;La Cierne-des-Heures;1635 La Tour-de-Trême;2125;Bulle;FR;Area;real;true;12.11.2025;2568727.963;1159591.187;;
-10256158;Vieilles Ciernes;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2580967.563;1163171.794;;
+10256158;Vieilles Ciernes;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581041;1163181;;
 10255860;Plansaules;1669 Les Sciernes-d'Albeuve;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2569941.733;1149878.857;;
 10254283;Längmatte;3184 Wünnewil;2309;Wünnewil-Flamatt;FR;Area;real;true;12.11.2025;2587823;1192872;;
 10255826;La Cernia des Polys;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2567934.559;1148030.993;;
@@ -173166,7 +173168,7 @@
 10253804;Mouneresses;1677 Prez-vers-Siviriez;2099;Siviriez;FR;Area;real;true;12.11.2025;2556567.055;1165760.323;;
 10258123;Viertel;1656 Jaun;2138;Jaun;FR;Area;real;true;11.06.2025;2590412.31;1162827.74;;
 10258011;Mittlere Planey;1637 Charmey (Gruyère);2138;Jaun;FR;Area;real;true;01.07.2025;2581827.982;1157947.812;;
-10256093;Le Bochet;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2580513.437;1165205.03;;
+10256093;Le Bochet;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2580479;1165294;;
 10254107;Steiners Hohberg;1738 Sangernboden;2299;Plaffeien;FR;Area;real;true;12.11.2025;2591813.32;1169248.426;;
 10254176;Flachismatthubel;1716 Plaffeien;2299;Plaffeien;FR;Area;real;true;12.11.2025;2587597.692;1175715.864;;
 10253961;Sous la Combert;1634 La Roche FR;2149;La Roche;FR;Area;real;true;11.06.2025;2577696.172;1173310.636;;
@@ -173179,7 +173181,7 @@
 10252899;La Communance;1665 Estavannens;2162;Bas-Intyamon;FR;Area;real;true;23.07.2024;2574538;1157380;;
 10104340;Entre les Champs;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2567493.771;1147866.367;;
 10252748;La Fisquetta;1628 Vuadens;2131;Echarlens;FR;Area;real;true;11.06.2025;2568347.609;1164391.881;;
-10256113;Les Cerniettes;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2579601.212;1165094.525;;
+10256113;Les Cerniettes;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2579567;1165073;;
 10252873;La Comba;1733 Treyvaux;2226;Treyvaux;FR;Area;real;true;11.06.2025;2578191.41;1174099.567;;
 10023798;Bois de Belle-Croix;1752 Villars-sur-Glâne;2228;Villars-sur-Glâne;FR;Area;real;true;12.11.2025;2575949.108;1182747.712;;
 10252068;Sous les Vaux;1565 Vallon;2045;Vallon;FR;Area;real;true;11.06.2025;2562766.94;1192050.181;;
@@ -173204,11 +173206,11 @@
 10251958;Pra des Fonds;1564 Domdidier;2053;Belmont-Broye;FR;Area;real;true;12.11.2025;2566840.606;1189919.625;;
 10252951;Monteynan;1723 Marly;2206;Marly;FR;Area;real;true;11.06.2025;2576476.103;1179312.925;;
 10253877;Pré Mottey;1678 Siviriez;2099;Siviriez;FR;Area;real;true;11.06.2025;2556435.381;1168385.613;;
-10256117;Oberi Rippa;1716 Schwarzsee;2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2586570.5;1166400.297;;
+10256117;Oberi Rippa;1716 Schwarzsee;2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2586673;1166198;;
 10254265;Ober Hohberg;1738 Sangernboden;2299;Plaffeien;FR;Area;real;true;12.11.2025;2591319.764;1169254.986;;
 10253176;Les Fontaines;1653 Châtel-sur-Montsalvens;2128;Châtel-sur-Montsalvens;FR;Area;real;true;11.06.2025;2576365.447;1162893.017;;
 10252043;Château Chenaux;1470 Estavayer-le-Lac;2054;Estavayer;FR;Area;real;true;11.06.2025;2555001.824;1189040.329;;
-10256160;Les Noires Joux;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2580310.817;1157809.103;;
+10256160;Les Noires Joux;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2580310.817;1157809.104;;
 10253180;Helfers Schwand;1724 Oberried FR;2220;Le Mouret;FR;Area;real;true;30.06.2025;2581696;1173195;;
 10254139;Underi Chrutböde;1738 Sangernboden;2299;Plaffeien;FR;Area;real;true;12.11.2025;2594181.895;1170588.88;;
 10258064;Oberer Sattel;1656 Im Fang, 1656 Jaun;2138;Jaun;FR;Area;real;true;01.07.2025;2586678;1158587;;
@@ -173292,7 +173294,7 @@
 10256396;Eschär;3285 Galmiz;2275;Murten;FR;Area;real;true;12.11.2025;2578264;1199364;;
 10260972;Fontanalla;1489 Murist;2054;Estavayer;FR;Area;real;true;13.11.2025;2550842.973;1183016.646;;
 10253132;La Côte;1684 Mézières FR;2087;Mézières (FR);FR;Area;real;true;13.11.2025;2560985;1169033;;
-10256132;Pertet à Bovey;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582494.476;1154297.96;;
+10256132;Pertet à Bovey;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582278;1153883;;
 10252051;Bois Girard;1774 Cousset, 1774 Montagny-les-Monts, 1775 Mannens;2029;Montagny (FR);FR;Area;real;true;12.11.2025;2564961.216;1184791.767;;
 10253790;La Joux de Treyvaux;1634 La Roche FR;2149;La Roche;FR;Area;real;true;11.06.2025;2580268.539;1172392.248;;
 10258047;Fuhra;1656 Im Fang;2138;Jaun;FR;Area;real;true;11.06.2025;2585380.372;1161124.6;;
@@ -173307,7 +173309,7 @@
 10258065;Stierenritz;1656 Im Fang;2138;Jaun;FR;Area;real;true;01.07.2025;2585694;1157268;;
 10253084;La Gissetta;1653 Châtel-sur-Montsalvens;2128;Châtel-sur-Montsalvens;FR;Area;real;true;11.06.2025;2576634.547;1162479.718;;
 10256140;Petit Morvau;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583796.618;1164047.905;;
-10256139;La Gobetta;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583005.265;1154880.34;;
+10256139;La Gobetta;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582879;1155035;;
 10251884;Cul des Esserts;1774 Cousset;2029;Montagny (FR);FR;Area;real;true;25.08.2025;2564819;1184885;;
 10261018;Rouvènes-Devant;1637 Charmey (Gruyère);2138;Jaun;FR;Area;real;true;01.07.2025;2581337;1158985;;
 10253239;Planafaye;1689 Le Châtelard-près-Romont;2067;Le Châtelard;FR;Area;real;true;12.11.2025;2566241.682;1170476.857;;
@@ -173370,7 +173372,7 @@
 10145283;Le Mitin;1667 Enney;2162;Bas-Intyamon;FR;Area;real;true;14.11.2025;2571734;1156813;;
 10255837;Les Parties Dessous;1669 Neirivue;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2568718.644;1153265.966;;
 10153254;L'Arêna;1663 Pringy;2135;Gruyères;FR;Area;real;true;12.11.2025;2570039.178;1158351.731;;
-10253627;Petits Fornys;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582019.851;1161585.939;;
+10253627;Petits Fornys;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581986;1161589;;
 10253217;La Sapala;1689 Le Châtelard-près-Romont;2067;Le Châtelard;FR;Area;real;true;12.11.2025;2566739.081;1169519.229;;
 10252838;Pra à la Donna;1623 Semsales;2336;Semsales;FR;Area;real;true;12.11.2025;2564197.253;1160305.223;;
 10251963;Vigne du Crau;1566 Les Friques;2041;Saint-Aubin (FR);FR;Area;real;true;12.11.2025;2565324.959;1194801.904;;
@@ -173408,7 +173410,7 @@
 10252702;Le Penils;1623 Semsales;2336;Semsales;FR;Area;real;true;12.11.2025;2562027.052;1159424.026;;
 10018958;Drognens;1678 Siviriez, 1680 Romont FR;2099;Siviriez;FR;Area;real;true;11.06.2025;2558518.327;1168966.255;;
 10254218;Mittlere Chlöwena;1737 Plasselb;2300;Plasselb;FR;Area;real;true;11.06.2025;2586097.815;1172760.937;;
-10256199;Litefrète;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582717.86;1162228.029;;
+10256199;Litefrète;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582796;1162346;;
 10253022;Le Villard;1649 Pont-la-Ville;2147;Pont-la-Ville;FR;Area;real;true;11.06.2025;2575546.492;1173035.192;;
 10253430;Fédjîre;1666 Grandvillard;2134;Grandvillard;FR;Area;real;true;12.11.2025;2575703.35;1153098.661;;
 10126463;Villaz;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2566845.612;1145651.605;;
@@ -173434,7 +173436,7 @@
 10246146;Gewerbeareal im Rüchlig;4125 Riehen;2703;Riehen;BS;Place;real;true;12.11.2025;2614929.279;1268947.524;;
 10251569;Iris von Roten-Platz;4053 Basel;2701;Basel;BS;Place;real;true;12.11.2025;2612837.607;1265356.477;;
 10087574;Sevogelplatz;4052 Basel;2701;Basel;BS;Place;real;true;12.11.2025;2612457.961;1266671.063;;
-10256165;Les Parches;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581354.158;1164625.415;;
+10256165;Les Parches;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581312;1164515;;
 10258062;In der Weid;1656 Jaun;2138;Jaun;FR;Area;real;true;01.07.2025;2589596;1162240;;
 10253802;La Müllera;1634 La Roche FR;2149;La Roche;FR;Area;real;true;11.06.2025;2582097.301;1171194.167;;
 10260991;L'Arminzon;1675 Blessens;2097;Rue;FR;Area;real;true;12.11.2025;2554258;1162411;;
@@ -173446,7 +173448,7 @@
 10112562;La Câdra;1663 Pringy;2135;Gruyères;FR;Area;real;true;12.11.2025;2570269.009;1158716.165;;
 10255754;Mifori;1669 Neirivue;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2566937.272;1153561.448;;
 10251911;Gelingbär;3285 Galmiz;2275;Murten;FR;Area;real;true;12.11.2025;2578498;1199100;;
-10167938;Les Blanruz;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581067.014;1165531.925;;
+10167938;Les Blanruz;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2580954;1165653;;
 10253476;La Perreire;1654 Cerniat FR;2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2579248.091;1166945.501;;
 10253785;La Joux;1634 La Roche FR;2149;La Roche;FR;Area;real;true;11.06.2025;2578678.641;1169619.062;;
 10253745;Grange-Neuve;1731 Ependes FR;2238;Bois-d'Amont;FR;Area;real;true;11.06.2025;2577161.649;1178418.821;;
@@ -173527,7 +173529,7 @@
 10254430;Le Commun Dessous;1697 La Joux FR;2113;Vuisternens-devant-Romont;FR;Area;real;true;12.11.2025;2562386.654;1163936.369;;
 10251865;La Rouletta;1486 Vuissens;2054;Estavayer;FR;Area;real;true;12.11.2025;2548654;1176312;;
 10254129;Dählen;1700 Fribourg;2293;Düdingen;FR;Area;real;true;11.06.2025;2580885.505;1184751.263;;
-10256114;Drotsu;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581694.836;1163650.917;;
+10256114;Drotsu;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581699.961;1163680.782;;
 10134780;La Tuilerie;1745 Lentigny;2234;La Brillaz;FR;Area;real;true;12.11.2025;2567347.225;1178377.932;;
 10252858;La Faye;1763 Granges-Paccot;2198;Granges-Paccot;FR;Area;real;true;12.11.2025;2576442;1186189;;
 10252996;Champ-Peyro;1649 Pont-la-Ville;2147;Pont-la-Ville;FR;Area;real;true;11.06.2025;2574151.741;1172444.114;;
@@ -173602,7 +173604,7 @@
 10255776;Grosses Frasses;1669 Albeuve;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2568428.493;1150838.95;;
 10255782;Basnaudon;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2566668.791;1145162.04;;
 10253038;Thusy;1649 Pont-la-Ville;2147;Pont-la-Ville;FR;Area;real;true;12.11.2025;2574631.551;1171746.048;;
-10256116;Les Combes;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2579155.244;1164660.311;;
+10256116;Les Combes;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2579269;1164736;;
 10255790;Jaquettes;1669 Neirivue;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2571229.614;1152184.054;;
 10252255;Sutermoos;3216 Ried b. Kerzers;2276;Ried bei Kerzers;FR;Area;real;true;11.06.2025;2578792.006;1203305.427;;
 10260411;Place du Fair-Play;1700 Fribourg;2196;Fribourg;FR;Place;real;true;12.11.2025;2578459.037;1185128.963;;
@@ -173633,7 +173635,7 @@
 10252921;Delez du Flon;1699 Porsel;2337;Le Flon;FR;Area;real;true;11.06.2025;2555909.244;1160354.748;;
 10143560;Chemin Praz Macou;1721 Misery;2272;Misery-Courtion;FR;Area;real;true;14.11.2025;2571748;1188946;;
 10088675;En Allière;1634 La Roche FR, 1648 Hauteville;2137;Hauteville;FR;Area;real;true;11.06.2025;2579771.269;1168804.934;;
-10256122;La Fulateyre;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2579872.979;1161693.206;;
+10256122;La Fulateyre;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2580059;1161585;;
 10253642;Pliaumont;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;06.12.2025;2579825;1162677;;
 10255423;Le Maumont;1749 Middes;2115;Torny;FR;Area;real;true;12.11.2025;2563010;1179942;;
 10253004;En Perrabot;1649 Pont-la-Ville;2147;Pont-la-Ville;FR;Area;real;true;11.06.2025;2575846.252;1172149.582;;
@@ -173730,7 +173732,7 @@
 10254121;Horners Hürli;1716 Schwarzsee;2299;Plaffeien;FR;Area;real;true;11.06.2025;2589568.831;1168670.816;;
 10251942;Lischerenmoos;1794 Salvenach;2275;Murten;FR;Area;real;true;12.11.2025;2578371;1195944;;
 10253666;Muhlimatt;1724 Bonnefontaine;2220;Le Mouret;FR;Area;real;true;30.06.2025;2582071.647;1174984.999;;
-10256179;La Perillouda;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583452.299;1162247.966;;
+10256179;La Perillouda;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583134;1162511;;
 10252210;Schapula;3212 Gurmels;2262;Gurmels;FR;Area;real;true;12.11.2025;2579443;1192695;;
 10249018;Hübelmatte;3215 Gempenach;2275;Murten;FR;Area;real;true;12.11.2025;2581635;1198708;;
 10178076;Stockera;3186 Düdingen;2293;Düdingen;FR;Area;real;true;22.11.2025;2580925;1186078;;
@@ -173819,7 +173821,7 @@
 10254151;Giffersflüe;1735 Giffers;2294;Giffers;FR;Area;real;true;29.09.2025;2583424;1178158;;
 10253154;Commun des Fornys;1634 La Roche FR;2149;La Roche;FR;Area;real;true;12.11.2025;2577481.781;1169574.405;;
 10255846;Pierra Derrey;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2567436.745;1144757.026;;
-10256096;Ober Stirenberg;1716 Schwarzsee;2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2588084.701;1166357.11;;
+10256096;Ober Stirenberg;1716 Schwarzsee;2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2588102;1166482;;
 10024121;En-Pesé;1732 Arconciel;2238;Bois-d'Amont;FR;Area;real;true;11.06.2025;2576369.339;1178663.366;;
 10124057;Vorstaffels;3178 Bösingen;2295;Bösingen;FR;Area;real;true;11.06.2025;2585951.313;1192466.78;;
 10253846;La Moille;1648 Hauteville;2137;Hauteville;FR;Area;real;true;12.11.2025;2575761.694;1169011.48;;
@@ -173862,7 +173864,7 @@
 10252146;Les Coulates;1583 Villarepos;2254;Courtepin;FR;Area;real;true;11.06.2025;2571655.151;1191017.31;;
 10252235;Pré de l'Etang;1774 Montagny-les-Monts;2029;Montagny (FR);FR;Area;real;true;25.08.2025;2566002;1184491;;
 10252878;La Combert;1733 Treyvaux;2226;Treyvaux;FR;Area;real;true;11.06.2025;2577850.436;1174178.917;;
-10256166;Chaux de la Hochmatt;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;01.07.2025;2582092.197;1157046.209;;
+10256166;Chaux de la Hochmatt;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;01.07.2025;2581983.454;1157046.209;;
 10253852;Le Poyet;1634 La Roche FR;2149;La Roche;FR;Area;real;true;11.06.2025;2577410.763;1173165.756;;
 10253583;La Golette;1676 Chavannes-les-Forts;2099;Siviriez;FR;Area;real;true;11.06.2025;2558004.9;1165687.161;;
 10012257;Au Village;1653 Châtel-sur-Montsalvens;2128;Châtel-sur-Montsalvens;FR;Area;real;true;06.12.2025;2575910;1162525;;
@@ -173902,7 +173904,7 @@
 10251997;A la Denéria;1486 Vuissens;2054;Estavayer;FR;Area;real;true;12.11.2025;2549266;1176321;;
 10251898;Les Grand-Vignes;1473 Font;2054;Estavayer;FR;Area;real;true;11.06.2025;2552313.987;1187383.859;;
 10255858;Comba d'Allières;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2565795.783;1146537.141;;
-10256185;Les Raveires Dessous;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582638.387;1161715.858;;
+10256185;Les Raveires Dessous;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582752;1161825;;
 10255768;Grosse Chia;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2569535.408;1147860.796;;
 10255841;La Combetta;1669 Les Sciernes-d'Albeuve;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2568309.049;1148968.625;;
 10261013;Ober Niggi;1656 Jaun;2138;Jaun;FR;Area;real;true;01.07.2025;2590153.742;1159386.368;;
@@ -174006,7 +174008,7 @@
 10259277;Jeusszelg;3213 Liebistorf;2262;Gurmels;FR;Area;real;true;12.11.2025;2580496;1194875;;
 10254310;Mühletal;3184 Wünnewil;2309;Wünnewil-Flamatt;FR;Area;real;true;26.01.2026;2587109;1190162;;
 10255791;Pétère;1669 Neirivue;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2568165.954;1154476.486;;
-10068229;Pré de l'Essert;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582921.506;1165914.483;;
+10068229;Pré de l'Essert;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2583004;1165943;;
 10255781;Les Botsets;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2567143.107;1148128.668;;
 10255889;Fenils Derrey;1669 Lessoc;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2573339.197;1151819.04;;
 10252220;Champ du Craux;1784 Wallenried;2254;Courtepin;FR;Area;real;true;23.07.2024;2574622;1192300;;
@@ -174030,7 +174032,7 @@
 10254179;Rotenbach-Schwand;1716 Schwarzsee;2299;Plaffeien;FR;Area;real;true;12.11.2025;2587794.113;1170265.004;;
 10148318;Allée du Cimetière;1763 Granges-Paccot;2198;Granges-Paccot;FR;Area;real;true;12.11.2025;2578518;1185616;;
 10023279;Servassy;1724 Le Mouret;2220;Le Mouret;FR;Area;real;true;30.06.2025;2580936.077;1178063.986;;
-10256161;Jognins Dessus;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2580309.903;1161169.626;;
+10256161;Jognins Dessus;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2579964;1161195;;
 10252662;Forêt Communale;1690 Villaz-St-Pierre;2117;Villaz;FR;Area;real;true;11.06.2025;2562782.725;1175555.131;;
 10258083;Sattelschwand;1656 Jaun;2138;Jaun;FR;Area;real;true;01.07.2025;2587192;1160134;;
 10254154;Kläusi;1716 Schwarzsee;2299;Plaffeien;FR;Area;real;true;12.11.2025;2588703.346;1172072.189;;
@@ -174068,16 +174070,16 @@
 10088259;Chemin des Alouettes;1763 Granges-Paccot;2198;Granges-Paccot;FR;Area;real;true;12.11.2025;2579003;1185758;;
 10087372;Vers les Jordan;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2568795.364;1148108.019;;
 10261016;Egg;1656 Jaun;2138;Jaun;FR;Area;real;true;11.06.2025;2589104.174;1161633.008;;
-10256170;Poyet Riond;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582785.076;1165163.06;;
+10256170;Poyet Riond;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582822.903;1165206.109;;
 10252902;La Côte;1665 Estavannens;2162;Bas-Intyamon;FR;Area;real;true;12.11.2025;2575319.647;1158630.52;;
 10249002;Saudy;1653 Crésuz;2130;Crésuz;FR;Area;real;true;11.06.2025;2577028.46;1162693.56;;
 10117657;Chovin-Dessous;1669 Les Sciernes-d'Albeuve;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2569815.633;1150393.274;;
 10255815;Les Combes;1669 Montbovon;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2568879.778;1148489.577;;
 10253712;Pra Marais;1647 Corbières;2129;Corbières;FR;Area;real;true;11.06.2025;2575035.688;1167031.74;;
 10253885;Les Letschies;1634 La Roche FR;2149;La Roche;FR;Area;real;true;11.06.2025;2576796.835;1173563.588;;
-10256103;Les Banderettes d'Amont;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582624.406;1164461.149;;
+10256103;Les Banderettes d'Amont;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2582500;1164379;;
 10254097;Chli Güger;1716 Schwarzsee;2299;Plaffeien;FR;Area;real;true;12.11.2025;2586996.121;1169478.718;;
-10256176;Les Quartiers;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2578474.407;1157191.951;;
+10256176;Les Quartiers;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2578463.991;1157191.951;;
 10253100;Les Londzornes Derrey;1666 Villars-sous-Mont, 1667 Enney;2162;Bas-Intyamon;FR;Area;real;true;12.11.2025;2571960.082;1155535.388;;
 10253589;Petsernetse;1666 Grandvillard;2134;Grandvillard;FR;Area;real;true;12.11.2025;2576553.536;1152143.35;;
 10254124;Cordeys Schwand;1716 Schwarzsee;2299;Plaffeien;FR;Area;real;true;12.11.2025;2587794.228;1170800.339;;
@@ -174210,7 +174212,7 @@
 10253524;Pra d'Avau;1695 Rueyres-St-Laurent;2236;Gibloux;FR;Area;real;true;12.11.2025;2569002;1173158;;
 10254260;Schlossisbödeli;1716 Schwarzsee;2299;Plaffeien;FR;Area;real;true;12.11.2025;2587430.771;1169643.794;;
 10252766;Bürglenberg;1654 Cerniat FR;2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2585539.906;1168246.074;;
-10018064;Invuettes Dessous;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581722.662;1161304.23;;
+10018064;Invuettes Dessous;1637 Charmey (Gruyère);2163;Val-de-Charmey;FR;Area;real;true;12.11.2025;2581692;1161394;;
 10184801;Van d'en Haut;1922 Salvan;6218;Salvan;VS;Area;real;true;12.11.2025;2565943.505;1109935.364;;
 10237757;Le Creux;1945 Chez Petit (Liddes);6033;Liddes;VS;Area;real;false;12.11.2025;2579680.249;1092513.555;;
 10261406;Les Chalets de Lovenex;1898 St-Gingolph;6155;Saint-Gingolph;VS;Area;real;true;12.11.2025;2549822.21;1133923.591;;
@@ -175005,7 +175007,7 @@
 10258481;Bella Lui;3963 Crans VS;6240;Lens;VS;Area;real;false;12.11.2025;2603608.205;1132667.804;;
 10099814;Chummelti;3993 Grengiols;6177;Grengiols;VS;Area;real;false;14.11.2025;2650343;1135337;;
 10073596;Äbnetschbiel;3926 Embd;6283;Embd;VS;Area;real;false;14.11.2025;2630658;1118891;;
-10154928;Dorfplatz;3984 Fieschertal;6058;Fieschertal;VS;Area;real;true;12.11.2025;2654129.286;1141695.202;;
+10154928;Dorfplatz;3984 Fieschertal;6058;Fieschertal;VS;Area;real;true;12.11.2025;2654120.946;1141711.816;;
 10155024;La Zouilla;1920 Martigny;6136;Martigny;VS;Area;real;true;11.06.2025;2570423.812;1107029.801;;
 10047199;Untere Gasse;3908 Saas-Balen;6289;Saas-Balen;VS;Street;real;false;13.11.2025;2637576;1112021;;
 10236603;Obri Halta;3983 Goppisberg;6181;Riederalp;VS;Street;real;true;13.11.2025;2647267;1135641;;
@@ -175687,7 +175689,7 @@
 10190782;Eglermoos;6265 Roggliswil;1142;Roggliswil;LU;Area;real;true;12.11.2025;2633378.479;1228148.804;;
 10165026;Haus Gregor;3929 Täsch;6295;Täsch;VS;Area;real;false;14.11.2025;2626232;1101779;;
 10152756;Les Creusards;1937 Orsières;6034;Orsières;VS;Area;real;true;11.06.2025;2578456.891;1097369.12;;
-10255621;Faarni;3984 Fieschertal, 3997 Bellwald;6058;Fieschertal;VS;Area;real;true;12.11.2025;2654138;1142513;;
+10255621;Faarni;3984 Fieschertal, 3997 Bellwald;6058;Fieschertal;VS;Area;real;true;12.11.2025;2654151.603;1142532.986;;
 10098881;Undre Schalb;3926 Embd;6283;Embd;VS;Area;real;false;14.11.2025;2629107;1118359;;
 10173855;Gustiberg;6125 Menzberg;1151;Willisau;LU;Area;real;true;12.11.2025;2641769.619;1210712.515;;
 10052600;Schnegghusen;6130 Willisau;1151;Willisau;LU;Area;real;true;12.11.2025;2643139.703;1215190.16;;
@@ -177816,7 +177818,7 @@
 10180530;Sentmatthof;6247 Schötz;1143;Schötz;LU;Area;real;true;12.11.2025;2641897.674;1225256.479;;
 10166130;Ober Mistelegg;6162 Rengg;1002;Entlebuch;LU;Area;real;true;12.11.2025;2651195.289;1207884.02;;
 10120218;Hickernhüsli;6133 Hergiswil b. Willisau;1132;Hergiswil bei Willisau;LU;Area;real;true;12.11.2025;2637966.776;1215028.575;;
-10255028;Ärebolgentobel;6027 Römerswil LU;1039;Römerswil;LU;Area;real;true;12.11.2025;2661674.672;1225395.901;;
+10255028;Ärebolgentobel;6027 Römerswil LU;1039;Römerswil;LU;Area;real;true;12.11.2025;2661706;1225419;;
 10208448;Loikapelle;6173 Flühli LU;1004;Flühli;LU;Area;real;true;12.11.2025;2643994.052;1195033.021;;
 10082274;Gernetalp;6156 Luthern;1135;Luthern;LU;Area;real;true;12.11.2025;2635391.645;1212747.206;;
 10068920;Eichiberg;6354 Vitznau;1068;Vitznau;LU;Area;real;true;12.11.2025;2679580.146;1209137.165;;
@@ -180622,7 +180624,7 @@
 10049419;La Chavanne;1406 Cronay;5910;Cronay;VD;Area;real;true;11.11.2025;2544145.102;1178085.356;;
 10043081;Les Margueronnes;1885 Chesières;5409;Ollon;VD;Area;real;false;07.10.2026;2569830.954;1128315.297;;
 10115502;Place du Village;1295 Tannay;5729;Tannay;VD;Place;real;true;11.06.2025;2502777.779;1129407.713;;
-10040112;Zone industrielle Moulin-du-Choc D;1122 Romanel-sur-Morges;5645;Romanel-sur-Morges;VD;Area;real;true;21.11.2025;2529723;1157123;;
+10040112;Zone industrielle Moulin-du-Choc D;1122 Romanel-sur-Morges;5645;Romanel-sur-Morges;VD;Area;real;true;21.11.2025;2529747.967;1157111.219;;
 10255278;Pré de Rolle;1188 St-George;5434;Saint-George;VD;Area;real;true;23.07.2024;2508244;1154834;;
 10097619;Route de Morrens;1033 Cheseaux-sur-Lausanne;5527;Morrens (VD);VD;Street;real;false;13.11.2025;2535397;1159340;;
 10255350;Brelingard Dessus;1453 Mauborget;5560;Grandevent;VD;Area;real;true;23.07.2024;2535501;1188817;;
@@ -180697,7 +180699,7 @@
 10006004;Wissämme;6170 Schüpfheim;1008;Schüpfheim;LU;Area;real;true;12.11.2025;2642394.84;1198231.522;;
 10185953;Clos des Ponts;1443 Essert-sous-Champvent;5905;Champvent;VD;Area;real;true;11.11.2025;2534481.699;1182668.789;;
 10257261;Place Maurice Cosandey;1015 Lausanne;5635;Ecublens (VD);VD;Place;real;true;21.11.2025;2533074.598;1152275.366;;
-10076628;Le Clos du Rocher;1853 Yvorne;5415;Yvorne;VD;Area;real;true;12.11.2025;2562972.833;1131788.786;;
+10076628;Le Clos du Rocher;1853 Yvorne;5415;Yvorne;VD;Area;real;true;12.11.2025;2562713;1131759;;
 10038545;La Léchaire;1612 Ecoteaux;5805;Oron;VD;Area;real;false;14.11.2025;2555454;1155515;;
 10184965;Aux Eaux;1180 Rolle;5861;Rolle;VD;Area;real;true;11.11.2025;2515317.447;1146094.619;;
 10209204;Chalet de Combe Noire;1345 Le Lieu;5873;Le Lieu;VD;Area;real;true;23.07.2024;2508808;1165537;;
@@ -180858,7 +180860,7 @@
 10255418;Les Genevries;1183 Bursins;5853;Bursins;VD;Area;real;true;13.11.2025;2512312;1143509;;
 10059628;La Mélulaz;1410 St-Cierges;5693;Montanaire;VD;Area;real;true;11.11.2025;2545658.373;1169953.318;;
 10057682;Le Roselet;1145 Bière;5435;Saint-Livres;VD;Area;real;true;11.11.2025;2517393.208;1153491.442;;
-10077596;Les Rafforts;1607 Les Tavernes;5805;Oron;VD;Area;real;true;12.11.2025;2551060;1155547;;
+10077596;Les Rafforts;1607 Les Tavernes;5805;Oron;VD;Area;real;true;12.11.2025;2551118.688;1155546.888;;
 10137167;La Fretaire;1041 Bottens;5514;Bottens;VD;Area;real;true;12.11.2025;2540672.707;1161532.909;;
 10115506;Le Pâquier;1373 Chavornay;5749;Chavornay;VD;Area;real;true;11.11.2025;2531817.507;1172854.09;;
 10112565;Ferme La Corsale;1073 Mollie-Margot;5611;Savigny;VD;Area;real;true;12.11.2025;2546490.747;1156639.956;;
@@ -181824,7 +181826,7 @@
 10034228;Le Raccard;1303 Penthaz;5496;Penthaz;VD;Area;real;true;12.11.2025;2531852.7;1160680.193;;
 10106265;Prés des Rives;1344 L'Abbaye;5871;L'Abbaye;VD;Area;real;true;12.11.2025;2514726.331;1167569.694;;
 10050452;Les Rottes;1415 Molondin;5921;Molondin;VD;Area;real;true;11.11.2025;2546780.012;1177127.2;;
-10068497;Le Petit Marais;1442 Montagny-près-Yverdon;5922;Montagny-près-Yverdon;VD;Area;real;true;21.11.2025;2537320.917;1181415.861;;
+10068497;Le Petit Marais;1442 Montagny-près-Yverdon;5922;Montagny-près-Yverdon;VD;Area;real;true;21.11.2025;2537321;1181418;;
 10090594;Moulin de la Palaz;1302 Vufflens-la-Ville;5503;Vufflens-la-Ville;VD;Area;real;true;12.11.2025;2530508.424;1159043.973;;
 10050427;Moulin du Pont;1407 Donneloye;5913;Donneloye;VD;Area;real;true;11.11.2025;2544152.571;1177354.472;;
 10116011;Les Eterpis;1124 Gollion;5484;Gollion;VD;Area;real;true;12.11.2025;2530077.381;1159084.158;;
@@ -181840,10 +181842,10 @@
 10047117;En Ratevel;1660 Les Moulins;5841;Château-d'Oex;VD;Area;real;false;23.07.2024;2573385;1145075;;
 10255206;Devant l'Epinette;1852 Roche VD;5413;Roche (VD);VD;Area;real;true;23.07.2024;2559689;1133312;;
 10144657;La Prise à Maire;1450 Ste-Croix;5568;Sainte-Croix;VD;Area;real;true;23.07.2024;2526381;1184471;;
-10080085;En Sauge;1422 Grandson;5561;Grandson;VD;Area;real;true;11.11.2025;2541948;1186210;;
+10080085;En Sauge;1422 Grandson;5561;Grandson;VD;Area;real;true;11.11.2025;2541839.4;1186175.115;;
 10166898;Rue de Malte;1400 Yverdon-les-Bains;5938;Yverdon-les-Bains;VD;Street;real;false;13.11.2025;2538893;1180876;;
 10043657;La Pousaz;1867 Ollon VD;5409;Ollon;VD;Place;real;true;12.11.2025;2567234.593;1126662.528;;
-10034237;St-Loup;1318 Pompaples;5497;Pompaples;VD;Area;real;true;12.11.2025;2528393.456;1168821.995;;
+10034237;St-Loup;1318 Pompaples;5497;Pompaples;VD;Area;real;true;12.11.2025;2528423;1168797;;
 10089323;La Limasse;1454 L'Auberson;5568;Sainte-Croix;VD;Area;real;true;11.11.2025;2524415.916;1184515.387;;
 10088778;Sassin;1047 Oppens;5923;Oppens;VD;Area;real;true;11.11.2025;2542870.928;1172820.886;;
 10172498;Le Moulin;1464 Chavannes-le-Chêne;5907;Chavannes-le-Chêne;VD;Area;real;true;11.11.2025;2549377.649;1180519.253;;
@@ -181858,13 +181860,13 @@
 10043732;Moulin Gris;1580 Donatyre;5451;Avenches;VD;Area;real;true;11.11.2025;2571434.542;1190876.629;;
 10255240;Villard;1115 Vullierens;5654;Vullierens;VD;Area;real;true;23.07.2024;2527156;1156742;;
 10062988;Le Mont;1070 Puidoux;5607;Puidoux;VD;Area;real;false;14.11.2025;2551865;1151164;;
-10098025;Mornens;1443 Champvent;5905;Champvent;VD;Area;real;true;24.11.2025;2534422.955;1183605.731;;
-10078109;Les Larrets;1045 Ogens, 1407 Bioley-Magnoux;5903;Bioley-Magnoux;VD;Area;real;true;11.11.2025;2545739.52;1174571.775;;
+10098025;Mornens;1443 Champvent;5905;Champvent;VD;Area;real;true;24.11.2025;2534500;1183812;;
+10078109;Les Larrets;1045 Ogens, 1407 Bioley-Magnoux;5903;Bioley-Magnoux;VD;Area;real;true;11.11.2025;2545739;1174698;;
 10128354;Zone Industrielle Moulin du Choc A;1121 Bremblens;5622;Bremblens;VD;Area;real;true;23.07.2024;2530096;1156959;;
 10028292;Place des Petites Roches;1040 Echallens;5518;Echallens;VD;Place;real;true;19.05.2026;2538235;1165941;;
 10095889;Le Gros Praz;1176 St-Livres;5435;Saint-Livres;VD;Area;real;true;11.11.2025;2518740.736;1152399.509;;
 10049131;La Faye;1409 Chanéaz;5693;Montanaire;VD;Area;real;true;12.11.2025;2545962.934;1174883.479;;
-10068552;Les Carboles;1607 Les Tavernes;5805;Oron;VD;Area;real;true;12.11.2025;2551864;1155187;;
+10068552;Les Carboles;1607 Les Tavernes;5805;Oron;VD;Area;real;true;12.11.2025;2551855.186;1155198.482;;
 10155920;Le Genevrey;1607 Les Thioleyres;5805;Oron;VD;Area;real;true;12.11.2025;2552215.085;1155019.73;;
 10108620;Place de l'Eglise;1186 Essertines-sur-Rolle;5856;Essertines-sur-Rolle;VD;Place;real;true;11.06.2025;2513944.778;1149696.945;;
 10049127;Les Troncs;1443 Champvent;5905;Champvent;VD;Area;real;true;05.12.2025;2532589.181;1180740.069;;
@@ -181899,7 +181901,7 @@
 10075363;La Venoge;1312 Eclépens;5482;Eclépens;VD;Area;real;true;12.11.2025;2530584.728;1166766.093;;
 10198665;Carabéra;1446 Baulmes;5745;Baulmes;VD;Area;real;false;23.07.2024;2529410;1181589;;
 10040919;La Tuillière;1374 Corcelles-sur-Chavornay;5749;Chavornay;VD;Area;real;true;11.11.2025;2537144.786;1172204.959;;
-10098027;Saint-Christophe;1443 Champvent;5905;Champvent;VD;Area;real;true;28.11.2025;2531946.527;1180586.496;;
+10098027;Saint-Christophe;1443 Champvent;5905;Champvent;VD;Area;real;true;28.11.2025;2531995;1180574;;
 10075777;Le Grand Bois;1058 Villars-Tiercelin;5804;Jorat-Menthue;VD;Area;real;true;19.08.2026;2544596;1162820;;
 10078931;Prés des Champs;1338 Ballaigues;5744;Ballaigues;VD;Area;real;true;11.11.2025;2521079.364;1176995.403;;
 10080105;La Mouillette;1454 L'Auberson;5568;Sainte-Croix;VD;Area;real;true;11.11.2025;2525948.581;1187287.294;;
@@ -181992,7 +181994,7 @@
 10103426;Le Devens;1147 Montricher;5492;Montricher;VD;Area;real;true;11.11.2025;2518365.894;1162915.423;;
 10094548;La Tine;1142 Pampigny;5656;Hautemorges;VD;Area;real;true;12.11.2025;2522727.499;1160007.88;;
 10060082;Place Chauderon;1003 Lausanne, 1004 Lausanne;5586;Lausanne;VD;Place;real;true;11.06.2025;2537558.313;1152806.567;;
-10049130;Le Trésy;1443 Champvent;5905;Champvent;VD;Area;real;true;21.11.2025;2532370.151;1182469.659;;
+10049130;Le Trésy;1443 Champvent;5905;Champvent;VD;Area;real;true;21.11.2025;2532300;1182330;;
 10160151;Le Manège;1128 Reverolle;5656;Hautemorges;VD;Area;real;true;11.06.2025;2523296.571;1154864.758;;
 10079610;Haut du Mollendruz;1148 Mont-la-Ville;5491;Mont-la-Ville;VD;Area;real;true;12.11.2025;2517023.503;1166426.223;;
 10255213;Mont Mossu;1450 Ste-Croix;5568;Sainte-Croix;VD;Area;real;true;17.11.2025;2526773.246;1184139.528;;
@@ -182672,7 +182674,7 @@
 10101042;Le Champ aux Moines;1521 Curtilles;5669;Curtilles;VD;Area;real;true;11.11.2025;2553938.227;1171021.606;;
 10138388;La Bossenanette;1142 Pampigny;5656;Hautemorges;VD;Area;real;true;12.11.2025;2522155.086;1160333.953;;
 10152683;En Rogeny;1042 Assens;5511;Assens;VD;Area;real;true;12.11.2025;2537934.743;1163065.681;;
-10089949;La Berneuse;1854 Leysin;5407;Leysin;VD;Area;real;true;12.11.2025;2566636;1134827;;
+10089949;La Berneuse;1854 Leysin;5407;Leysin;VD;Area;real;true;12.11.2025;2566779.675;1134337.016;;
 10188674;Les Rutannes;1515 Neyruz-sur-Moudon;5693;Montanaire;VD;Area;real;true;11.11.2025;2549484.47;1171560.885;;
 10255397;Raffaudex;1195 Dully;5855;Dully;VD;Area;real;true;13.11.2025;2511052;1142608;;
 10044006;Les Sergères;1176 St-Livres;5435;Saint-Livres;VD;Area;real;true;11.11.2025;2519182.078;1153181.808;;
@@ -182766,7 +182768,7 @@
 10122838;Petit Cottens;1268 Begnins;5704;Begnins;VD;Area;real;true;13.11.2025;2509301;1143983;;
 10068548;Le Moulin de Peney;1059 Peney-le-Jorat;5804;Jorat-Menthue;VD;Area;real;true;17.05.2026;2546510.78;1165657.042;;
 10184966;Les Mousses;1345 Le Lieu;5873;Le Lieu;VD;Area;real;true;11.11.2025;2511114.429;1166930.739;;
-10172540;Les Tuilières;1063 Peyres-Possens;5693;Montanaire;VD;Area;real;true;24.11.2025;2543458.48;1167726.203;;
+10172540;Les Tuilières;1063 Peyres-Possens;5693;Montanaire;VD;Area;real;true;24.11.2025;2543456;1167717;;
 10039939;Place de l'Hôtel-de-Ville;1510 Moudon;5678;Moudon;VD;Place;real;true;11.11.2025;2550924;1168810;;
 10076833;La Tuilière;1443 Champvent;5905;Champvent;VD;Area;real;true;11.11.2025;2533521;1183175;;
 10255362;Le Plambois;1588 Cudrefin;5456;Cudrefin;VD;Area;real;true;23.07.2024;2565898;1198340;;
@@ -182937,7 +182939,7 @@
 10164137;Place de la Gare;1608 Oron-le-Châtel;5805;Oron;VD;Place;real;true;26.01.2026;2553852.249;1158045.976;;
 10118809;La Sagne;1439 Rances;5760;Rances;VD;Area;real;true;23.07.2024;2524857;1179954;;
 10079212;Couvaloup de Crans;1276 Gingins;5719;Gingins;VD;Area;real;true;11.11.2025;2496587.871;1144199.036;;
-10068480;En Chaponneyres;1800 Vevey;5890;Vevey;VD;Area;real;true;12.11.2025;2555709;1145913;;
+10068480;En Chaponneyres;1800 Vevey;5890;Vevey;VD;Area;real;true;12.11.2025;2555716.931;1145891.189;;
 10165769;Le Lavanchy;1844 Villeneuve VD;5414;Villeneuve (VD);VD;Area;real;true;13.11.2025;2566823;1142734;;
 10044403;Les Rochettes;1454 La Vraconnaz;5568;Sainte-Croix;VD;Area;real;true;11.11.2025;2526116.754;1188666.926;;
 10059607;Zone industrielle Moulin-du-Choc E;1122 Romanel-sur-Morges;5645;Romanel-sur-Morges;VD;Area;real;true;23.07.2024;2529716;1156932;;
@@ -182985,7 +182987,7 @@
 10090617;Les Troncs;1041 Bottens;5514;Bottens;VD;Area;real;true;12.11.2025;2542108.714;1162767.88;;
 10201292;Le Mont Colomb;1428 Provence;5566;Provence;VD;Area;real;true;11.11.2025;2543792.567;1195113.829;;
 10050423;Frémérin;1415 Démoret;5912;Démoret;VD;Area;real;true;11.11.2025;2547397.779;1176893.956;;
-10121224;La Gru;1148 Chavannes-le-Veyron;5474;La Chaux (Cossonay);VD;Area;real;true;12.11.2025;2524922;1162465;;
+10121224;La Gru;1148 Chavannes-le-Veyron;5474;La Chaux (Cossonay);VD;Area;real;true;12.11.2025;2524925.296;1162468.801;;
 10256016;Place du 7 Février;1400 Yverdon-les-Bains;5938;Yverdon-les-Bains;VD;Area;real;true;21.09.2026;2538933.729;1181303.545;;
 10159826;Place du Temple;1148 La Praz;5758;La Praz;VD;Place;real;true;08.12.2025;2522591.428;1168969.346;;
 10255324;Les Planches de la Cure;2108 Couvet;5566;Provence;VD;Area;real;true;23.07.2024;2543307;1196140;;
@@ -183056,7 +183058,7 @@
 10078187;Zelglihof;4303 Kaiseraugst;4252;Kaiseraugst;AG;Area;real;true;12.11.2025;2622508.715;1264391.337;;
 10243318;Weuschenacher;5277 Hottwil;4184;Mettauertal;AG;Area;real;true;12.11.2025;2654546.276;1266391.427;;
 10101070;La Crausaz;1522 Oulens-sur-Lucens;5675;Lucens;VD;Area;real;true;11.11.2025;2551769.059;1172338.59;;
-10180421;Le Grand Essert;1147 Montricher;5492;Montricher;VD;Area;real;true;21.11.2025;2519330.743;1163593.293;;
+10180421;Le Grand Essert;1147 Montricher;5492;Montricher;VD;Area;real;true;21.11.2025;2519346;1163626;;
 10173812;Le Clos à Georges;1525 Henniez;5819;Henniez;VD;Area;real;true;11.11.2025;2557527.03;1177221.224;;
 10068499;La Râpette;1408 Prahins;5913;Donneloye;VD;Area;real;true;12.11.2025;2546564;1175869;;
 10106200;La Tendiaz;1526 Forel-sur-Lucens;5675;Lucens;VD;Area;real;true;11.11.2025;2552951.288;1176021.59;;
@@ -183267,7 +183269,7 @@
 10263337;Rastplatz A3 Mumpf-Nord;4322 Mumpf;4255;Mumpf;AG;Place;real;true;12.11.2025;2637227.412;1266198.03;;
 10263338;Rastplatz A3 Mumpf-Süd;4322 Mumpf;4255;Mumpf;AG;Place;real;true;12.11.2025;2637197.02;1266151.205;;
 10116996;Beauregard;1510 Moudon;5678;Moudon;VD;Area;real;true;11.11.2025;2549820.46;1169310.746;;
-10096428;Vers-Chenaux;1853 Yvorne;5415;Yvorne;VD;Area;real;true;12.11.2025;2563467.459;1131830.116;;
+10096428;Vers-Chenaux;1853 Yvorne;5415;Yvorne;VD;Area;real;true;12.11.2025;2563467;1131815;;
 10160554;Halte de Trey;1552 Trey;5827;Trey;VD;Area;real;true;11.11.2025;2560047.468;1181282.412;;
 10043381;Le Sépey;1863 Le Sépey;5410;Ormont-Dessous;VD;Area;real;true;11.06.2025;2570157.498;1134523.389;;
 10050514;Chemin de la Sallaz;1400 Yverdon-les-Bains;5938;Yverdon-les-Bains;VD;Street;real;false;13.11.2025;2538893;1180876;;
@@ -184573,7 +184575,7 @@
 10038587;Im Ebnet;8370 Sirnach;4761;Sirnach;TG;Area;real;true;10.11.2025;2717167;1258525;;
 10202166;Ruechtwis;8536 Hüttwilen;4821;Hüttwilen;TG;Area;real;true;10.11.2025;2708435.169;1274394.536;;
 10071761;Strass;8500 Frauenfeld;4571;Gachnang;TG;Area;real;true;10.11.2025;2706826.996;1269050.09;;
-10245942;Neugut;9220 Bischofszell;4511;Zihlschlacht-Sitterdorf;TG;Area;real;true;10.11.2025;2739284.772;1262935.475;;
+10245942;Neugut;9220 Bischofszell;4511;Zihlschlacht-Sitterdorf;TG;Area;real;true;10.11.2025;2739289;1262938;;
 10042485;Dole;8594 Güttingen;4656;Güttingen;TG;Area;real;true;10.11.2025;2739523.473;1273130.543;;
 10201818;Lattehag;8560 Märstetten;4941;Märstetten;TG;Area;real;true;10.11.2025;2722067.121;1270776.848;;
 10199386;Schüürwis;8360 Eschlikon TG;4724;Eschlikon;TG;Area;real;true;12.11.2025;2714948.409;1256397.855;;
@@ -184962,7 +184964,7 @@
 10014217;Acherberg-Bawegg;6463 Bürglen UR;1205;Bürglen (UR);UR;Area;real;true;12.11.2025;2696339.486;1193446.859;;
 10208782;Oberalp;6465 Unterschächen;1219;Unterschächen;UR;Area;real;true;12.11.2025;2704559.539;1189704.48;;
 10014225;Diegenscheit;6463 Bürglen UR;1205;Bürglen (UR);UR;Area;real;true;12.11.2025;2693652.341;1192500.681;;
-10208795;Neu Äbnet;6465 Unterschächen;1219;Unterschächen;UR;Area;real;true;21.11.2025;2701105;1192087;;
+10208795;Neu Äbnet;6465 Unterschächen;1219;Unterschächen;UR;Area;real;true;21.11.2025;2701105.917;1192084.704;;
 10113882;Kohlplatz;6468 Attinghausen;1203;Attinghausen;UR;Area;real;true;12.11.2025;2690293.769;1190225.967;;
 10133753;Les Combes-Dessous;1867 Ollon VD;5409;Ollon;VD;Area;real;true;23.07.2024;2568493;1126387;;
 10099520;La Foule;1551 Vers-chez-Perrin;5822;Payerne;VD;Area;real;true;11.11.2025;2562120.272;1183473.274;;
@@ -185343,7 +185345,7 @@
 10146179;Mettlenberg;6472 Erstfeld;1206;Erstfeld;UR;Area;real;true;12.11.2025;2688423.705;1185014.326;;
 10058546;Stäfeli;6390 Engelberg;1203;Attinghausen;UR;Area;real;true;12.11.2025;2680470.608;1183695.469;;
 10062606;Untere Egg;6461 Isenthal;1211;Isenthal;UR;Area;real;true;12.11.2025;2681229.064;1194950.729;;
-10259205;Horenfelli;6487 Göschenen;1208;Göschenen;UR;Area;real;true;28.11.2025;2682096.494;1169960.585;;
+10259205;Horenfelli;6487 Göschenen;1208;Göschenen;UR;Area;real;true;28.11.2025;2682104.44;1169911.189;;
 10067904;Ittigen;6465 Unterschächen;1219;Unterschächen;UR;Area;real;true;12.11.2025;2702449.542;1191625.932;;
 10014266;Sigmanig;6463 Bürglen UR;1205;Bürglen (UR);UR;Area;real;true;12.11.2025;2695005.128;1192718.628;;
 10112658;Boden;6468 Attinghausen;1203;Attinghausen;UR;Area;real;true;12.11.2025;2690456.745;1189683.44;;
@@ -186810,7 +186812,7 @@
 10014932;Unterer Graben;6463 Bürglen UR;1205;Bürglen (UR);UR;Area;real;true;12.11.2025;2696112.519;1192755.547;;
 10199523;Pfaffen;6461 Isenthal;1211;Isenthal;UR;Area;real;true;12.11.2025;2679123.284;1194704.384;;
 10014905;Ruberli;6468 Attinghausen;1203;Attinghausen;UR;Area;real;true;12.11.2025;2689654.092;1189659.621;;
-10019874;Regliberg;6487 Göschenen;1208;Göschenen;UR;Area;real;true;21.11.2025;2685960.5;1169444.528;;
+10019874;Regliberg;6487 Göschenen;1208;Göschenen;UR;Area;real;true;21.11.2025;2685884;1169454;;
 10014262;Schindleren;6463 Bürglen UR;1205;Bürglen (UR);UR;Area;real;true;12.11.2025;2695921.392;1194985.661;;
 10255969;Eggeli;6454 Flüelen;1207;Flüelen;UR;Place;real;true;12.11.2025;2691989.577;1196114.255;;
 10259203;Börtlistafel;6487 Göschenen;1208;Göschenen;UR;Area;real;true;12.11.2025;2684424.58;1167502.48;;
@@ -187136,7 +187138,7 @@
 10144560;Bolle;6661 Crana;5136;Onsernone;TI;Area;real;true;11.03.2026;2690704.187;1117371.011;;
 10137203;Moncréch;6713 Malvaglia;5050;Serravalle;TI;Area;real;false;08.07.2025;2719957.337;1140704.154;;
 10246528;al Piagn;6670 Avegno;5324;Avegno Gordevio;TI;Area;real;true;11.06.2025;2701640.444;1118857.313;;
-10246004;Piazza Mascengo;6773 Prato (Leventina);5079;Quinto;TI;Place;real;true;12.11.2025;2700817.953;1148706.798;;
+10246004;Piazza Mascengo;6773 Prato (Leventina);5079;Quinto;TI;Place;real;true;12.11.2025;2700817.382;1148706.966;;
 10143730;Caissighera;6713 Malvaglia;5050;Serravalle;TI;Area;real;false;08.07.2025;2722770.433;1144090.35;;
 10243344;Bedoledo;6661 Loco;5136;Onsernone;TI;Area;real;false;11.06.2025;2696090.259;1116414.151;;
 10242303;a Canavée;6992 Cimo;5151;Bioggio;TI;Area;real;true;11.06.2025;2712697.456;1095648.926;;
@@ -189278,7 +189280,7 @@
 10195837;Unders Mösli;8280 Kreuzlingen;4671;Kreuzlingen;TG;Area;real;true;10.11.2025;2731018.649;1277353.322;;
 10038421;Chuestelli;8555 Müllheim Dorf;4831;Müllheim;TG;Area;real;true;10.11.2025;2716562.884;1272303.23;;
 10042881;Eisweiher;8592 Uttwil;4451;Uttwil;TG;Area;real;true;10.11.2025;2743158.789;1271059.844;;
-10199955;Mairüti;8586 Andwil TG;4901;Birwinken;TG;Area;real;true;10.11.2025;2733379;1269727;;
+10199955;Mairüti;8586 Andwil TG;4901;Birwinken;TG;Area;real;true;10.11.2025;2733386.732;1269702.891;;
 10059458;Riedt;8374 Dussnang;4726;Fischingen;TG;Area;real;true;15.10.2025;2712487.947;1253470.927;;
 10199002;Langfuri;8362 Balterswil;4721;Bichelsee-Balterswil;TG;Area;real;true;11.06.2025;2712781.854;1257937.173;;
 10203625;Riet;8532 Weiningen TG;4621;Warth-Weiningen;TG;Area;real;true;10.11.2025;2709070.976;1271713.661;;
@@ -193766,7 +193768,7 @@
 10004455;Kasern;3413 Kaltacker;407;Heimiswil;BE;Area;real;true;12.11.2025;2618826.782;1212753.446;;
 10060536;Mühleseilen;3538 Röthenbach im Emmental;605;Bowil;BE;Area;real;true;12.11.2025;2621000.016;1190704.039;;
 10110739;Wolfgrube;3762 Erlenbach im Simmental;763;Erlenbach im Simmental;BE;Area;real;true;12.11.2025;2607200.012;1166896.11;;
-10220181;Stockematte;3237 Brüttelen;491;Brüttelen;BE;Area;real;true;12.11.2025;2578622.136;1207480.913;;
+10220181;Stockematte;3237 Brüttelen;491;Brüttelen;BE;Area;real;true;12.11.2025;2578612.403;1207469.236;;
 10059256;Freiburghaus;3176 Neuenegg;670;Neuenegg;BE;Area;real;true;12.11.2025;2587828.995;1193992.755;;
 10066970;Mühleweid;3622 Homberg b. Thun;931;Homberg;BE;Area;real;true;12.11.2025;2619236.372;1181310.11;;
 10217696;Sodbach;3150 Schwarzenburg;855;Schwarzenburg;BE;Area;real;true;12.11.2025;2591292.692;1186204.331;;
@@ -195553,7 +195555,7 @@
 10007631;Hübeli;3533 Bowil;605;Bowil;BE;Area;real;true;12.11.2025;2620753.592;1194396.745;;
 10191452;Moos;3645 Zwieselberg;767;Reutigen;BE;Area;real;true;12.11.2025;2613578.865;1172780.81;;
 10056812;Güdelweid;4942 Walterswil BE;344;Ursenbach;BE;Area;real;true;12.11.2025;2625369.391;1219185.415;;
-10196548;Neuhüsli;2747 Seehof;709;Seehof;BE;Area;real;true;21.11.2025;2604053.862;1238620.004;;
+10196548;Neuhüsli;2747 Seehof;709;Seehof;BE;Area;real;true;21.11.2025;2604065;1238604;;
 10221372;Auf dem Kreuz;3158 Guggisberg;852;Guggisberg;BE;Area;real;true;12.11.2025;2590966.63;1180384.822;;
 10083371;Wittenbachgraben;3438 Lauperswil;903;Lauperswil;BE;Area;real;true;12.11.2025;2621835.231;1200604.595;;
 10118771;Kaltenbrunnensäge;3860 Schattenhalb;786;Schattenhalb;BE;Area;real;true;12.11.2025;2656241.494;1172248.277;;
@@ -200418,7 +200420,7 @@
 10220760;Sackmaad;3764 Weissenburg;761;Därstetten;BE;Area;real;true;12.11.2025;2602960.562;1166527.151;;
 10220559;Alpiglenläger;3822 Isenfluh;584;Lauterbrunnen;BE;Area;real;true;12.11.2025;2633441.327;1161165.567;;
 10189789;Gerstler;3413 Kaltacker;407;Heimiswil;BE;Area;real;true;12.11.2025;2618138.942;1213578.429;;
-10220173;Rollismatte;3237 Brüttelen;491;Brüttelen;BE;Area;real;true;12.11.2025;2578191.524;1207821.234;;
+10220173;Rollismatte;3237 Brüttelen;491;Brüttelen;BE;Area;real;true;12.11.2025;2578318.991;1207737.036;;
 10218007;Langetschwand;4952 Eriswil;953;Eriswil;BE;Area;real;true;21.08.2026;2630633.092;1215145.548;;
 10008933;Sonnhalde;4937 Ursenbach;344;Ursenbach;BE;Area;real;true;12.11.2025;2625033.607;1220633.627;;
 10011512;Giebelkellen;3552 Bärau;902;Langnau im Emmental;BE;Area;real;true;12.11.2025;2627732.483;1199202.289;;
@@ -204684,7 +204686,7 @@
 10059571;Quellhof;5426 Lengnau AG;4312;Lengnau (AG);AG;Area;real;true;12.11.2025;2667807.211;1263637.785;;
 10120096;Stöckhof;6277 Kleinwangen;4223;Auw;AG;Area;real;true;12.11.2025;2667463.878;1228578.376;;
 10052871;Eichstel;5506 Mägenwil;4032;Mägenwil;AG;Area;real;true;12.11.2025;2660807.898;1251028.095;;
-10038954;Luterbach;5643 Alikon;4239;Sins;AG;Area;real;true;12.11.2025;2669480.96;1226564.847;;
+10038954;Luterbach;5643 Alikon;4239;Sins;AG;Area;real;true;12.11.2025;2669485.665;1226544.576;;
 10030908;Wideregg-Hof;5078 Effingen;4185;Böztal;AG;Area;real;true;12.11.2025;2650192.059;1259784.847;;
 10239294;Kantonsspital Aarau;5000 Aarau;4001;Aarau;AG;Area;real;true;12.11.2025;2646827.71;1248855.141;;
 10072828;Waldhausen;5467 Fisibach;4306;Fisibach;AG;Area;real;true;12.11.2025;2672724.899;1266058.721;;
@@ -206019,7 +206021,7 @@
 10058373;Place Jean-MARTEAU;1201 Genève;6621;Genève;GE;Place;real;true;12.11.2025;2500731.939;1118704.065;;
 10054097;Carrefour du Bouchet;1219 Châtelaine;6643;Vernier;GE;Place;real;true;20.10.2025;2498142.128;1119169.128;;
 10260611;Bains des Pâquis;1201 Genève;6621;Genève;GE;Area;real;true;13.11.2025;2500871.535;1118457.815;;
-10106232;Place de la Fusterie;1204 Genève;6621;Genève;GE;Place;real;true;12.11.2025;2500221.879;1117753.838;;
+10106232;Place de la Fusterie;1204 Genève;6621;Genève;GE;Place;real;true;12.11.2025;2500221.602;1117758.782;;
 10260653;Observatoire de Chèvres;1233 Bernex;6607;Bernex;GE;Area;real;true;13.11.2025;2494435.792;1117381.341;;
 10260663;Sauvetage de Bellevue-Genthod;1293 Bellevue;6606;Bellevue;GE;Area;real;true;13.11.2025;2500916.018;1123232.332;;
 10260610;Débarcadère du Jardin-Anglais;1204 Genève;6621;Genève;GE;Area;real;true;06.12.2025;2500564.511;1117883.384;;
@@ -206178,7 +206180,6 @@
 10040173;Place du Petit-Saconnex;1209 Genève;6621;Genève;GE;Place;real;true;12.11.2025;2498833.87;1119892.281;;
 10260569;Débarcadère du Vieux-Pâquis;1201 Genève;6621;Genève;GE;Area;real;true;13.11.2025;2500583.279;1118262.576;;
 10260568;Débarcadère de la Perle-du-Lac;1202 Genève;6621;Genève;GE;Area;real;true;26.05.2026;2500809.772;1119493.988;;
-10235336;Parc Surville;1213 Petit-Lancy;6628;Lancy;GE;Street;real;true;13.11.2025;2498701;1116545;;
 10260667;Plage du Débarcadère-d'Anières;1247 Anières;6602;Anières;GE;Area;real;true;13.11.2025;2506183.032;1125943.438;;
 10222366;Pont des Ravières;1258 Perly;6605;Bardonnex;GE;Area;real;true;13.11.2025;2496434.472;1112199.039;;
 10156867;Carrefour de l'Etoile;1227 Carouge GE;6608;Carouge (GE);GE;Area;real;true;11.06.2025;2498818.842;1115974.583;;
@@ -209389,7 +209390,7 @@
 10019708;Hubel;6063 Stalden (Sarnen);1407;Sarnen;OW;Area;real;true;12.11.2025;2659173.296;1192907.2;;
 10261221;Eisten;6060 Ramersberg;1407;Sarnen;OW;Area;real;true;12.11.2025;2658028.275;1195914.175;;
 10261197;Rischi;6063 Stalden (Sarnen);1407;Sarnen;OW;Area;real;true;12.11.2025;2654062.273;1192131.539;;
-10251429;Feldli;6056 Kägiswil;1407;Sarnen;OW;Area;real;true;21.11.2025;2662407.697;1197082.829;;
+10251429;Feldli;6056 Kägiswil;1407;Sarnen;OW;Area;real;true;21.11.2025;2662429;1197105;;
 10087396;Brunnmatt;6053 Alpnachstad;1401;Alpnach;OW;Area;real;true;12.11.2025;2663785.838;1199890.5;;
 10251739;Rüti;6072 Sachseln;1406;Sachseln;OW;Place;real;true;12.11.2025;2658835.264;1188315.085;;
 10010455;Städerried;6053 Alpnachstad;1401;Alpnach;OW;Area;real;true;12.11.2025;2664116.531;1200573.606;;
@@ -215978,7 +215979,7 @@
 10180585;Städelimatte;6374 Buochs;1502;Buochs;NW;Area;real;true;12.11.2025;2674441.929;1202073.458;;
 10057115;Niedermättli;6373 Ennetbürgen;1505;Ennetbürgen;NW;Area;real;true;12.11.2025;2674552.257;1205173.668;;
 10170330;La Guérite;1563 Dompierre FR;2053;Belmont-Broye;FR;Area;real;true;27.08.2026;2566288.163;1190102.04;;
-10102086;Les Cheneveyres;1070 Puidoux;5607;Puidoux;VD;Area;real;false;01.09.2026;2548578.324;1152560.967;;
+10102086;Les Cheneveyres;1070 Puidoux;5607;Puidoux;VD;Area;real;false;01.09.2026;2548570.976;1152560.106;;
 10264556;Les Prés de la Combe;1428 Provence;5566;Provence;VD;Area;real;true;16.10.2026;2543987.539;1196375.081;;
 10264576;La Serpillière;2114 Fleurier;6512;Val-de-Travers;NE;Area;real;true;17.11.2026;2534711.83;1193619.397;;
 10264582;Les Mouilles;2075 Wavre, 2087 Cornaux NE;6451;Cornaux;NE;Area;real;true;17.11.2026;2567759.998;1208082.124;;
@@ -217304,7 +217305,7 @@
 10257523;Geberts Schwand;6388 Grafenort;1511;Wolfenschiessen;NW;Area;real;true;12.11.2025;2670748.304;1193321.574;;
 10151062;Sportanlage Eichli;6370 Stans;1509;Stans;NW;Area;real;true;12.11.2025;2670546.488;1202272.166;;
 10090438;Schürmatt;6387 Oberrickenbach;1511;Wolfenschiessen;NW;Area;real;true;12.11.2025;2674021.925;1193766.548;;
-10196333;Alte Gummenbahn;6383 Wiesenberg;1503;Dallenwil;NW;Area;real;true;24.11.2025;2669986.336;1195964.156;;
+10196333;Alte Gummenbahn;6383 Wiesenberg;1503;Dallenwil;NW;Area;real;true;24.11.2025;2669985;1195975;;
 10187840;Unterfell;6387 Oberrickenbach;1511;Wolfenschiessen;NW;Area;real;true;12.11.2025;2674789.526;1192949.553;;
 10021120;Sprengi;6375 Beckenried;1501;Beckenried;NW;Area;real;true;12.11.2025;2677528.011;1201826.483;;
 10104002;Honegg;6373 Ennetbürgen;1505;Ennetbürgen;NW;Area;real;true;12.11.2025;2673363.736;1205310.253;;
@@ -223003,7 +223004,6 @@
 10094032;Untere Atzmännig;8735 Rüeterswil;3342;Eschenbach (SG);SG;Area;real;true;22.08.2026;2718413.698;1237367.155;;
 10023741;Kornau;9243 Jonschwil;3405;Jonschwil;SG;Area;real;true;22.08.2026;2723829.515;1252997.097;;
 10203219;Bursti;9472 Grabserberg;3273;Grabs;SG;Area;real;true;22.08.2026;2747189.851;1227076.938;;
-10264008;Chemin des Crécerelles;1252 Meinier;6629;Meinier;GE;Street;real;true;14.11.2026;2505888;1122386;;
 10087501;Hundwil;9402 Mörschwil;3214;Mörschwil;SG;Area;real;true;22.08.2026;2750670.995;1259972.388;;
 10062700;Siedlung Weidhof;9436 Balgach;3232;Balgach;SG;Area;real;true;22.08.2026;2763603.619;1251840.168;;
 10172269;Schwingerhof;9437 Marbach SG;3253;Marbach (SG);SG;Area;real;true;22.08.2026;2763026.033;1249332.847;;
