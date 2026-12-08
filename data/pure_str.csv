@@ -1175,7 +1175,7 @@
 10068063;Via Marchesa;7013 Domat/Ems;3722;Domat/Ems;GR;Street;real;true;23.07.2024;2753493.372;1188617.36;;
 10194180;Tarpegl;7404 Feldis/Veulden;3673;Domleschg;GR;Street;real;true;23.07.2024;2752775.01;1183901.324;;
 10257834;Alpweg;7307 Jenins;3952;Jenins;GR;Street;real;true;23.07.2024;2761876.437;1208868.276;;
-10165496;Erlahof;7302 Landquart;3955;Landquart;GR;Street;real;false;03.12.2026;2762993.346;1202759.019;;
+10165496;Erlahof;7302 Landquart;3955;Landquart;GR;Street;real;false;08.12.2026;2762993.061;1202759.411;;
 10197275;Löserweg;7402 Bonaduz;3721;Bonaduz;GR;Street;real;true;23.07.2024;2748927.204;1186287.595;;
 10029208;Via Cresta;7152 Sagogn;3581;Sagogn;GR;Street;real;true;23.07.2024;2738481.182;1183684.367;;
 10250399;Via al Volt;6542 Buseno;3804;Buseno;GR;Street;real;true;23.07.2024;2728627.972;1126045.429;;
@@ -7877,7 +7877,7 @@
 10174882;Berglistutz;7270 Davos Platz;3851;Davos;GR;Street;real;true;20.08.2024;2781925.414;1185207.993;;
 10174964;Churweg;7203 Trimmis;3945;Trimmis;GR;Street;real;true;26.11.2024;2760900.142;1195930.509;;
 10108828;La Drossa;7530 Zernez;3746;Zernez;GR;Street;real;true;23.07.2024;2811010.295;1169345.005;;
-10236162;Pravisaschga;7313 St. Margrethenberg;3955;Landquart;GR;Street;real;false;03.12.2026;2758429.041;1202942.059;;
+10236162;Pravisaschga;7313 St. Margrethenberg;3955;Landquart;GR;Street;real;false;08.12.2026;2758501.365;1202988.415;;
 10040313;Via Geinas;7031 Laax GR;3575;Laax;GR;Street;real;true;23.07.2024;2738949.75;1186069.689;;
 10259636;Paliu Canera;7137 Flond, 7138 Surcuolm;3988;Obersaxen Mundaun;GR;Street;real;true;20.08.2024;2730556.455;1180999.525;;
 10175210;Engadinstrasse;7000 Chur;3901;Chur;GR;Street;real;true;26.11.2024;2759414.859;1190881.268;;
@@ -23343,7 +23343,7 @@
 10074638;La Rochette;3975 Randogne;6253;Crans-Montana;VS;Street;real;true;23.07.2024;2605543.893;1129094.698;;
 10168698;Chemin du Joueur;1927 Chemin;6037;Val de Bagnes;VS;Street;real;true;23.07.2024;2573773.557;1104132.277;;10145725
 10204577;Sentier de la Barma;3961 St-Luc;6252;Anniviers;VS;Street;real;true;23.07.2024;2611751.343;1119340.881;;
-10082044;Chemin du Besi;1905 Dorénaz;6212;Dorénaz;VS;Street;real;true;23.07.2024;2570634.365;1110645.179;;
+10082044;Chemin du Besi;1905 Dorénaz;6212;Dorénaz;VS;Street;real;true;08.12.2026;2570634.365;1110645.179;;
 10204587;Sentier de Tsarrire;3961 St-Luc;6252;Anniviers;VS;Street;real;true;23.07.2024;2612255.013;1118859.156;;
 10223927;Route de Vayeplane;1955 Chamoson;6022;Chamoson;VS;Street;real;true;23.07.2024;2583983.177;1116700.171;;
 10166245;Chemin de Chalin;1873 Val-d'Illiez;6157;Val-d'Illiez;VS;Street;real;true;23.07.2024;2558242.458;1117408.225;;
@@ -26887,7 +26887,7 @@
 10153191;Chemin du Vieux-Port;1897 Bouveret;6154;Port-Valais;VS;Street;real;true;23.07.2024;2554942.349;1137311.462;;
 10082362;Bachtoli;3911 Ried-Brig;6008;Ried-Brig;VS;Street;real;true;23.07.2024;2644221.031;1129569.638;;
 10251716;Sideggastrasse;3907 Simplon Dorf;6009;Simplon;VS;Street;real;true;23.07.2024;2647864.489;1116699.844;;
-10176097;Sentier de la Bohême;1914 Isérables;6134;Isérables;VS;Street;real;true;23.07.2024;2585073.763;1112285.129;;
+10176097;Sentier de la Bohême;1914 Isérables;6134;Isérables;VS;Street;real;true;08.12.2026;2585073.763;1112285.106;;
 10196911;Chemin des Abricotiers;1908 Riddes;6139;Riddes;VS;Street;real;true;23.07.2024;2584285.173;1113653.802;;
 10129882;Route du Chadelive;1987 Hérémence;6084;Hérémence;VS;Street;real;true;23.07.2024;2596812.866;1110581.939;;
 10236508;Giratoire des Virottes;1913 Saillon;6140;Saillon;VS;Street;real;true;23.07.2024;2580353.986;1112692.606;;
@@ -26957,7 +26957,7 @@
 10210661;Route de la Pleyeux;1907 Saxon;6141;Saxon;VS;Street;real;true;23.07.2024;2578418.034;1107936.709;;
 10171895;Bémont;1932 Bovernier;6131;Bovernier;VS;Street;real;true;23.07.2024;2571915.655;1102314.22;;
 10041475;Route de Grimisuat;1974 Arbaz;6261;Arbaz;VS;Street;real;true;23.07.2024;2595741.1;1124385.685;;
-10151278;Rue d'Allesse;1905 Dorénaz;6212;Dorénaz;VS;Street;real;true;23.07.2024;2570260.671;1110909.097;;
+10151278;Rue d'Allesse;1905 Dorénaz;6212;Dorénaz;VS;Street;real;true;08.12.2026;2570260.671;1110909.097;;
 10119387;Stadelweg;3906 Saas-Fee;6290;Saas-Fee;VS;Street;real;true;23.07.2024;2637901.386;1106454.256;;
 10126207;Route des Clous;1925 Finhaut;6214;Finhaut;VS;Street;real;true;23.07.2024;2562421.132;1101234.631;;
 10043139;Hauptstrasse;3903 Birgisch;6007;Naters;VS;Street;real;true;23.07.2024;2640858.391;1129921.6;;
@@ -35330,7 +35330,7 @@
 10107263;Chemin Derrière-le-Four;1182 Gilly;5857;Gilly;VD;Street;real;true;23.07.2024;2512154.93;1145894.88;;
 10039889;Chemin des Enchères;1418 Vuarrens;5539;Vuarrens;VD;Street;real;true;23.07.2024;2539522.731;1171522.87;;
 10108614;Rue du Tilleul;1427 Bonvillars;5551;Bonvillars;VD;Street;real;true;23.07.2024;2541377.239;1187905.416;;
-10148164;Route des Mottes;1428 Provence;5566;Provence;VD;Street;real;true;23.07.2024;2545613.699;1193864.978;;
+10148164;Route des Mottes;1428 Provence;5566;Provence;VD;Street;real;true;08.12.2026;2545613.699;1193864.978;;
 10184314;Chemin de la Cocarde;1024 Ecublens VD;5635;Ecublens (VD);VD;Street;real;true;23.07.2024;2532885.595;1153354.361;;
 10055022;Route des Cerisiers;1802 Corseaux;5883;Corseaux;VD;Street;real;true;02.01.2026;2553589.349;1146636.133;;
 10107123;L'Argilleuse;1426 Corcelles-près-Concise;5555;Corcelles-près-Concise;VD;Street;real;true;23.07.2024;2544244.862;1188906.821;;
@@ -36232,7 +36232,7 @@
 10043424;Route du Faubourg;1580 Avenches;5451;Avenches;VD;Street;real;true;31.12.2025;2569785.797;1192022.32;;
 10235558;Chemin du Petit Charbonney;1860 Aigle;5401;Aigle;VD;Street;real;true;23.07.2024;2562510.82;1130050.396;;
 10073516;Route de Saanen;1659 Flendruz, 1660 Château-d'Oex;5841;Château-d'Oex;VD;Street;real;true;02.01.2026;2579418.436;1147346.556;;
-10041556;Chemin du Mont-Aubert;1426 Concise;5554;Concise;VD;Street;real;true;23.07.2024;2542895.016;1191849.784;;
+10041556;Chemin du Mont-Aubert;1426 Concise;5554;Concise;VD;Street;real;true;08.12.2026;2542895.016;1191849.784;;
 10183530;Chemin des Loups;1261 Le Vaud;5731;Le Vaud;VD;Street;real;true;23.07.2024;2507087.38;1148296.829;;
 10163309;Chemin du Châtelard;1613 Maracon;5790;Maracon;VD;Street;real;true;23.07.2024;2556132.306;1155152.546;;10172045
 10038257;Chemin de Champy;1612 Ecoteaux;5805;Oron;VD;Street;real;true;23.07.2024;2555707.938;1154939.201;;
@@ -38801,7 +38801,7 @@
 10045619;Rue de Guillermaux;1530 Payerne;5822;Payerne;VD;Street;real;true;29.07.2024;2561551.755;1185485.106;;
 10144437;Chemin du Vully;1580 Avenches;5451;Avenches;VD;Street;real;true;23.07.2024;2569451.309;1195283.799;;
 10040770;Chemin des Grillons;1277 Borex;5706;Borex;VD;Street;real;true;23.07.2024;2503774.427;1137888.769;;
-10144397;Route de Changebois;1428 Provence;5566;Provence;VD;Street;real;true;23.07.2024;2545626.577;1193402.759;;
+10144397;Route de Changebois;1428 Provence;5566;Provence;VD;Street;real;true;08.12.2026;2545627.831;1193404.013;;
 10194093;Route de la Busine;1325 Vaulion;5765;Vaulion;VD;Street;real;true;30.07.2024;2519514.465;1170087.724;;
 10077168;Place de l'Hôtel-de-Ville;1030 Bussigny;5624;Bussigny;VD;Place;real;true;23.07.2024;2531987.604;1155908.892;;
 10043653;Route d'Exergillod;1866 La Forclaz VD;5409;Ollon;VD;Street;real;true;23.07.2024;2569510.054;1131877.21;;
@@ -40156,7 +40156,7 @@
 10106289;Route du Bugnon;1432 Belmont-sur-Yverdon;5902;Belmont-sur-Yverdon;VD;Street;real;true;23.07.2024;2537684.533;1177267.212;;
 10143710;Au Ferrajoz;1029 Villars-Ste-Croix;5651;Villars-Sainte-Croix;VD;Street;real;true;23.07.2024;2533102.823;1157877.812;;
 10050349;Route de Caux;1823 Glion, 1824 Caux;5886;Montreux;VD;Street;real;true;23.07.2024;2560943.584;1142638.734;;
-10057055;Route de Provence;1428 Mutrux;5563;Mutrux;VD;Street;real;true;23.07.2024;2545774.506;1192749.327;;
+10057055;Route de Provence;1428 Mutrux;5563;Mutrux;VD;Street;real;true;08.12.2026;2545774.217;1192750.339;;
 10043826;Rue de la Bâtie;1852 Roche VD;5413;Roche (VD);VD;Street;real;true;23.07.2024;2561053.217;1134556.175;;
 10049907;Chemin des Châtaigniers;1195 Dully;5855;Dully;VD;Street;real;true;23.07.2024;2512656.37;1142566.725;;
 10168201;Route de Maracon;1612 Ecoteaux;5805;Oron;VD;Street;real;true;18.11.2026;2556026.636;1155135.178;;10164692
@@ -40468,7 +40468,7 @@
 10261374;Chemin de la Rochette;1431 Novalles;5564;Novalles;VD;Street;real;true;01.04.2025;2535434.814;1186934.683;;
 10262112;Rue Senedu Gebru;1022 Chavannes-près-Renens;5627;Chavannes-près-Renens;VD;Street;real;true;08.08.2024;2534371.909;1153150.061;;
 10211761;Chemin de Fontanna David;1806 St-Légier-La Chiésaz, 1807 Blonay;5892;Blonay - Saint-Légier;VD;Street;real;true;23.07.2024;2561873.317;1149534.915;;
-10244537;Chemin Gigi;1426 Concise;5554;Concise;VD;Street;real;true;07.12.2026;2545514.053;1190580.931;;
+10244537;Chemin Gigi;1426 Concise;5554;Concise;VD;Street;real;true;08.12.2026;2545551.711;1190617.952;;
 10153384;Rue des Sources;1148 L'Isle;5486;L'Isle;VD;Street;real;true;23.07.2024;2521124.052;1163497.991;;
 10079773;Chemin des Rochers d'Enhaut;1864 Vers-l'Eglise;5411;Ormont-Dessus;VD;Street;real;true;23.07.2024;2575561.573;1134872.211;;
 10108030;Chemin des Vignes;1026 Echandens;5633;Echandens;VD;Street;real;true;29.07.2024;2530904.502;1153840.578;;
@@ -40616,7 +40616,7 @@
 10116025;Chemin des Fleurettes;1053 Cugy VD;5516;Cugy (VD);VD;Street;real;true;23.07.2024;2539107.001;1159612.554;;
 10101839;Rue Margencel;1860 Aigle;5401;Aigle;VD;Street;real;true;09.10.2026;2563570.69;1129516.156;;
 10116729;Route de l'Allex;1852 Roche VD;5413;Roche (VD);VD;Street;real;true;23.07.2024;2560562.646;1134819.26;;
-10116039;Clos du Château;1426 Corcelles-près-Concise;5555;Corcelles-près-Concise;VD;Street;real;true;07.12.2026;2544166.873;1188539.685;;
+10116039;Clos du Château;1426 Corcelles-près-Concise;5555;Corcelles-près-Concise;VD;Street;real;true;08.12.2026;2544170.901;1188542.799;;
 10076623;Route de la Corbaudaz;1844 Villeneuve VD;5414;Villeneuve (VD);VD;Street;real;true;23.07.2024;2560838.879;1139088.242;;
 10046873;Chemin de la Forge;1185 Mont-sur-Rolle;5859;Mont-sur-Rolle;VD;Street;real;true;23.07.2024;2514858.657;1147304.165;;
 10048384;Chemin des Sources;1175 Lavigny;5637;Lavigny;VD;Street;real;true;23.07.2024;2520404.608;1150665.546;;
@@ -40768,7 +40768,7 @@
 10190127;Chemin du Bochet;1195 Bursinel;5852;Bursinel;VD;Street;real;true;23.07.2024;2512658.942;1143711.832;;
 10043412;Impasse Marc-Aurèle;1580 Avenches;5451;Avenches;VD;Street;real;true;23.07.2024;2569854.987;1192439.029;;
 10107334;Rue du Tilleul;1409 Chanéaz;5693;Montanaire;VD;Street;real;true;23.07.2024;2546881.64;1175652.082;;
-10057056;Chemin de Querquevi;1428 Mutrux;5563;Mutrux;VD;Street;real;true;07.12.2026;2545578.298;1192145.407;;
+10057056;Chemin de Querquevi;1428 Mutrux;5563;Mutrux;VD;Street;real;true;08.12.2026;2545591.266;1192170.546;;
 10157348;Chemin de l'Usine;1820 Montreux;5886;Montreux;VD;Street;real;true;29.10.2024;2560049.545;1142634.086;;
 10045346;Chemin des Pierrettes;1093 La Conversion;5606;Lutry;VD;Street;real;true;23.07.2024;2542282.375;1151996.533;;
 10080208;Chemin du Buisson Sarrasin;1269 Bassins;5703;Bassins;VD;Street;real;true;23.07.2024;2506902.913;1147599.359;;
@@ -41871,7 +41871,7 @@
 10157629;Chemin d'Oubennes;1035 Bournens;5472;Bournens;VD;Street;real;true;23.07.2024;2532983.12;1161687.448;;
 10040724;Rue du Lion-d'Or;1003 Lausanne;5586;Lausanne;VD;Street;real;true;23.07.2024;2538382.872;1152351.823;;
 10090284;Route de Penthaz;1305 Penthalaz;5495;Penthalaz;VD;Street;real;true;23.07.2024;2530524.282;1162630.094;;
-10041272;Ley de Feu;1428 Provence;5566;Provence;VD;Street;real;true;23.07.2024;2545565.223;1193473.717;;
+10041272;Ley de Feu;1428 Provence;5566;Provence;VD;Street;real;true;08.12.2026;2545565.223;1193473.717;;
 10077175;Chemin du Crêt des Pierres;1134 Vufflens-le-Château;5653;Vufflens-le-Château;VD;Street;real;true;23.07.2024;2525906.255;1153293.173;;
 10187029;Route de l'Hôpital;1180 Rolle;5861;Rolle;VD;Street;real;true;23.07.2024;2515901.634;1146383.236;;
 10155305;Route de Lucens;1682 Prévonloup;5683;Prévonloup;VD;Street;real;true;23.07.2024;2557355.471;1172202.143;;
@@ -44911,7 +44911,7 @@
 10040755;Chemin de la Châtaigneraie;1279 Bogis-Bossey;5705;Bogis-Bossey;VD;Street;real;true;03.08.2026;2502000.76;1133876.232;;
 10143419;Chemin des Envers;1070 Puidoux;5607;Puidoux;VD;Street;real;true;23.07.2024;2548386.638;1151807.841;;
 10257470;Route de Berne;1000 Lausanne 25, 1000 Lausanne 26;5586;Lausanne;VD;Street;real;true;26.08.2026;2542649.096;1157294.451;;
-10118599;Chemin du Télégraphe;1428 Provence;5566;Provence;VD;Street;real;true;23.07.2024;2545654.244;1193532.734;;
+10118599;Chemin du Télégraphe;1428 Provence;5566;Provence;VD;Street;real;true;08.12.2026;2545660.119;1193545.383;;
 10144339;Chemin du Rossignol;1585 Salavaux;5464;Vully-les-Lacs;VD;Street;real;true;23.07.2024;2568908.718;1196224.28;;
 10124132;Chemin de la Fontaine;1682 Dompierre VD;5671;Dompierre (VD);VD;Street;real;true;23.07.2024;2557742.682;1173003.438;;
 10041560;Au Village;1426 Corcelles-près-Concise;5555;Corcelles-près-Concise;VD;Street;real;true;29.07.2024;2544304.917;1188713.033;;
@@ -45050,7 +45050,7 @@
 10037194;Chemin du Hameau du Château;1608 Oron-le-Châtel;5805;Oron;VD;Street;real;true;23.07.2024;2554247.34;1158589.319;;
 10040809;Chemin de la Gravière;1291 Commugny;5711;Commugny;VD;Street;real;true;03.08.2026;2502521.209;1131744.156;;
 10043482;Chemin de l'Avenir;1860 Aigle;5401;Aigle;VD;Street;real;true;23.07.2024;2563225.106;1129440.532;;
-10144115;Chemin de la Guérite;1426 Concise;5554;Concise;VD;Street;real;true;07.12.2026;2547715.534;1190880.824;;
+10144115;Chemin de la Guérite;1426 Concise;5554;Concise;VD;Street;real;true;08.12.2026;2547715.803;1190881.959;;
 10093803;Chemin du Frut;1071 Chexbres;5601;Chexbres;VD;Street;real;true;29.07.2024;2549178.005;1148505.598;;
 10180992;Chemin des Ouches;1295 Mies;5723;Mies;VD;Street;real;true;11.11.2025;2502374.074;1128760.773;;
 10035701;Route de la Pale;1026 Denges;5632;Denges;VD;Street;real;true;29.07.2024;2531140.438;1152470.333;;
@@ -46265,7 +46265,7 @@
 10176608;Chemin du Recard;1885 Chesières;5409;Ollon;VD;Street;real;true;23.07.2024;2569583.296;1127976.041;;
 10071097;Route des Mazots;1882 Gryon;5405;Gryon;VD;Street;real;true;23.07.2024;2572537.503;1126401.326;;
 10035614;Chemin de la Fontaine;1121 Bremblens;5622;Bremblens;VD;Street;real;true;23.07.2024;2529220.852;1155322.509;;
-10246554;Chemin des Artisans;1428 Provence;5566;Provence;VD;Street;real;true;23.07.2024;2546032.735;1193848.171;;
+10246554;Chemin des Artisans;1428 Provence;5566;Provence;VD;Street;real;true;08.12.2026;2546032.882;1193848.315;;
 10155112;Chemin de la Barque;1027 Lonay;5638;Lonay;VD;Street;real;true;23.07.2024;2529974.545;1153466.95;;
 10223092;Impasse Bel Horizon;1273 Arzier-Le Muids;5702;Arzier-Le Muids;VD;Street;real;true;23.07.2024;2505255.024;1146017.866;;
 10101105;Chemin des Sports;1268 Begnins;5704;Begnins;VD;Street;real;true;23.07.2024;2508372.344;1143722.502;;
@@ -49127,7 +49127,7 @@
 10080152;Chemin des Délices;1006 Lausanne;5586;Lausanne;VD;Street;real;true;21.03.2025;2537823.26;1151642.763;;
 10043547;Rue de la Servanne;1880 Bex;5402;Bex;VD;Street;real;true;29.07.2024;2567436.379;1122052.104;;
 10035385;Grand-Rue;1302 Vufflens-la-Ville;5503;Vufflens-la-Ville;VD;Street;real;true;23.07.2024;2531093.82;1158627.517;;
-10148171;Rue du Clos;1428 Provence;5566;Provence;VD;Street;real;true;23.07.2024;2545791.966;1193640.981;;
+10148171;Rue du Clos;1428 Provence;5566;Provence;VD;Street;real;true;08.12.2026;2545791.566;1193640.656;;
 10043996;Chemin des Moulins;1188 St-George;5434;Saint-George;VD;Street;real;true;11.04.2025;2510276.444;1151827.508;;
 10257436;Route du Village;1113 St-Saphorin-sur-Morges;5634;Echichens;VD;Street;real;true;26.08.2026;2527026.883;1155415.288;;
 10096724;Ruelle de la Catelle;1114 Colombier VD;5634;Echichens;VD;Street;real;true;23.07.2024;2526018.34;1156566.529;;
@@ -50234,7 +50234,7 @@
 10206515;Chemin des Ruches;1295 Tannay;5729;Tannay;VD;Street;real;true;23.07.2024;2502836.76;1129453.262;;
 10047015;Chemin de Chatifeuillet;1052 Le Mont-sur-Lausanne;5587;Le Mont-sur-Lausanne;VD;Street;real;true;17.09.2024;2539044.707;1157991.641;;
 10097684;Rue Es Prises;1422 Grandson;5561;Grandson;VD;Street;real;true;23.07.2024;2538074.314;1183039.225;;
-10199768;Route de la Côte;1428 Provence;5566;Provence;VD;Street;real;true;23.07.2024;2545876.647;1193523.786;;
+10199768;Route de la Côte;1428 Provence;5566;Provence;VD;Street;real;true;08.12.2026;2545877.281;1193525.04;;
 10097049;Route de Prénoud;1880 Bex;5402;Bex;VD;Street;real;true;23.07.2024;2568327.172;1120840.816;;
 10058350;Place de la Concorde;1530 Payerne;5822;Payerne;VD;Place;real;true;23.07.2024;2561816.657;1185567.904;;
 10207331;Chemin des Jonchets;1030 Bussigny;5624;Bussigny;VD;Street;real;true;23.07.2024;2531844.844;1156021.987;;
@@ -97606,7 +97606,6 @@
 10222364;Chemin du Petit-Bouchet;1202 Genève;6621;Genève;GE;Street;real;true;31.08.2026;2498302.239;1119185.165;;
 10105163;Chemin des Tanquons;1237 Avully;6603;Avully;GE;Street;real;true;23.07.2024;2490101.625;1113811.365;;
 10101432;Rue Rodolphe-TOEPFFER;1206 Genève;6621;Genève;GE;Street;real;true;23.07.2024;2500808.742;1117164.961;;
-10235336;Parc Surville;1213 Petit-Lancy;6628;Lancy;GE;Street;real;true;05.12.2026;2498665.422;1116466.038;;
 10046924;Chemin de la Planche-d'Aire;1212 Grand-Lancy;6631;Onex;GE;Street;real;true;23.07.2024;2497083.545;1114828.255;;
 10133721;Rue De-CHATEAUBRIAND;1202 Genève;6621;Genève;GE;Street;real;true;29.07.2024;2500628.455;1119151.203;;
 10101302;Chemin de la Fruitière;1239 Collex;6615;Collex-Bossy;GE;Street;real;true;23.07.2024;2498547.764;1125292.017;;
@@ -99385,10 +99384,10 @@
 10235219;Rue du Temple;2114 Fleurier;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2535233.745;1195042.752;;
 10135204;Route de Perreux;2017 Boudry;6404;Boudry;NE;Street;real;true;05.01.2026;2553265.146;1199388.502;;
 10107190;Rue de la Poste;2013 Colombier NE;6416;Milvignes;NE;Street;real;true;23.07.2024;2555893.471;1201725.306;;
-10092501;Le Quartier;2405 La Chaux-du-Milieu;6435;La Chaux-du-Milieu;NE;Street;real;true;07.12.2026;2546326.236;1208329.437;;
+10092501;Le Quartier;2405 La Chaux-du-Milieu;6435;La Chaux-du-Milieu;NE;Street;real;true;08.12.2026;2546326.236;1208329.437;;
 10034390;Chemin des Chipres;2525 Le Landeron;6455;Le Landeron;NE;Street;real;true;23.07.2024;2571357.138;1211984.965;;
 10235179;Rue du Verger;2014 Bôle;6416;Milvignes;NE;Street;real;true;23.07.2024;2554868.139;1201810.322;;
-10186181;Rue de la Foule;2400 Le Locle;6436;Le Locle;NE;Street;real;true;07.12.2026;2547220.839;1211750.239;;
+10186181;Rue de la Foule;2400 Le Locle;6436;Le Locle;NE;Street;real;true;08.12.2026;2547220.839;1211750.239;;
 10132451;Chemin Mon Loisir;2208 Les Hauts-Geneveys;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2556740.341;1210497.456;;
 10049842;Rue des Jonquilles;2053 Cernier;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2558720.896;1211874.833;;
 10103072;Chemin du Tombet;2057 Villiers;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2564556.463;1213960.605;;
@@ -99567,7 +99566,7 @@
 10198051;Passage du Parc;2052 La Vue-des-Alpes;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2557205.914;1213705.253;;
 10235158;Chemin du Verger;2052 Fontainemelon;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2558324.919;1211711.471;;
 10049814;Rue du Musée;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2561388.618;1204428.197;;
-10044264;Rue de la Fusion;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2552847.705;1216640.374;;
+10044264;Rue de la Fusion;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2552846.884;1216641.187;;
 10077547;Chemin des Ravières;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2559335.771;1204300.867;;
 10105808;Chemin de la Roussette;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;23.07.2024;2555441.797;1199425.068;;
 10099545;Rue des Prélards;2088 Cressier NE;6452;Cressier (NE);NE;Street;real;true;23.07.2024;2568833.994;1210638.793;;
@@ -99634,7 +99633,7 @@
 10167680;Chemin du Canal;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;23.07.2024;2555294.14;1200076.087;;
 10098379;Passage des Artisans;2046 Fontaines NE;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2559145.737;1210568.713;;
 10048273;Rue du 1er Mars;2206 Les Geneveys-sur-Coffrane;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2555239.528;1207236.824;;
-10193687;Passage de Firminy;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2553171.267;1216471.968;;
+10193687;Passage de Firminy;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2553171.991;1216471.186;;
 10098836;Rue des Fleurs;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2554042.694;1217664.037;;
 10048363;La Verpillière;2113 Boveresse;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2535971.493;1196585.007;;
 10260449;Chemin de la Vy Marchand;2063 Fenin, 2063 Vilars NE, 2065 Savagnier;6487;Val-de-Ruz;NE;Street;real;true;07.04.2025;2561639.461;1209009.02;;
@@ -99680,7 +99679,7 @@
 10048766;Rue de la Montagnette;2114 Fleurier;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2534733.188;1194399.277;;
 10155071;Rue Abraham-Louis-Breguet;2400 Le Locle;6436;Le Locle;NE;Street;real;true;23.07.2024;2547002.557;1212333.808;;
 10167776;Rue du Clos;2416 Les Brenets;6436;Le Locle;NE;Street;real;true;23.07.2024;2544231.761;1213137;;
-10222957;Rue des Armes-Réunies;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2553092.333;1216781.627;;
+10222957;Rue des Armes-Réunies;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2553091.639;1216782.348;;
 10222936;Chemin Jules-Perrenoud;2053 Cernier;6487;Val-de-Ruz;NE;Street;real;true;03.09.2024;2559056.487;1212048.417;;
 10060031;Chemin des Mûriers;2013 Colombier NE;6416;Milvignes;NE;Street;real;true;23.07.2024;2555784.076;1201531.802;;
 10047801;Chemin des Uttins;2013 Colombier NE;6416;Milvignes;NE;Street;real;true;23.07.2024;2556398.791;1201985.631;;
@@ -99756,7 +99755,7 @@
 10159503;Impasse de l'Etang;2206 Les Geneveys-sur-Coffrane;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2555928.435;1207436.675;;
 10259710;Chemin Maîtreta;2035 Corcelles NE;6458;Neuchâtel;NE;Street;real;true;08.10.2026;2557349.412;1204589.131;;
 10121257;Route de l'Etoile;2023 Gorgier;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2549457.339;1195795.695;;
-10118046;Chemin du Châble;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;07.12.2026;2563849.466;1206702.591;;
+10118046;Chemin du Châble;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;08.12.2026;2563849.466;1206702.591;;
 10098839;Rue des Régionaux;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2553744.499;1216686.048;;
 10049825;Vy-d'Etra;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;29.07.2024;2563680.494;1206690.059;;
 10079177;Chemin de la Chênaie;2034 Peseux;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2558735.368;1204397.265;;
@@ -100117,7 +100116,7 @@
 10044049;Citadelle;2316 Les Ponts-de-Martel;6437;Les Ponts-de-Martel;NE;Street;real;true;23.07.2024;2546168.665;1205632.176;;
 10208803;Rue Max-Petitpierre;2108 Couvet;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2539102.214;1197292.067;;
 10223001;La Charrière;2115 Buttes;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2532435.947;1193519.774;;
-10098382;Chemin des Crotêts;2206 Les Geneveys-sur-Coffrane;6487;Val-de-Ruz;NE;Street;real;true;07.12.2026;2554662.838;1206964.824;;
+10098382;Chemin des Crotêts;2206 Les Geneveys-sur-Coffrane;6487;Val-de-Ruz;NE;Street;real;true;08.12.2026;2554654.562;1206953.815;;
 10177118;Quartier du Pâquier;2123 St-Sulpice NE;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2533074.979;1195666.498;;
 10235199;Rue des Moulins;2108 Couvet;6512;Val-de-Travers;NE;Street;real;true;26.10.2026;2538886.232;1197455.702;;
 10222876;Chemin des Crapauds;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;23.07.2024;2555333.443;1199167.718;;
@@ -100161,7 +100160,7 @@
 10040135;La Corbatière;2314 La Sagne NE;6423;La Sagne;NE;Street;real;true;26.10.2026;2553818.334;1212405.68;;
 10034078;Rue des Troncs;2034 Peseux;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2558573.016;1203836.316;;
 10049805;Rue des Parcs;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;29.07.2024;2560415.305;1204669.992;;
-10143800;Le Crêtet;2316 Les Ponts-de-Martel;6437;Les Ponts-de-Martel;NE;Street;real;true;07.12.2026;2546519.86;1205885.796;;
+10143800;Le Crêtet;2316 Les Ponts-de-Martel;6437;Les Ponts-de-Martel;NE;Street;real;true;08.12.2026;2546560.923;1205919.479;;
 10260452;Courte Raie;2208 Les Hauts-Geneveys;6487;Val-de-Ruz;NE;Street;real;true;12.11.2025;2557271.863;1210555.54;;
 10049886;Rue de la Côte;2052 Fontainemelon;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2557809.335;1211767.97;;
 10047029;Esplanade Léopold-Robert;2000 Neuchâtel;6458;Neuchâtel;NE;Place;real;true;23.07.2024;2561726.189;1204592.144;;
@@ -100230,7 +100229,7 @@
 10049873;Chemin de la Promenade;2056 Dombresson;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2563309.189;1213616.768;;
 10050053;Chemin des Tannes;2523 Lignières;6456;Lignières;NE;Street;real;true;23.07.2024;2571899.164;1214877.906;;
 10223004;Chemin de la Sombaille;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2553654.324;1218182.429;;
-10138962;Vy Marchand;2063 Fenin;6487;Val-de-Ruz;NE;Street;real;true;07.12.2026;2560441.315;1207606.746;;
+10138962;Vy Marchand;2063 Fenin;6487;Val-de-Ruz;NE;Street;real;true;08.12.2026;2560441.305;1207606.706;;
 10039585;Rue du Bas;2036 Cormondrèche;6458;Neuchâtel;NE;Street;real;true;29.07.2024;2556808.879;1203364.173;;
 10050102;Rue Sandoz-Travers;2105 Travers;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2541779.861;1199238.368;;
 10079184;La Chassagnettaz;2019 Chambrelien;6413;Rochefort;NE;Street;real;true;23.07.2024;2552754.963;1202237.544;;
@@ -100270,7 +100269,7 @@
 10049823;Ruelle Dublé;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2561290.732;1204575.986;;
 10222885;Chemin de la Croix;2019 Rochefort;6413;Rochefort;NE;Street;real;true;23.07.2024;2552079.863;1203717.316;;
 10159401;Clos du Village;2028 Vaumarcus;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2547767.182;1192075.329;;
-10092541;Route du Moulin;2087 Cornaux NE;6451;Cornaux;NE;Street;real;true;07.12.2026;2568360.933;1209823.991;;
+10092541;Route du Moulin;2087 Cornaux NE;6451;Cornaux;NE;Street;real;true;08.12.2026;2568360.933;1209823.991;;
 10047736;Les Grandes-Ruelles;2012 Auvernier;6416;Milvignes;NE;Street;real;true;23.07.2024;2557123.188;1202942.352;;
 10049769;Rue Caselle;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2559066.903;1204086.525;;
 10045379;Chemin des Malpierres;2400 Le Locle;6436;Le Locle;NE;Street;real;true;23.07.2024;2546730.333;1212167.033;;
@@ -100482,7 +100481,7 @@
 10102400;La Résidence;2043 Boudevilliers;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2558277.784;1208448.916;;
 10161517;Ruelle Vaucher;2114 Fleurier;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2534615.305;1194870.03;;
 10242975;Rue des Forains;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;12.05.2025;2554277.002;1217436.008;;
-10045368;Le Cachot;2405 La Chaux-du-Milieu;6435;La Chaux-du-Milieu;NE;Street;real;true;07.12.2026;2541470.047;1205835.025;;
+10045368;Le Cachot;2405 La Chaux-du-Milieu;6435;La Chaux-du-Milieu;NE;Street;real;true;08.12.2026;2541469.383;1205834.709;;
 10079482;Rue Winkelried;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2553324.506;1215707.219;;
 10047824;Pont-de-Rugenet;2035 Corcelles NE;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2556194.079;1203783;;
 10049795;Rue de la Coquemène;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2559131.03;1203534.105;;
@@ -100495,7 +100494,7 @@
 10098117;Quartier du Pont;2123 St-Sulpice NE;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2533209.611;1195789.019;;
 10099127;Le Champ-du-Noud;2416 Les Brenets;6436;Le Locle;NE;Street;real;true;23.07.2024;2544236.754;1213396.067;;
 10195334;Chemin de la Papeterie;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2559152.319;1203808.378;;
-10251836;Passage Jenny Humbert-Droz;2053 Cernier;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2559269.272;1212148.542;;
+10251836;Passage Jenny Humbert-Droz;2053 Cernier;6487;Val-de-Ruz;NE;Street;real;true;08.12.2026;2559269.271;1212148.781;;
 10121651;Rue des Envers;2400 Le Locle;6436;Le Locle;NE;Street;real;true;29.07.2024;2547680.288;1212000.378;;
 10040083;Rue Neuve;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;29.07.2024;2553870.936;1217113.962;;
 10177951;Rue du Temple-Neuf;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2561253.324;1204585.244;;
@@ -100548,7 +100547,7 @@
 10177949;Rue des Amandiers;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2559293.164;1203820.344;;
 10049798;Rue de la Raffinerie;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2561194.35;1204786.793;;
 10098066;Chemin des Ecoliers;2013 Colombier NE;6416;Milvignes;NE;Street;real;true;23.07.2024;2555731.818;1201926.602;;
-10104868;Chemin-Blanc;2400 Le Locle;6436;Le Locle;NE;Street;real;true;07.12.2026;2547204.326;1210965.83;;
+10104868;Chemin-Blanc;2400 Le Locle;6436;Le Locle;NE;Street;real;true;08.12.2026;2547204.326;1210965.83;;
 10178232;Chemin du Signal;2067 Chaumont;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2563683.007;1209198.854;;
 10079243;Chemin du Crêt-Perrelet;2400 Le Locle;6436;Le Locle;NE;Street;real;true;21.09.2026;2547388.9;1212012.613;;
 10098319;Rue de Comba-Borel;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2560879.911;1204941.822;;
@@ -101037,7 +101036,7 @@
 10049827;Chemin de la Seigneurie;2067 Chaumont;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2562570.187;1207961.361;;
 10259685;Chemin du Gîte;2034 Peseux;6458;Neuchâtel;NE;Street;real;true;29.07.2024;2558504.237;1205652.031;;
 10060034;Chemin des Vignes;2035 Corcelles NE;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2556442.772;1203809.133;;
-10044042;Petit-Martel;2316 Les Ponts-de-Martel, 2316 Petit-Martel;6437;Les Ponts-de-Martel;NE;Street;real;true;07.12.2026;2548029.388;1206831.963;;
+10044042;Petit-Martel;2316 Les Ponts-de-Martel, 2316 Petit-Martel;6437;Les Ponts-de-Martel;NE;Street;real;true;08.12.2026;2548041.928;1206831.275;;
 10048782;Rue du Terreau;2112 Môtiers NE;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2536839.407;1195614.735;;
 10179362;Rue du Moulin;2103 Noiraigue;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2545735.471;1200921.673;;
 10048543;Crêt du Mont d'Amin;2053 Cernier;6487;Val-de-Ruz;NE;Street;real;true;03.09.2024;2559026.021;1212160.268;;
@@ -101140,7 +101139,7 @@
 10235182;Ruelle du Temple;2112 Môtiers NE;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2537025.481;1195975.617;;
 10040092;Rue de l'Eclair;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;29.07.2024;2551992.286;1215937.8;;
 10222985;Rue du Roulage;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2553517.509;1216740.456;;
-10092525;Rue Le Corbusier;2400 Le Locle;6436;Le Locle;NE;Street;real;true;07.12.2026;2547022.987;1211376.51;;
+10092525;Rue Le Corbusier;2400 Le Locle;6436;Le Locle;NE;Street;real;true;08.12.2026;2547023.138;1211375.967;;
 10159414;Chemin du Grand-Borel;2067 Chaumont;6487;Val-de-Ruz;NE;Street;real;true;29.07.2024;2562551.422;1208618.632;;
 10260437;Chemin de la Roche Blanche;2149 Brot-Dessous;6413;Rochefort;NE;Street;real;true;29.07.2024;2548379.846;1201584.252;;
 10241622;Chemin Le Merveilleux;2067 Chaumont;6458;Neuchâtel;NE;Street;real;true;11.11.2024;2561721.244;1207707.841;;
@@ -101172,11 +101171,11 @@
 10191303;Route de l'Areuse;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;23.07.2024;2555392.306;1199994.442;;
 10045321;Ruelle du Repos;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2554107.372;1216827.754;;
 10099390;Rue des Coteaux;2034 Peseux;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2558406.032;1204098.238;;
-10092499;La Forge;2405 La Chaux-du-Milieu;6435;La Chaux-du-Milieu;NE;Street;real;true;07.12.2026;2544592.722;1207410.232;;
+10092499;La Forge;2405 La Chaux-du-Milieu;6435;La Chaux-du-Milieu;NE;Street;real;true;08.12.2026;2544592.557;1207409.754;;
 10040143;Les Champs-Ethévenots;2416 Les Brenets;6436;Le Locle;NE;Street;real;true;29.07.2024;2544713.326;1213645.662;;
 10168552;Rue des Tilleuls;2027 Fresens;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2547364.924;1193288.753;;
 10186185;Grenier;2316 Les Ponts-de-Martel;6437;Les Ponts-de-Martel;NE;Street;real;true;23.07.2024;2546344.995;1205649.814;;
-10045305;Rue du Commerce;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2553378.865;1216408.877;;
+10045305;Rue du Commerce;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2553377.98;1216408.144;;
 10235188;Chemin de la Sagne;2024 St-Aubin-Sauges;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2549380.34;1194260.68;;
 10099392;Rue du Réservoir;2034 Peseux;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2558145.752;1204737.894;;
 10097796;Chemin des Monts;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2553077.381;1217988.417;;
@@ -101412,7 +101411,7 @@
 10118045;Rue du Foyer;2400 Le Locle;6436;Le Locle;NE;Street;real;true;23.07.2024;2548056.595;1211954.318;;
 10047732;Chemin des Rochettes;2012 Auvernier;6416;Milvignes;NE;Street;real;true;23.07.2024;2557319.679;1203210.304;;
 10115949;Rue du Midi;2108 Couvet;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2538936.199;1197256.576;;
-10222931;Rue du Casino;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2553711.947;1216873.831;;
+10222931;Rue du Casino;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2553712.382;1216873.326;;
 10077814;Rue Frédéric-Carl-de-Marval;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2563524.545;1206065.403;;
 10235127;Rue du Pont;2105 Travers;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2541685.38;1198822.64;;
 10121667;Le Crêt;2126 Les Verrières;6511;Les Verrières;NE;Street;real;true;23.07.2024;2528142.743;1195605.127;;
@@ -101499,7 +101498,7 @@
 10179358;Rue des Petits-Clos;2114 Fleurier;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2534967.632;1195267.162;;
 10099107;Route des Jopesses;2036 Cormondrèche;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2556116.75;1203428.268;;
 10097875;Rue du Crêt-de-la-Fin;2023 Gorgier, 2024 St-Aubin-Sauges;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2549642.443;1194387.344;;
-10045304;Rue du Collège;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2554445.934;1217698.258;;
+10045304;Rue du Collège;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2554445.934;1217698.258;;
 10092520;Rue Andrié;2400 Le Locle;6436;Le Locle;NE;Street;real;true;26.10.2026;2547734.756;1212112.809;;
 10186195;Les Côtes;2525 Le Landeron;6455;Le Landeron;NE;Street;real;true;23.07.2024;2571348.223;1212229.363;;
 10040055;Chemin des Kikajons;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.10.2024;2554149.971;1218216.875;;
@@ -101507,7 +101506,7 @@
 10235217;Rue du Stand;2053 Cernier;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2559231.5;1212391.861;;
 10259686;Chemin de Pierre Gelée;2034 Peseux;6458;Neuchâtel;NE;Street;real;true;05.05.2026;2558452.787;1204883.871;;
 10099405;Rue de la Fontanette;2024 St-Aubin-Sauges;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2548617.379;1193274.375;;
-10097889;Rue de la Fontaine;2416 Les Brenets;6436;Le Locle;NE;Street;real;true;07.12.2026;2544384.638;1213216.907;;
+10097889;Rue de la Fontaine;2416 Les Brenets;6436;Le Locle;NE;Street;real;true;08.12.2026;2544384.638;1213216.907;;
 10099410;Boucle des Herses;2322 Le Crêt-du-Locle;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2550859.176;1214004.597;;
 10034023;Chemin des Joyeuses;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;23.07.2024;2554513.764;1198749.702;;
 10048259;Ruelle de la Baratte;2046 Fontaines NE;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2559111.323;1210506.372;;
@@ -101560,7 +101559,7 @@
 10135473;Impasse des Cerisiers;2037 Montezillon;6413;Rochefort;NE;Street;real;true;23.07.2024;2554736.034;1204636.038;;
 10034071;Grand'Rue;2034 Peseux;6458;Neuchâtel;NE;Street;real;true;29.07.2024;2558174.713;1204155.49;;
 10099379;En Seraize;2023 Gorgier, 2025 Chez-le-Bart;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2550726.455;1196038.424;;
-10115034;Rue de la Châtellenie;2072 St-Blaise;6513;Laténa;NE;Street;real;true;07.12.2026;2565887.236;1207177.924;;
+10115034;Rue de la Châtellenie;2072 St-Blaise;6513;Laténa;NE;Street;real;true;08.12.2026;2565887.236;1207177.924;;
 10183135;Rue Louis-de-Meuron;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2566341.069;1206587.12;;
 10165753;Chemin de la Passe;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;04.01.2026;2564671.823;1207263.621;;
 10050083;Rue de la Gare;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2567506.381;1206510.766;;
@@ -101579,7 +101578,7 @@
 10050074;Impasse Membru;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2566598.395;1206578.14;;
 10049833;Chemin de Montsoufflet;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2565168.02;1207310.649;;
 10140750;Verger Clottu;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;04.01.2026;2564519.038;1207182.682;;
-10050082;Rue de la Falaise;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;07.12.2026;2566654.668;1206393.508;;
+10050082;Rue de la Falaise;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;08.12.2026;2566642.774;1206383.758;;
 10177954;Ruelle Crible;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2565576.906;1206953.737;;
 10061183;Rue du Fournier;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2566589.579;1206541.547;;
 10136029;Chemin de l'Ouchette;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2567048.559;1206246.61;;
@@ -101602,7 +101601,7 @@
 10061201;Rue de Vigner;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2565888.574;1207063.277;;
 10099365;Rue de Lahire;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2565929.83;1207423.701;;
 10049671;Rue du Closel;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2567202.604;1206446.291;;
-10050081;Rue de Foinreuse;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;07.12.2026;2566571.247;1206518.037;;
+10050081;Rue de Foinreuse;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;08.12.2026;2566571.365;1206517.918;;
 10241616;Chemin des Biolles;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2566947.25;1207330.501;;
 10034383;Route de Beaumont;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;04.01.2026;2564759.755;1206885.745;;
 10050079;Rue Paul-Vouga;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2567851.475;1206370.68;;
@@ -101625,11 +101624,11 @@
 10107202;Rue des Essertons;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2567412.789;1206478.986;;
 10183133;Route du Brel;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;04.01.2026;2564862.096;1206989.489;;
 10049835;Chemin des Fourches;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2566262.946;1207784.68;;
-10050088;Chemin du Tertre;2072 St-Blaise;6513;Laténa;NE;Street;real;true;07.12.2026;2565453.641;1207122.012;;
+10050088;Chemin du Tertre;2072 St-Blaise;6513;Laténa;NE;Street;real;true;08.12.2026;2565453.641;1207122.012;;
 10258346;Route de Chaumont;2067 Chaumont;6513;Laténa;NE;Street;real;true;04.01.2026;2565686.671;1212630.578;;
 10045401;Rue de Beau-Site;2400 Le Locle;6436;Le Locle;NE;Street;real;true;23.07.2024;2547994.807;1211991.371;;
 10045242;Boulevard de la Liberté;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;27.05.2025;2553880.209;1216075.53;;
-10040079;Rue Jacob-Brandt;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2552856.676;1215905.151;;
+10040079;Rue Jacob-Brandt;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2552986.444;1216016.145;;
 10049852;Rue Jean-Labran;2054 Chézard-St-Martin;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2560782.085;1212768.307;;
 10061174;Rue Laurent-Péroud;2088 Cressier NE;6452;Cressier (NE);NE;Street;real;true;23.07.2024;2569460.507;1211207.568;;
 10049841;Rue de Pommeret;2053 Cernier;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2558923.678;1211866.494;;
@@ -101657,8 +101656,8 @@
 10034034;Rue des Coteaux;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;08.10.2026;2554841.44;1199133.615;;
 10103079;Quartier de la Joux;2123 St-Sulpice NE;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2532730.454;1195717.651;;
 10045387;Chemin de l'Argillat;2400 Le Locle;6436;Le Locle;NE;Street;real;true;12.10.2026;2547797.512;1211803.563;;
-10260486;Petit Chaumont;2067 Chaumont;6487;Val-de-Ruz;NE;Street;real;true;07.12.2026;2563310.961;1209340.518;;
-10045411;Rue de l'Avenir;2400 Le Locle;6436;Le Locle;NE;Street;real;true;07.12.2026;2547300.763;1211653.696;;
+10260486;Petit Chaumont;2067 Chaumont;6487;Val-de-Ruz;NE;Street;real;true;08.12.2026;2563313.584;1209342.497;;
+10045411;Rue de l'Avenir;2400 Le Locle;6436;Le Locle;NE;Street;real;true;08.12.2026;2547300.763;1211654.106;;
 10048800;Route de la Taille;2053 Cernier, 2054 Chézard-St-Martin;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2559977.337;1212356.927;;
 10049826;Chemin de la Combe-d'Enges;2067 Chaumont;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2565378.137;1211528.677;;
 10098851;Résidence Helvétie;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;29.07.2024;2553024.934;1215624.298;;
@@ -101721,7 +101720,7 @@
 10098079;Chemin des Cent-Pas;2035 Corcelles NE;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2557734.703;1203905.788;;
 10099115;Chemin des Pâles;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;23.07.2024;2554879.336;1199560.017;;
 10049824;Ruelle des Chaudronniers;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2561165.591;1204593.09;;
-10092505;Chemin des Carabiniers;2400 Le Locle;6436;Le Locle;NE;Street;real;true;07.12.2026;2546680.674;1210841.094;;
+10092505;Chemin des Carabiniers;2400 Le Locle;6436;Le Locle;NE;Street;real;true;08.12.2026;2546681.211;1210840.052;;
 10216629;Champ Jallaz;2523 Lignières;6456;Lignières;NE;Street;real;true;23.07.2024;2571619.854;1216012.709;;
 10046473;Rue des Prés;2017 Boudry;6404;Boudry;NE;Street;real;true;31.03.2025;2553440.859;1200235.216;;
 10097878;Rue de la Reusière;2024 St-Aubin-Sauges;6417;La Grande Béroche;NE;Street;real;true;05.02.2026;2549087.108;1194030.744;;
@@ -102165,7 +102164,7 @@
 10050070;Chemin des Epinettes;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2566515.829;1207120.896;;
 10115738;Route des Longschamps;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;04.01.2026;2564391.927;1206848.522;;
 10165754;Chemin du Dernier-Batz;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;04.01.2026;2564656.255;1206757.56;;
-10165755;Passage des Longschamps;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;07.12.2026;2564276.386;1206879.259;;
+10165755;Passage des Longschamps;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;08.12.2026;2564276.386;1206879.259;;
 10049831;Avenue de la Gare;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2565529.435;1206967.603;;
 10115925;Chemin du Crêt;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2568348.708;1206646.081;;
 10165752;Route de Monpy;2073 Enges;6513;Laténa;NE;Street;real;true;04.01.2026;2568624.344;1214968.166;;
@@ -102178,18 +102177,18 @@
 10050084;Passage des Francs-Sujets;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2565919.997;1207302.218;;
 10186190;Chemin du Rafour;2073 Enges;6513;Laténa;NE;Street;real;true;04.01.2026;2567505.119;1211897.305;;
 10034386;Sous-les-Buis;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;04.01.2026;2564161.614;1207108.641;;
-10135483;Chemin du Buisson;2072 St-Blaise;6513;Laténa;NE;Street;real;true;07.12.2026;2567140.8;1207981.752;;
+10135483;Chemin du Buisson;2072 St-Blaise;6513;Laténa;NE;Street;real;true;08.12.2026;2567140.8;1207981.753;;
 10034384;Rue de la Croix-d'Or;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;04.01.2026;2564521.099;1207010.797;;
 10099546;Chemin de Fillieux;2073 Enges;6513;Laténa;NE;Street;real;true;04.01.2026;2567480.398;1211862.521;;
 10135228;Chemin des Poudrettes;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2566220.82;1207368.338;;
 10098291;Ruelle Alfred-Jeanhenry;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2566620.184;1206534.872;;
 10034379;Chemin du Château;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;04.01.2026;2564612.799;1206937.139;;
 10061195;Avenue Bachelin;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2565656.842;1206926.303;;
-10034382;Rouges-Terres;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;07.12.2026;2564659.553;1206739.321;;
+10034382;Rouges-Terres;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;08.12.2026;2564659.553;1206739.321;;
 10118554;Chemin des Lacustres;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2567763.2;1206153.62;;
 10077832;Les Broillets;2075 Thielle;6513;Laténa;NE;Street;real;true;23.05.2026;2568864.426;1207885.479;;
 10079558;Verger-en-Joran;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2566522.181;1206500.96;;
-10099621;Ruelle des Voûtes;2072 St-Blaise;6513;Laténa;NE;Street;real;true;07.12.2026;2565871.728;1207220.441;;
+10099621;Ruelle des Voûtes;2072 St-Blaise;6513;Laténa;NE;Street;real;true;08.12.2026;2565871.451;1207220.086;;
 10107210;Chemin du Ruau;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2565942.496;1207636.815;;
 10099366;Rue de la Dîme;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2565939.217;1207311.498;;
 10098284;Chemin de la Ramée;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2566462.628;1206357.856;;
@@ -102201,14 +102200,14 @@
 10098281;Rue du Moulin Navilot;2523 Lignières;6456;Lignières;NE;Street;real;true;23.07.2024;2571472.148;1215603.473;;
 10092519;Chemin des Roches-Voumard;2400 Le Locle;6436;Le Locle;NE;Street;real;true;23.07.2024;2546187.883;1211917.277;;
 10098401;Rue de la Gachette;2065 Savagnier;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2563308.851;1210645.967;;
-10192576;Passage de Ronchamp;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2553107.558;1216415.457;;
+10192576;Passage de Ronchamp;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2553107.459;1216415.613;;
 10061205;Rue François-Jaques;2114 Fleurier;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2534659.093;1195361.019;;
 10113931;Route de Balleau;2416 Les Brenets;6436;Le Locle;NE;Street;real;true;25.08.2026;2545954.791;1213035.268;;
 10107191;Chemin de Roqueval;2035 Corcelles NE;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2557342.878;1203814.73;;
 10049321;Rue du Commerce;2208 Les Hauts-Geneveys;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2557136.636;1210900.383;;
 10235144;Rue de la Gare;2105 Travers;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2541900.557;1199187.308;;
 10076124;Rue Charles-L'Eplattenier;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2554892.746;1217612.548;;
-10097797;Chemin des Prés-Verts;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2555038.214;1216075.97;;
+10097797;Chemin des Prés-Verts;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2555038.214;1216075.97;;
 10241611;Passage de l'Ancienne-école-normale;2034 Peseux;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2558280.769;1204283.022;;
 10169761;Impasse du Levant;2114 Fleurier;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2535194.976;1195103.299;;
 10222873;Place du Bois;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Place;real;true;23.07.2024;2554018.492;1217388.301;;
@@ -103010,7 +103009,7 @@
 10079252;Rue Henry-Grandjean;2400 Le Locle;6436;Le Locle;NE;Street;real;true;23.07.2024;2547449.368;1211929.843;;
 10049697;Chemin des Prises;2108 Couvet;6512;Val-de-Travers;NE;Street;real;true;26.10.2026;2539295.538;1197326.805;;
 10113930;La Grande-Fin;2037 Montezillon;6413;Rochefort;NE;Street;real;true;23.07.2024;2554463.879;1204298.181;;
-10115851;Rue du Centre;2405 La Chaux-du-Milieu;6435;La Chaux-du-Milieu;NE;Street;real;true;07.12.2026;2544138.895;1207179.543;;
+10115851;Rue du Centre;2405 La Chaux-du-Milieu;6435;La Chaux-du-Milieu;NE;Street;real;true;08.12.2026;2544137.93;1207179.064;;
 10049684;Chemin de Serroue;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2559294.057;1204503.907;;
 10045400;Rue Albert-Piguet;2400 Le Locle;6436;Le Locle;NE;Street;real;true;23.07.2024;2547409.568;1211832.099;;
 10105151;Rue de la Favière;2065 Savagnier;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2563189.416;1211050.999;;
@@ -103086,7 +103085,7 @@
 10104768;Rue Louis-Guillaume;2074 Marin-Epagnier;6513;Laténa;NE;Street;real;true;04.01.2026;2568128.217;1206668.69;;
 10098347;Chemin du Pipolet;2072 St-Blaise;6513;Laténa;NE;Street;real;true;04.01.2026;2565659.893;1207908.941;;
 10186191;Champs-Volants;2068 Hauterive NE;6513;Laténa;NE;Street;real;true;04.01.2026;2565004.254;1207075.725;;
-10222955;Rue de Pouillerel;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2552997.815;1216653.014;;
+10222955;Rue de Pouillerel;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2552996.88;1216653.98;;
 10039587;Bas-de-Sachet;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;23.07.2024;2555410.426;1199915.18;;
 10235130;Grand-Rue;2108 Couvet;6512;Val-de-Travers;NE;Street;real;true;14.11.2024;2538627.773;1197396.902;;
 10118849;Chemin des Patelles;2035 Corcelles NE;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2556496.58;1204049.94;;
@@ -103130,7 +103129,7 @@
 10047738;Route des Bouronnes;2012 Auvernier, 2036 Cormondrèche;6416;Milvignes;NE;Street;real;true;23.07.2024;2557729.795;1203607.378;;
 10040088;Rue de Bellevue;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2554408.081;1216850.669;;
 10191323;Rue du Furcil;2103 Noiraigue;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2545817.948;1200704.822;;
-10060045;Rue de la Pâquerette;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2554573.246;1217982.533;;
+10060045;Rue de la Pâquerette;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2554536.486;1218024.582;;
 10034088;Chemin des Malpierres;2088 Cressier NE;6452;Cressier (NE);NE;Street;real;true;23.07.2024;2568867.802;1210534.828;;
 10097812;Rue Jaquet-Droz;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2553798.402;1216911.924;;
 10107168;Ruelle William-Mayor;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2560887.418;1204487.5;;
@@ -103187,7 +103186,7 @@
 10127946;Rue des Indiennes;2054 Chézard-St-Martin;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2560010.448;1212470.429;;
 10079473;Chemin du Grillon;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;02.01.2026;2551489.82;1215342.87;;
 10235184;Rue de l'Hôpital;2114 Fleurier;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2534510.386;1194727.577;;
-10165750;La Fannaz;2087 Cornaux NE;6451;Cornaux;NE;Street;real;true;07.12.2026;2568128.494;1209690.427;;
+10165750;La Fannaz;2087 Cornaux NE;6451;Cornaux;NE;Street;real;true;08.12.2026;2568128.495;1209690.427;;
 10153658;Les Prés-Juniers;2027 Montalchez;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2547483.387;1194406.153;;
 10048759;Chemin du Crêt;2114 Fleurier;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2535331.205;1194842.191;;
 10099407;La Prise Marthe;2028 Vaumarcus;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2547631.88;1191801.841;;
@@ -103298,7 +103297,7 @@
 10039582;Chemin du Cudeau-du-Bas;2036 Cormondrèche;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2556665.903;1203651.766;;
 10050067;Vy d'Enty;2523 Lignières;6456;Lignières;NE;Street;real;true;23.07.2024;2570864.33;1214351.268;;
 10135214;Route de Neuchâtel;2019 Rochefort;6413;Rochefort;NE;Street;real;true;29.07.2024;2553645.708;1203513.703;;
-10040136;Les Coeudres;2314 La Sagne NE;6423;La Sagne;NE;Street;real;true;07.12.2026;2550512.84;1208726.176;;
+10040136;Les Coeudres;2314 La Sagne NE;6423;La Sagne;NE;Street;real;true;08.12.2026;2550512.067;1208725.453;;
 10045381;Chemin du Centenaire;2400 Le Locle;6436;Le Locle;NE;Street;real;true;23.07.2024;2548304.868;1212024.651;;
 10047811;Rue de Morel;2013 Colombier NE;6416;Milvignes;NE;Street;real;true;23.07.2024;2555851.007;1201801.962;;
 10152846;Impasse du Carraz;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;23.07.2024;2555404.206;1199757.805;;
@@ -103895,7 +103894,7 @@
 10045224;Les Ruelles;2024 St-Aubin-Sauges;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2548493.09;1193161.72;;
 10135241;Rue du Vieux-Closel;2065 Savagnier;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2563152.566;1210559.209;;
 10098305;Grand-Rue;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2561227.433;1204689.578;;
-10079269;Route des Provins;2087 Cornaux NE;6451;Cornaux;NE;Street;real;true;07.12.2026;2567888.017;1209415.055;;
+10079269;Route des Provins;2087 Cornaux NE;6451;Cornaux;NE;Street;real;true;08.12.2026;2567887.894;1209414.736;;
 10034032;Route de Sachet;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;23.07.2024;2555207.969;1199497.584;;
 10235138;Chemin des Ecoliers;2037 Montmollin;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2554965.261;1204785.871;;
 10138998;Rue des Doloires;2063 Saules;6487;Val-de-Ruz;NE;Street;real;true;07.10.2026;2562179.415;1209752.025;;
@@ -103903,7 +103902,7 @@
 10184755;Chemin des Murgiers;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;23.07.2024;2554543.581;1199358.813;;
 10153920;Route de la Tuilière;2017 Boudry;6404;Boudry;NE;Street;real;true;05.01.2026;2554503.951;1200001.715;;
 10049786;Rue de Champréveyres;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;19.01.2026;2563926.8;1206317.654;;
-10079479;Place de la Gare;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Place;real;true;07.12.2026;2553408.853;1216641.715;;
+10079479;Place de la Gare;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Place;real;true;08.12.2026;2553408.853;1216641.715;;
 10048777;Grande Rue;2112 Môtiers NE;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2537135.281;1195576.944;;
 10046471;Rue Louis-Favre;2017 Boudry;6404;Boudry;NE;Street;real;true;23.07.2024;2553973.274;1199960.815;;
 10099307;Chemin des Chapons-des-Prés;2022 Bevaix;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2552371.094;1197428.353;;
@@ -104198,7 +104197,7 @@
 10048795;Quartier de l'Epine;2123 St-Sulpice NE;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2533195.8;1195996.275;;
 10259687;Chemin des Grands Ras;2042 Valangin;6458;Neuchâtel;NE;Street;real;true;08.10.2026;2559110.508;1206720.273;;
 10034081;Rue du Stand;2034 Peseux;6458;Neuchâtel;NE;Street;real;true;29.07.2024;2558433.527;1204603.658;;
-10259676;Chemin du Réservoir;2314 La Sagne NE;6423;La Sagne;NE;Street;real;true;07.12.2026;2551062.085;1210201.127;;
+10259676;Chemin du Réservoir;2314 La Sagne NE;6423;La Sagne;NE;Street;real;true;08.12.2026;2551062.085;1210201.127;;
 10098333;Rue du Clos-de-Serrières;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2558936.727;1203513.029;;
 10048775;Chemin des Saugettes;2112 Môtiers NE;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2537232.669;1195572.957;;
 10077811;Quai Louis-Perrier;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2560464.206;1204216.89;;
@@ -104766,7 +104765,7 @@
 10223006;Ville-en-Bise;2525 Le Landeron;6455;Le Landeron;NE;Street;real;true;23.07.2024;2571615.805;1211225.748;;
 10077546;Chemin des Carrels;2000 Neuchâtel, 2034 Peseux;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2558911.98;1204424.457;;
 10049821;Rue du Vully;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;19.06.2026;2563591.391;1206686.871;;
-10049767;Route des Gouttes-d'Or;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;07.12.2026;2564015.575;1206298.906;;
+10049767;Route des Gouttes-d'Or;2000 Neuchâtel;6458;Neuchâtel;NE;Street;real;true;08.12.2026;2564015.579;1206298.906;;
 10079552;Chemin des Alises;2523 Lignières;6456;Lignières;NE;Street;real;true;23.07.2024;2571349.411;1214369.644;;
 10135210;Route de Chenaux;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;23.07.2024;2555138.138;1199197.42;;
 10099573;Rue de Chemarin;2523 Lignières;6456;Lignières;NE;Street;real;true;23.07.2024;2571591.814;1214291.766;;
@@ -105036,7 +105035,7 @@
 10060038;Route de Boudry;2016 Cortaillod;6408;Cortaillod;NE;Street;real;true;29.07.2024;2554519.416;1199577.702;;10259013
 10235125;Rue du Temple;2024 St-Aubin-Sauges;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2549328.599;1194024.126;;
 10099299;Chemin de la Nicole;2012 Auvernier, 2036 Cormondrèche;6416;Milvignes;NE;Street;real;true;23.07.2024;2557319.591;1203419.254;;
-10039876;Route de la Jaluse;2400 Le Locle;6436;Le Locle;NE;Street;real;true;07.12.2026;2547799.401;1211183.862;;
+10039876;Route de la Jaluse;2400 Le Locle;6436;Le Locle;NE;Street;real;true;08.12.2026;2547799.401;1211182.24;;
 10098845;Rue du Mont-d'Amin;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2554561.944;1216913.219;;
 10098107;Rue de la Forge;2112 Môtiers NE;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2537179.584;1195616.215;;
 10079550;Route de Bâle;2525 Le Landeron;6455;Le Landeron;NE;Street;real;true;23.07.2024;2573174.924;1212384.994;;
@@ -105742,7 +105741,7 @@
 10259001;Chemin des Rochats;2036 Cormondrèche;6416;Milvignes;NE;Street;real;true;22.06.2026;2556889.801;1203325.492;10241609;
 10078048;Chemin du Fornel;2035 Corcelles NE;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2556627.252;1204095.902;;
 10079059;Route des Clos;2012 Auvernier;6416;Milvignes;NE;Street;real;true;23.07.2024;2557950.891;1203241.339;;
-10223042;Passage des Beaux-Dimanches;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2553537.621;1216114.059;;
+10223042;Passage des Beaux-Dimanches;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2553537.621;1216114.059;;
 10099337;Trois Rods;2014 Bôle, 2017 Boudry, 2019 Chambrelien;6404;Boudry;NE;Street;real;true;23.07.2024;2553336.174;1201758.042;;
 10040096;Rue de l'Industrie;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;23.07.2024;2553970.895;1217443.181;;
 10098065;Chemin de la Scierie;2013 Colombier NE;6416;Milvignes;NE;Street;real;true;23.07.2024;2555045.543;1201852.366;;
@@ -106608,7 +106607,7 @@
 10235186;Rue du Collège;2027 Montalchez;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2547132.559;1193935.527;;
 10135202;Passage des Pins;2022 Bevaix;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2551983.626;1197500.165;;
 10259005;Chemin de la Pologne;2017 Boudry;6404;Boudry;NE;Street;real;true;05.05.2026;2552190.016;1200365.064;;
-10045370;Les Jolys;2405 La Chaux-du-Milieu;6435;La Chaux-du-Milieu;NE;Street;real;true;07.12.2026;2543383.936;1206831.897;;
+10045370;Les Jolys;2405 La Chaux-du-Milieu;6435;La Chaux-du-Milieu;NE;Street;real;true;08.12.2026;2543383.464;1206831.582;;
 10146921;Chemin des Haies;2067 Chaumont;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2563121.212;1209087.499;;
 10235205;Rue du Midi;2052 Fontainemelon;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2558023.308;1211540.603;;
 10099401;Chemin de Tivoli;2024 St-Aubin-Sauges;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2548620.858;1193166.533;;
@@ -106625,7 +106624,7 @@
 10235200;Chemin des Vignes;2028 Vaumarcus;6417;La Grande Béroche;NE;Street;real;true;23.07.2024;2547795.421;1191838.595;;
 10059751;Chemin Montant;2017 Boudry;6404;Boudry;NE;Street;real;true;23.07.2024;2554590.841;1200479.655;;
 10044069;Chemin des Argilles;2088 Cressier NE;6452;Cressier (NE);NE;Street;real;true;23.07.2024;2568818.955;1210469.12;;
-10040095;Rue de l'Hôtel-de-Ville;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2554637.301;1216598.334;;
+10040095;Rue de l'Hôtel-de-Ville;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2554637.301;1216598.334;;
 10049599;Rue de la Charbonnière;2065 Savagnier;6487;Val-de-Ruz;NE;Street;real;true;07.04.2025;2563165.194;1210687.247;;
 10073915;Sus-Pont;2046 Fontaines NE;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2558840.935;1210184.725;;
 10041038;Route des Grattes;2019 Rochefort;6413;Rochefort;NE;Street;real;true;23.07.2024;2552343.648;1203665.239;;
@@ -106654,7 +106653,7 @@
 10235202;Rue de l'Ouest;2052 Fontainemelon;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2557859.355;1211545.058;;
 10045399;Route du Soleil-d'Or;2400 Le Locle;6436;Le Locle;NE;Street;real;true;23.07.2024;2546777.4;1211988.289;;
 10048789;Rue des Tilleuls;2103 Noiraigue;6512;Val-de-Travers;NE;Street;real;true;23.07.2024;2545549.572;1200685.914;;
-10222943;Rue du Docteur-Coullery;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;07.12.2026;2553497.882;1217105.577;;
+10222943;Rue du Docteur-Coullery;2300 La Chaux-de-Fonds;6421;La Chaux-de-Fonds;NE;Street;real;true;08.12.2026;2553497.268;1217106.211;;
 10047825;Route des Pins;2035 Corcelles NE;6458;Neuchâtel;NE;Street;real;true;23.07.2024;2556156.526;1203937.837;;
 10186196;Route de La Neuveville;2525 Le Landeron;6455;Le Landeron;NE;Street;real;true;29.07.2024;2572803.825;1212173.948;;
 10177966;Chemin de la Rebatte;2056 Dombresson;6487;Val-de-Ruz;NE;Street;real;true;23.07.2024;2563825.435;1213456.952;;
@@ -130130,7 +130129,7 @@
 10084639;Lindenstrasse;6374 Buochs;1502;Buochs;NW;Street;real;true;23.07.2024;2675291.801;1202974.433;;
 10070388;Allmendstrasse;6362 Stansstad;1510;Stansstad;NW;Street;real;true;23.07.2024;2668591.932;1202661.661;;
 10243218;Kantonsstrasse;6382 Büren NW;1508;Oberdorf (NW);NW;Street;real;true;23.07.2024;2672668.705;1198222.456;;
-10264620;Litzitobelweg;7303 Mastrils;3955;Landquart;GR;Street;real;true;03.12.2026;2760147.437;1204270.481;;
+10264620;Litzitobelweg;7303 Mastrils;3955;Landquart;GR;Street;real;true;08.12.2026;2760147.124;1204269.651;;
 10264613;Balabof;7303 Mastrils;3955;Landquart;GR;Street;real;true;03.12.2026;2759431.222;1203333.456;;
 10264621;Marolaweg;7303 Mastrils;3955;Landquart;GR;Street;real;true;03.12.2026;2758204.18;1202186.896;;
 10264624;Oberer Löserweg;7303 Mastrils;3955;Landquart;GR;Street;real;true;03.12.2026;2759828.919;1202476.304;;
@@ -157176,7 +157175,7 @@
 10178715;Würzwies;8064 Zürich;261;Zürich;ZH;Street;real;true;23.07.2024;2679596.923;1250172.059;;
 10000702;Grabenwiese;8484 Weisslingen;180;Weisslingen;ZH;Street;real;true;26.01.2026;2700624.757;1253777.308;;
 10058749;Lavaterstrasse;8002 Zürich;261;Zürich;ZH;Street;real;true;23.02.2026;2682644.503;1246241.36;;
-10084331;Neue Winterthurerstrasse;8304 Wallisellen;69;Wallisellen;ZH;Street;real;true;30.11.2026;2687204.197;1251558.801;;
+10084331;Neue Winterthurerstrasse;8304 Wallisellen;69;Wallisellen;ZH;Street;real;true;08.12.2026;2687204.197;1251558.801;;
 10152710;Gärtliweg;8951 Fahrweid;244;Geroldswil;ZH;Street;real;true;23.07.2024;2673559.184;1251667.303;;
 10194426;Seemerrütiweg;8483 Kollbrunn;231;Zell (ZH);ZH;Street;real;true;23.07.2024;2700412.613;1257157.128;;
 10008201;Kirchgasse;8610 Uster;198;Uster;ZH;Street;real;true;23.07.2024;2696621.667;1244763.347;;
@@ -184575,7 +184574,7 @@
 10038587;Im Ebnet;8370 Sirnach;4761;Sirnach;TG;Area;real;true;10.11.2025;2717167;1258525;;
 10202166;Ruechtwis;8536 Hüttwilen;4821;Hüttwilen;TG;Area;real;true;10.11.2025;2708435.169;1274394.536;;
 10071761;Strass;8500 Frauenfeld;4571;Gachnang;TG;Area;real;true;10.11.2025;2706826.996;1269050.09;;
-10245942;Neugut;9220 Bischofszell;4511;Zihlschlacht-Sitterdorf;TG;Area;real;true;10.11.2025;2739289;1262938;;
+10245942;Neugut;9220 Bischofszell;4511;Zihlschlacht-Sitterdorf;TG;Area;real;true;10.11.2025;2739284.772;1262935.475;;
 10042485;Dole;8594 Güttingen;4656;Güttingen;TG;Area;real;true;10.11.2025;2739523.473;1273130.543;;
 10201818;Lattehag;8560 Märstetten;4941;Märstetten;TG;Area;real;true;10.11.2025;2722067.121;1270776.848;;
 10199386;Schüürwis;8360 Eschlikon TG;4724;Eschlikon;TG;Area;real;true;12.11.2025;2714948.409;1256397.855;;
@@ -195555,7 +195554,7 @@
 10007631;Hübeli;3533 Bowil;605;Bowil;BE;Area;real;true;12.11.2025;2620753.592;1194396.745;;
 10191452;Moos;3645 Zwieselberg;767;Reutigen;BE;Area;real;true;12.11.2025;2613578.865;1172780.81;;
 10056812;Güdelweid;4942 Walterswil BE;344;Ursenbach;BE;Area;real;true;12.11.2025;2625369.391;1219185.415;;
-10196548;Neuhüsli;2747 Seehof;709;Seehof;BE;Area;real;true;21.11.2025;2604065;1238604;;
+10196548;Neuhüsli;2747 Seehof;709;Seehof;BE;Area;real;true;21.11.2025;2604053.862;1238620.004;;
 10221372;Auf dem Kreuz;3158 Guggisberg;852;Guggisberg;BE;Area;real;true;12.11.2025;2590966.63;1180384.822;;
 10083371;Wittenbachgraben;3438 Lauperswil;903;Lauperswil;BE;Area;real;true;12.11.2025;2621835.231;1200604.595;;
 10118771;Kaltenbrunnensäge;3860 Schattenhalb;786;Schattenhalb;BE;Area;real;true;12.11.2025;2656241.494;1172248.277;;
@@ -206180,6 +206179,7 @@
 10040173;Place du Petit-Saconnex;1209 Genève;6621;Genève;GE;Place;real;true;12.11.2025;2498833.87;1119892.281;;
 10260569;Débarcadère du Vieux-Pâquis;1201 Genève;6621;Genève;GE;Area;real;true;13.11.2025;2500583.279;1118262.576;;
 10260568;Débarcadère de la Perle-du-Lac;1202 Genève;6621;Genève;GE;Area;real;true;26.05.2026;2500809.772;1119493.988;;
+10235336;Parc Surville;1213 Petit-Lancy;6628;Lancy;GE;Area;real;true;08.12.2026;2498697.734;1116536.479;;
 10260667;Plage du Débarcadère-d'Anières;1247 Anières;6602;Anières;GE;Area;real;true;13.11.2025;2506183.032;1125943.438;;
 10222366;Pont des Ravières;1258 Perly;6605;Bardonnex;GE;Area;real;true;13.11.2025;2496434.472;1112199.039;;
 10156867;Carrefour de l'Etoile;1227 Carouge GE;6608;Carouge (GE);GE;Area;real;true;11.06.2025;2498818.842;1115974.583;;
@@ -216976,7 +216976,7 @@
 10057129;Hungermatt;6052 Hergiswil NW;1507;Hergiswil (NW);NW;Area;real;true;12.11.2025;2665904.43;1204394.905;;
 10071472;Vorder Hobiel;6374 Buochs;1502;Buochs;NW;Area;real;true;12.11.2025;2676054.823;1203050.091;;
 10249687;Arni Stöck;6390 Engelberg;1511;Wolfenschiessen;NW;Area;real;true;12.11.2025;2670671.567;1185278.216;;
-10252287;Renggkapelle;6052 Hergiswil NW;1507;Hergiswil (NW);NW;Place;real;true;28.11.2025;2664875.706;1203346.799;;
+10252287;Renggkapelle;6052 Hergiswil NW;1507;Hergiswil (NW);NW;Place;real;true;28.11.2025;2664879;1203349;;
 10057101;Sulzmattli;6383 Wiesenberg;1503;Dallenwil;NW;Area;real;true;12.11.2025;2669718.977;1196893.031;;
 10084659;Hüsliboden;6383 Dallenwil;1503;Dallenwil;NW;Area;real;true;12.11.2025;2671998.983;1198140.447;;
 10061595;Hinterwandfluh;6386 Wolfenschiessen;1511;Wolfenschiessen;NW;Area;real;true;12.11.2025;2673864.486;1197154.854;;
@@ -221681,7 +221681,7 @@
 10018273;Zelgli;8425 Oberembrach;65;Oberembrach;ZH;Area;real;true;12.11.2025;2689401.92;1260476.73;;
 10164825;Cholgrueb;8442 Hettlingen;221;Hettlingen;ZH;Area;real;true;12.11.2025;2694336.644;1267280.854;;
 10065094;Chlausacher;8307 Ottikon b. Kemptthal;296;Illnau-Effretikon;ZH;Area;real;true;12.11.2025;2696894.506;1255683.482;;
-10150180;Wolau;8416 Flaach;28;Flaach;ZH;Area;real;true;12.11.2025;2688894.024;1272366.935;;
+10150180;Wolau;8416 Flaach;28;Flaach;ZH;Area;real;true;12.11.2025;2688894.025;1272366.935;;
 10248909;Rastplatz Baltenswil-Süd;8303 Bassersdorf;52;Bassersdorf;ZH;Area;real;true;12.11.2025;2691730.646;1253173.22;;
 10074702;Vorderuttenberg;8934 Knonau;7;Knonau;ZH;Area;real;true;12.11.2025;2676775.435;1231860.77;;
 10175267;Neumatt;8824 Schönenberg ZH;293;Wädenswil;ZH;Area;real;true;12.11.2025;2690192.229;1227144.922;;
