@@ -9,7 +9,6 @@
 10258238;Dachbergweg;7132 Vals;3603;Vals;GR;Street;real;true;23.07.2024;2730902.273;1162964.622;;
 10216360;Via Industrie;6535 Roveredo GR;3834;Roveredo (GR);GR;Street;real;true;23.07.2024;2730978.178;1122264.251;;
 10215914;Via da Pracom;7546 Ardez;3762;Scuol;GR;Street;real;true;23.07.2024;2810891.109;1183913.228;;
-10259600;Jerätschweg;7204 Untervaz;3946;Untervaz;GR;Street;real;true;17.12.2026;2758973.014;1201528.007;10264618;
 10016864;Stillbergalp;7260 Davos Dorf;3851;Davos;GR;Street;real;true;23.07.2024;2785942.67;1183054.005;;
 10259968;Via Cugn;7149 Vrin;3618;Lumnezia;GR;Street;real;true;02.12.2024;2725345.089;1167120.35;;
 10216252;Tscheinswegli;7415 Pratval;3673;Domleschg;GR;Street;real;true;23.07.2024;2753556.427;1177505.222;;
@@ -238,7 +237,7 @@
 10138266;Schwelldämmerweg;7304 Maienfeld;3953;Maienfeld;GR;Street;real;true;23.07.2024;2760114.162;1206038.142;;
 10159361;Via da Vial;7745 Li Curt;3561;Poschiavo;GR;Street;real;true;23.07.2024;2802254.488;1131821.355;;
 10151534;Bongert;7477 Filisur;3544;Bergün Filisur;GR;Street;real;true;23.07.2024;2772016.51;1171514.002;;
-10175179;Via da Gurlaina;7550 Scuol;3762;Scuol;GR;Street;real;true;23.07.2024;2818427.66;1186201.128;;
+10175179;Via da Gurlaina;7550 Scuol;3762;Scuol;GR;Street;real;true;18.12.2026;2818427.66;1186201.128;;
 10261817;Nitzweg;7122 Valendas;3672;Safiental;GR;Street;real;true;19.08.2026;2741218.826;1184122.768;;
 10215951;Via al Foss;6557 Cama;3831;Cama;GR;Street;real;true;23.07.2024;2733541.86;1126112.367;;
 10038338;Rheinrütenen;7205 Zizers;3947;Zizers;GR;Street;real;true;23.07.2024;2761635.93;1198714.611;;
@@ -1282,7 +1281,7 @@
 10195742;Michelschhofstrasse;7246 St. Antönien;3891;Luzein;GR;Street;real;true;23.07.2024;2780410.634;1205003.377;;
 10197056;Via Cornascia;6534 S. Vittore;3835;San Vittore;GR;Street;real;true;23.07.2024;2728824.825;1122179.447;;
 10215474;Becácc;6558 Lostallo;3821;Lostallo;GR;Street;real;true;23.07.2024;2735259.989;1130600.662;;
-10129412;Via da Trü Sura;7550 Scuol;3762;Scuol;GR;Street;real;true;23.07.2024;2817948.903;1186893.43;;
+10129412;Via da Trü Sura;7550 Scuol;3762;Scuol;GR;Street;real;true;18.12.2026;2817948.903;1186893.43;;
 10236139;Sentée de Nadro;6537 Grono;3805;Castaneda;GR;Street;real;true;23.07.2024;2731507.97;1123632.962;;
 10258842;Via Vals Sura;7156 Rueun;3619;Ilanz/Glion;GR;Street;real;true;23.07.2024;2730373.395;1183048.571;;
 10156565;Hansbircherschhus;7241 Conters im Prättigau;3881;Conters im Prättigau;GR;Street;real;true;23.07.2024;2779732.022;1197331.246;;
@@ -2057,7 +2056,7 @@
 10146604;Industriestrasse;7203 Trimmis;3945;Trimmis;GR;Street;real;true;31.03.2025;2761637.835;1198442.969;;
 10258734;Via Runs;7157 Siat;3619;Ilanz/Glion;GR;Street;real;true;23.07.2024;2731218.333;1184035.342;;
 10257162;Via Muot da Rubi;7165 Breil/Brigels;3981;Breil/Brigels;GR;Street;real;true;23.07.2024;2722903.549;1185827.527;;
-10095073;Avant Muglins;7546 Ardez, 7550 Scuol;3762;Scuol;GR;Street;real;true;23.07.2024;2818831.021;1186761.598;;
+10095073;Avant Muglins;7550 Scuol;3762;Scuol;GR;Street;real;true;23.07.2024;2818831.021;1186761.598;;
 10192992;Via da Pigniu;7156 Pigniu, 7156 Rueun;3619;Ilanz/Glion;GR;Street;real;true;23.07.2024;2728883.848;1183980.534;;
 10258758;Via Sareins Sut;7156 Rueun;3619;Ilanz/Glion;GR;Street;real;true;23.07.2024;2731279.246;1182232.897;;
 10258302;Nüwa Gadastrasse;7132 Vals;3603;Vals;GR;Street;real;true;23.07.2024;2732772.7;1164269.294;;
@@ -2219,7 +2218,7 @@
 10216447;Emet;7445 Innerferrera;3713;Ferrera;GR;Street;real;true;16.02.2025;2753316.256;1153828.789;;
 10257363;Börtli;7437 Nufenen;3714;Rheinwald;GR;Street;real;true;23.07.2024;2738463.518;1156209.49;;
 10261835;Canzla;7013 Domat/Ems;3722;Domat/Ems;GR;Street;real;true;20.08.2024;2754093.94;1187101.744;;
-10215946;Via Ruinas;7545 Guarda;3762;Scuol;GR;Street;real;true;23.07.2024;2807086.679;1184131.64;;
+10215946;Via Ruinas;7545 Guarda;3762;Scuol;GR;Street;real;false;18.12.2026;2807086.679;1184131.64;;
 10215553;Via Teissa;7151 Schluein;3582;Schluein;GR;Street;real;true;23.07.2024;2737041.123;1183455.698;;
 10194150;Via Sur Crap;7032 Laax GR 2;3575;Laax;GR;Street;real;true;23.07.2024;2735430.738;1191694.272;;
 10157808;Bergbahnstrasse;7563 Samnaun Dorf;3752;Samnaun;GR;Street;real;true;22.06.2026;2823455.171;1204192.04;;
@@ -2395,7 +2394,7 @@
 10105295;Lindenquai;7000 Chur;3901;Chur;GR;Street;real;true;04.01.2026;2759485.368;1190615.586;;
 10207698;Studaberg;7204 Untervaz;3946;Untervaz;GR;Street;real;true;23.07.2024;2757455.078;1199471.724;;
 10191394;Voa Sot Cascada;7078 Lenzerheide/Lai;3506;Vaz/Obervaz;GR;Street;real;true;23.07.2024;2762384.913;1177365.042;;
-10261443;Via da Bos-cha;7546 Ardez;3762;Scuol;GR;Street;real;true;20.08.2024;2810485.968;1184246.995;;
+10261443;Via da Bos-cha;7545 Guarda, 7546 Ardez;3762;Scuol;GR;Street;real;true;20.08.2024;2810485.968;1184246.995;;
 10078374;Sur il Chaunt;7526 Cinuos-chel;3788;S-chanf;GR;Street;real;true;23.07.2024;2797710.38;1168622.111;;
 10256552;Dürrwaldstrasse;7265 Davos Wolfgang;3851;Davos;GR;Street;real;true;23.07.2024;2784852.459;1191247.163;;
 10255083;Schindelbodenweg;7250 Klosters;3871;Klosters;GR;Street;real;true;23.07.2024;2790483.63;1192650.073;;
@@ -2605,7 +2604,7 @@
 10111852;Reginaweg;7270 Davos Platz;3851;Davos;GR;Street;real;true;23.07.2024;2782906.39;1186137.302;;
 10039792;Hinterwinkel;7304 Maienfeld;3953;Maienfeld;GR;Street;real;true;23.07.2024;2759065.178;1208403.441;;
 10167870;Valjugas;7212 Seewis Dorf;3972;Seewis im Prättigau;GR;Street;real;true;23.07.2024;2767431.023;1206795.737;;
-10185257;Via da Flöna;7550 Scuol;3762;Scuol;GR;Street;real;true;23.07.2024;2818003.572;1187450.858;;
+10185257;Via da Flöna;7550 Scuol;3762;Scuol;GR;Street;real;true;18.12.2026;2818003.572;1187450.858;;
 10128250;Via Vanatsch;7180 Disentis/Mustér;3982;Disentis/Mustér;GR;Street;real;true;23.07.2024;2707418.198;1172852.284;;
 10257859;Hinderalpweg;7315 Vättis;3733;Tamins;GR;Street;real;true;23.07.2024;2748839.609;1192818.117;;
 10097406;Voia Pintga;7084 Brienz/Brinzauls GR;3542;Albula/Alvra;GR;Street;real;true;03.08.2026;2765079.96;1170847.933;;
@@ -2686,7 +2685,7 @@
 10211515;Matielerstrasse;7243 Pany;3891;Luzein;GR;Street;real;true;23.07.2024;2777362.627;1199882.085;;
 10031110;Via Soliva;7184 Curaglia;3983;Medel (Lucmagn);GR;Street;real;true;23.07.2024;2708933.272;1170549.044;;
 10109518;Curtins;7504 Pontresina;3784;Pontresina;GR;Street;real;true;20.08.2024;2789662.789;1151153.576;;
-10078336;Via da Runà;7550 Scuol;3762;Scuol;GR;Street;real;true;27.07.2026;2819120.681;1187086.238;;
+10078336;Via da Runà;7550 Scuol;3762;Scuol;GR;Street;real;true;18.12.2026;2819120.681;1187086.238;;
 10256990;Rismäder;7215 Fanas;3961;Grüsch;GR;Street;real;true;23.07.2024;2769904.15;1206785.997;;
 10211456;Pardielastrasse;7226 Stels;3891;Luzein;GR;Street;real;true;23.07.2024;2774878.259;1203382.649;;
 10215594;Gassa dal Pais;7608 Castasegna;3792;Bregaglia;GR;Street;real;true;23.07.2024;2760020.989;1133523.638;;
@@ -3140,7 +3139,7 @@
 10131116;Guntnerüel;7304 Maienfeld;3953;Maienfeld;GR;Street;real;true;23.07.2024;2759263.62;1208890.446;;
 10215446;Via da l'Alt;7745 Li Curt;3561;Poschiavo;GR;Street;real;true;23.07.2024;2802634.283;1132337.2;;
 10215872;Via Ca d'Castell;7516 Maloja;3792;Bregaglia;GR;Street;real;true;23.07.2024;2773467.176;1141709.752;;
-10022398;Via da Pazos;7550 Scuol;3762;Scuol;GR;Street;real;true;23.07.2024;2818800.808;1187308.615;;
+10022398;Via da Pazos;7550 Scuol;3762;Scuol;GR;Street;real;true;18.12.2026;2818800.808;1187308.615;;
 10215700;Cozz de Dent;6563 Mesocco;3822;Mesocco;GR;Street;real;true;23.07.2024;2737327.52;1143047.438;;
 10194327;Voia da Purz;7419 Scheid;3673;Domleschg;GR;Street;real;true;23.07.2024;2753221.752;1182755.041;;
 10105574;Guflis;7204 Untervaz;3946;Untervaz;GR;Street;real;true;23.07.2024;2759780.036;1199296.951;;
@@ -3164,7 +3163,7 @@
 10215723;Scima Spina;6563 Mesocco;3822;Mesocco;GR;Street;real;true;23.07.2024;2736358.151;1143674.622;;
 10160676;Via Fabrica Ragazzi;7742 Poschiavo;3561;Poschiavo;GR;Street;real;true;23.07.2024;2801635.86;1133542.526;;
 10097737;Ausserdorf;7425 Masein;3663;Masein;GR;Street;real;true;23.07.2024;2752012.003;1174427.273;;
-10095072;Rontsch;7551 Ftan;3762;Scuol;GR;Street;real;false;16.02.2025;2814302.002;1186057.773;;
+10095072;Rontsch;7551 Ftan;3762;Scuol;GR;Street;real;true;18.12.2026;2814302.002;1186057.773;;
 10262048;Spitziga Steiweg;7012 Felsberg;3731;Felsberg;GR;Street;real;true;01.04.2025;2754161.462;1190151.647;;
 10244958;Via Selma;6545 Selma;3837;Calanca;GR;Street;real;true;27.07.2026;2729537.681;1131215.829;;
 10078079;Via Fullun;7500 St. Moritz;3787;St. Moritz;GR;Street;real;true;23.07.2024;2784029.675;1152659.583;;
@@ -3178,7 +3177,7 @@
 10259794;Via Giova;6534 S. Vittore;3835;San Vittore;GR;Street;real;true;17.02.2025;2729392.959;1122698.583;;
 10111842;In Riva;6535 Roveredo GR;3834;Roveredo (GR);GR;Street;real;true;23.07.2024;2730293.394;1121909.136;;
 10078308;Avant Porta;7556 Ramosch;3764;Valsot;GR;Street;real;true;23.07.2024;2824347.929;1191258.325;;
-10078341;Avant Baselgia;7550 Scuol, 7554 Sent;3762;Scuol;GR;Street;real;true;23.07.2024;2821176.821;1189103.823;;
+10078341;Avant Baselgia;7554 Sent;3762;Scuol;GR;Street;real;true;23.07.2024;2821176.821;1189103.823;;
 10257083;Via Chilcheras;7556 Ramosch;3764;Valsot;GR;Street;real;true;23.07.2024;2825657.76;1194271.576;;
 10215652;Stradón;6558 Lostallo;3821;Lostallo;GR;Street;real;true;30.06.2025;2735406.892;1130793.231;;
 10256356;Unter Saissa;7430 Thusis;3668;Thusis;GR;Street;real;true;23.07.2024;2752500.909;1171812.176;;
@@ -3901,7 +3900,7 @@
 10078326;Pradatsch;7551 Ftan;3762;Scuol;GR;Street;real;true;23.07.2024;2815160.287;1186661.21;;
 10026960;Via dalla Resga;7403 Rhäzüns;3723;Rhäzüns;GR;Street;real;true;23.07.2024;2749478.476;1184736.633;;
 10212036;Wang;7134 Obersaxen;3988;Obersaxen Mundaun;GR;Street;real;true;07.09.2026;2724366.129;1177944.454;;
-10078325;Nairs;7550 Scuol, 7552 Vulpera, 7553 Tarasp;3762;Scuol;GR;Street;real;true;17.11.2026;2816678.407;1185869.044;;
+10078325;Nairs;7550 Scuol, 7553 Tarasp;3762;Scuol;GR;Street;real;true;17.11.2026;2816678.407;1185869.044;;
 10037981;Muldenweg;7304 Maienfeld;3953;Maienfeld;GR;Street;real;true;23.07.2024;2760012.656;1208865.513;;
 10163834;Schlössliplatz;7076 Parpan;3911;Churwalden;GR;Street;real;true;23.07.2024;2761911.976;1181010.714;;
 10165624;Via Veglia;7016 Trin Mulin;3734;Trin;GR;Street;real;true;23.07.2024;2745427.28;1188607.147;;
@@ -4493,7 +4492,7 @@
 10216431;Via a la Mota;6540 Castaneda;3805;Castaneda;GR;Street;real;true;23.07.2024;2731260.189;1124278.197;;
 10063322;Begl;7477 Filisur;3544;Bergün Filisur;GR;Street;real;true;23.07.2024;2771744.16;1171866.488;;
 10040333;Via da l'Alp;7500 St. Moritz;3787;St. Moritz;GR;Street;real;true;23.07.2024;2783933.061;1152533.264;;
-10078338;Via da S-charl;7550 Scuol;3762;Scuol;GR;Street;real;true;01.04.2025;2819407.948;1179067.33;;
+10078338;Via da S-charl;7550 Scuol;3762;Scuol;GR;Street;real;true;18.12.2026;2819407.948;1179067.33;;
 10194732;Lösliweg;7214 Grüsch;3961;Grüsch;GR;Street;real;true;23.07.2024;2768418.013;1205616.992;;
 10246315;Ochsenberg;7026 Maladers;3901;Chur;GR;Street;real;true;23.07.2024;2761763.38;1190625.826;;
 10109481;Veia La Nars;7460 Savognin;3543;Surses;GR;Street;real;true;23.07.2024;2765416.253;1162435.519;;
@@ -4777,7 +4776,7 @@
 10198322;Via alla Toreta;6534 S. Vittore;3835;San Vittore;GR;Street;real;true;23.07.2024;2728619.541;1122196.758;;
 10216561;Strada Muscindrin;6548 Rossa;3808;Rossa;GR;Street;real;true;23.07.2024;2729932.713;1137300.284;;
 10256370;Veia Pro digl Men;7432 Zillis;3712;Zillis-Reischen;GR;Street;real;true;20.08.2024;2754251.407;1168747.284;;
-10095361;Via da Ftan;7546 Ardez, 7550 Scuol, 7551 Ftan;3762;Scuol;GR;Street;real;true;23.07.2024;2816750.647;1186332.248;;
+10095361;Via da Ftan;7546 Ardez, 7550 Scuol, 7551 Ftan;3762;Scuol;GR;Street;real;true;18.12.2026;2816750.647;1186332.248;;
 10194490;Dalagn;7404 Feldis/Veulden;3673;Domleschg;GR;Street;real;true;23.07.2024;2751819.891;1184237.517;;
 10191144;Via Salens;7402 Bonaduz;3721;Bonaduz;GR;Street;real;true;23.07.2024;2750029.253;1186322.62;;
 10161308;Barbatschauns;7083 Lantsch/Lenz;3513;Lantsch/Lenz;GR;Street;real;true;23.07.2024;2762610.774;1173084.767;;
@@ -5193,7 +5192,7 @@
 10208114;Carà Scima Gron;6537 Grono;3832;Grono;GR;Street;real;true;23.07.2024;2731556.329;1123233.224;;
 10216301;Via Maroz;7602 Casaccia;3792;Bregaglia;GR;Street;real;true;23.07.2024;2769007.406;1140708.991;;
 10090633;Freissen;7122 Valendas;3672;Safiental;GR;Street;real;true;23.07.2024;2740667.407;1183653.996;;
-10078340;Archas;7546 Ardez, 7551 Ftan, 7553 Tarasp, 7554 Sent;3762;Scuol;GR;Street;real;true;23.07.2024;2821336.648;1189374.543;;
+10078340;Archas;7546 Ardez, 7553 Tarasp, 7554 Sent;3762;Scuol;GR;Street;real;true;23.07.2024;2821336.648;1189374.543;;
 10191867;Senda Gutveina;7018 Flims Waldhaus;3732;Flims;GR;Street;real;true;26.01.2026;2740808.396;1188269.423;;
 10215966;Via Campagna;6557 Cama;3831;Cama;GR;Street;real;true;23.07.2024;2733715.018;1125977.773;;
 10257671;Cantonál Pian-Du Lagh;6563 Mesocco, 6565 S. Bernardino;3822;Mesocco;GR;Street;real;true;27.07.2026;2736023.178;1144417.774;;
@@ -5245,7 +5244,7 @@
 10176453;Muntatsch;7423 Sarn;3661;Cazis;GR;Street;real;true;23.07.2024;2750718.085;1176063.551;;
 10196589;Via Tgariel;7165 Breil/Brigels;3981;Breil/Brigels;GR;Street;real;true;23.07.2024;2723621.374;1181136.351;;
 10259784;Vrisa;7608 Castasegna, 7610 Soglio;3792;Bregaglia;GR;Street;real;true;20.08.2024;2759979.743;1133931.557;;
-10068101;Bos-cha;7545 Guarda;3762;Scuol;GR;Street;real;true;20.08.2024;2808664.666;1184366.745;;
+10068101;Bos-cha;7545 Guarda, 7546 Ardez;3762;Scuol;GR;Street;real;true;20.08.2024;2808664.666;1184366.745;;
 10215847;Munt Sut;7015 Tamins;3733;Tamins;GR;Street;real;true;01.06.2026;2748770.527;1188800.414;;
 10258159;Schanielatobelstrasse;7240 Küblis;3891;Luzein;GR;Street;real;true;23.07.2024;2777551.746;1198900.557;;
 10258591;Via Val Müstair;7532 Tschierv, 7533 Fuldera, 7535 Valchava, 7536 Sta. Maria Val Müstair, 7537 Müstair;3847;Val Müstair;GR;Street;real;true;11.11.2024;2823001.269;1167329.144;;
@@ -5259,7 +5258,7 @@
 10095434;Chüaweg;7203 Trimmis;3945;Trimmis;GR;Street;real;true;23.07.2024;2761164.137;1195804.585;;
 10252613;Pro Pitschen davains;7472 Surava;3542;Albula/Alvra;GR;Street;real;true;31.03.2025;2767372.87;1170758.013;;
 10257865;Balsuraweg;7015 Tamins, 7315 Vättis;3733;Tamins;GR;Street;real;true;23.07.2024;2750987.536;1192737.072;;
-10168852;Via da Sent;7550 Scuol, 7554 Sent;3762;Scuol;GR;Street;real;true;29.07.2024;2819878.735;1188157.916;;
+10168852;Via da Sent;7550 Scuol, 7554 Sent;3762;Scuol;GR;Street;real;true;18.12.2026;2819878.735;1188157.916;;
 10185242;Oberdorfstrasse;7402 Bonaduz;3721;Bonaduz;GR;Street;real;true;23.07.2024;2749415.575;1186362.872;;
 10078313;Plaz Sura;7556 Ramosch;3764;Valsot;GR;Street;real;true;23.07.2024;2824423.42;1191248.56;;
 10216021;Via Ronch de Penagia;6557 Cama;3831;Cama;GR;Street;real;true;23.07.2024;2733590.142;1126454.722;;
@@ -10081,7 +10080,7 @@
 10257773;Tschägiweg;7252 Klosters Dorf;3871;Klosters;GR;Street;real;true;23.07.2024;2784456.458;1196557.614;;
 10193409;Via Mulin;7168 Schlans;3987;Trun;GR;Street;real;true;23.07.2024;2720377.357;1179179.494;;
 10210942;Enderlinhütte SAC;7304 Maienfeld;3953;Maienfeld;GR;Street;real;true;17.08.2026;2760769.043;1211600.143;;
-10026373;Chants;7545 Guarda, 7552 Vulpera, 7553 Tarasp;3762;Scuol;GR;Street;real;true;23.07.2024;2816699.773;1185405.5;;
+10026373;Chants;7552 Vulpera, 7553 Tarasp;3762;Scuol;GR;Street;real;true;23.07.2024;2816699.773;1185405.5;;
 10250487;Via Arpiglia;7524 Zuoz;3791;Zuoz;GR;Street;real;true;16.02.2025;2794399.656;1163344.195;;
 10256911;Via Mises Pign;7188 Sedrun;3986;Tujetsch;GR;Street;real;true;06.01.2026;2704554.045;1169808.976;;
 10168142;Under Bongert;7023 Haldenstein;3901;Chur;GR;Street;real;true;23.07.2024;2759200.136;1194271.403;;
@@ -14587,7 +14586,7 @@
 10056897;Sot Baselgia;7084 Brienz/Brinzauls GR;3542;Albula/Alvra;GR;Street;real;true;03.08.2026;2764973.189;1170808.091;;
 10038535;Suot il Chaunt;7526 Cinuos-chel;3788;S-chanf;GR;Street;real;true;17.08.2026;2797713.792;1168329.388;;
 10250447;Piazza de Sbocch;6541 Sta. Maria in Calanca;3810;Santa Maria in Calanca;GR;Place;real;true;23.07.2024;2731571.572;1124934.61;;
-10191872;Munt Plan;7551 Ftan;3762;Scuol;GR;Street;real;false;20.08.2024;2814104.592;1186062.936;;
+10191872;Munt Plan;7551 Ftan;3762;Scuol;GR;Area;real;false;18.12.2026;2814104.592;1186062.936;;
 10261687;Veia Pensa;7453 Tinizong;3543;Surses;GR;Street;real;true;20.08.2024;2769958.486;1161566.448;;
 10258886;Sur Sasslatsch;7542 Susch;3746;Zernez;GR;Street;real;true;23.07.2024;2802665.534;1182258.176;;
 10195724;Anhorastrasse;7246 St. Antönien;3891;Luzein;GR;Street;real;true;23.07.2024;2780513.331;1204862.672;;
@@ -50556,7 +50555,7 @@
 10263900;Am Ströössli;8214 Gächlingen;2901;Gächlingen;SH;Street;real;true;19.02.2026;2679751.672;1284068.938;;
 10263568;Via Camping;7526 Chapella;3788;S-chanf;GR;Street;real;true;20.01.2026;2797222.219;1167776.894;;
 10263569;Senda Arsüras;7526 Cinuos-chel;3788;S-chanf;GR;Street;real;true;20.01.2026;2797795.256;1169688.266;;
-10250481;Via da Sinestra;7554 Sent;3762;Scuol;GR;Street;real;false;26.08.2026;2822094.958;1191447.572;;
+10250481;Via da Sinestra;7554 Sent;3762;Scuol;GR;Street;real;true;18.12.2026;2822094.958;1191447.572;;
 10263902;Wiwanniweg;3938 Ausserberg;6191;Ausserberg;VS;Street;real;true;20.02.2026;2631834.669;1130113.767;;
 10263969;Villaggio-Weg;8404 Winterthur;230;Winterthur;ZH;Street;real;true;24.07.2026;2699640.457;1262392.829;;
 10138167;Tannenweg;8887 Mels;3293;Mels;SG;Street;real;true;22.08.2026;2750658.494;1211969.941;;
@@ -130154,7 +130153,7 @@
 10264628;Sagastrasse;7303 Mastrils;3955;Landquart;GR;Street;real;true;17.12.2026;2759892.699;1203617.458;;
 10264623;Oberi Löcher;7206 Igis;3955;Landquart;GR;Street;real;true;17.12.2026;2763092.987;1201976.297;;
 10264614;Fadärastrasse;7302 Landquart;3955;Landquart;GR;Street;real;true;17.12.2026;2761779.531;1203990.665;;
-10264618;Jerätschweg;7303 Mastrils;3955;Landquart;GR;Street;real;true;17.12.2026;2758896.969;1201615.937;;10259600
+10264618;Jerätschweg;7303 Mastrils;3955;Landquart;GR;Street;real;true;17.12.2026;2758896.969;1201615.937;;
 10264626;Prafia;7303 Mastrils;3955;Landquart;GR;Street;real;true;17.12.2026;2759706.425;1202681.642;;
 10261806;Lengwaldweg;7104 Versam, 7122 Valendas;3672;Safiental;GR;Street;real;false;01.09.2026;2742929.094;1184646.517;;
 10260013;Voa Piz Scalottas;7078 Lenzerheide/Lai;3506;Vaz/Obervaz;GR;Street;real;false;01.09.2026;2759113.633;1177888.886;;
@@ -130267,6 +130266,8 @@
 10021722;Lopperweg;6052 Hergiswil NW;1507;Hergiswil (NW);NW;Street;real;true;23.07.2024;2666350.059;1203653.208;;
 10264558;al Teciáll;6951 Insone;5192;Lugano;TI;Street;real;false;02.10.2026;2722965.127;1105255.849;;
 10264526;Rue Pauline-Buisson;1400 Yverdon-les-Bains;5938;Yverdon-les-Bains;VD;Street;planned;true;15.10.2026;2539319.349;1181439.956;;
+10264645;Tunnelweg;4852 Rothrist;4282;Rothrist;AG;Street;real;true;18.12.2026;2631927.75;1238825.083;;
+10264643;Anna-Häuptli-Weg;8051 Zürich;261;Zürich;ZH;Street;real;true;18.12.2026;2685139.739;1251355.211;;
 10264570;Bruggwäg;7075 Churwalden;3911;Churwalden;GR;Street;real;true;10.12.2026;2760755.838;1182817.222;;
 10264575;Floraweg;4133 Pratteln;2831;Pratteln;BL;Street;real;true;11.12.2026;2619321.464;1263758.112;;
 10264605;Rue Edouard-Verdan;1442 Montagny-près-Yverdon;5922;Montagny-près-Yverdon;VD;Street;real;true;20.11.2026;2537812.035;1182246.75;;
@@ -130277,6 +130278,7 @@
 10264637;Tirbjaweg;3922 Eisten;6282;Eisten;VS;Street;real;true;17.12.2026;2634877.115;1115470.735;;
 10264587;Am Birsigbogen;4051 Basel;2701;Basel;BS;Street;real;true;18.11.2026;2611286.818;1266812.046;;
 10264585;Milchsuppeweg;4055 Basel;2701;Basel;BS;Street;real;true;18.11.2026;2609325.387;1268778.573;;
+10264644;Via da Rumangiagl;7550 Scuol;3762;Scuol;GR;Street;real;true;18.12.2026;2818948.405;1186635.971;;
 10215026;Jetée d'Osches;1006 Lausanne;5586;Lausanne;VD;Street;real;false;27.08.2026;2537622.606;1150784.252;;
 10211527;Clos des Cigognes;1135 Denens;5631;Denens;VD;Street;real;true;27.08.2026;2524392.58;1152428.632;;
 10215027;Cap de Vaudaire;1006 Lausanne;5586;Lausanne;VD;Street;real;false;27.08.2026;2537746.492;1150704.604;;
@@ -154955,7 +154957,7 @@
 10074995;Blumentalweg;8707 Uetikon am See;159;Uetikon am See;ZH;Street;real;true;09.02.2026;2694177.73;1235376.657;;
 10249296;Max-Hunziker-Weg;8053 Zürich;261;Zürich;ZH;Street;real;true;23.07.2024;2686367.575;1245602.539;;
 10248923;Oberer Breiterweg;8196 Wil ZH;71;Wil (ZH);ZH;Street;real;true;23.07.2024;2681109.474;1275000.062;;
-10249234;Anna-Häuptli-Weg;8051 Zürich;261;Zürich;ZH;Street;real;true;19.05.2025;2685129.082;1251337.168;;
+10249234;Anna-Häuptli-Weg;8051 Zürich;261;Zürich;ZH;Street;real;true;18.12.2026;2685139.739;1251355.211;;
 10000302;Würzhaldenstrasse;8630 Rüti ZH;118;Rüti (ZH);ZH;Street;real;true;23.07.2024;2708159.369;1235901.093;;
 10172711;Alte Willikonerstrasse;8618 Oetwil am See;157;Oetwil am See;ZH;Street;real;true;23.07.2024;2698189.68;1235942.111;;
 10001094;Hofstrasse;8181 Höri;60;Höri;ZH;Street;real;true;23.07.2024;2681122.495;1262888.962;;
@@ -171004,7 +171006,7 @@
 10259129;Via Prada Magra;7166 Trun;3987;Trun;GR;Street;real;true;13.11.2025;2718978;1178712;;
 10194494;Durseus;7419 Scheid;3673;Domleschg;GR;Area;real;true;12.11.2025;2753944.472;1183671.493;;
 10198488;Enthalbwald;7029 Peist;3921;Arosa;GR;Area;real;false;05.12.2024;2771467;1187919;;
-10026372;Aschèra;7553 Tarasp;3762;Scuol;GR;Area;real;true;18.10.2024;2812480;1183634;;
+10026372;Aschèra;7553 Tarasp;3762;Scuol;GR;Area;real;false;18.12.2026;2812480;1183634;;
 10015466;Sivü;7530 Zernez;3746;Zernez;GR;Area;real;true;11.06.2025;2802736.573;1177582.791;;
 10210972;Chünatsch;7554 Sent;3762;Scuol;GR;Street;real;false;23.07.2024;2819635;1190742;;
 10164272;Val dal Fain;7504 Pontresina;3784;Pontresina;GR;Area;real;true;11.06.2025;2797095.388;1147898.444;;
@@ -171077,7 +171079,7 @@
 10097728;Acla;7104 Versam;3672;Safiental;GR;Area;real;true;11.06.2025;2746340.846;1180272.2;;
 10115153;Surual;7144 Vella;3618;Lumnezia;GR;Area;real;true;11.06.2025;2732555.424;1175533.498;;
 10029256;Plaun;7138 Surcuolm;3988;Obersaxen Mundaun;GR;Area;real;false;23.07.2024;2730828;1179630;;
-10026357;Davo las Cuorts;7545 Guarda;3762;Scuol;GR;Street;real;false;23.07.2024;2806582;1183466;;
+10026357;Davo las Cuorts;7545 Guarda;3762;Scuol;GR;Area;real;false;18.12.2026;2806582;1183466;;
 10184875;Gion Gioder;7013 Domat/Ems;3722;Domat/Ems;GR;Area;real;true;13.11.2025;2754834;1189039;;
 10128256;Trais Fluors;7546 Ardez;3762;Scuol;GR;Street;real;false;23.07.2024;2811058;1184000;;
 10109540;Zalüenia;7028 St. Peter, 7029 Peist;3921;Arosa;GR;Area;real;false;28.07.2024;2770560;1191542;;
@@ -171090,7 +171092,7 @@
 10215554;Clüset;7605 Stampa;3792;Bregaglia;GR;Area;real;true;27.01.2026;2764431;1135665;;
 10198497;Tasna Dadaint;7546 Ardez, 7551 Ftan;3762;Scuol;GR;Street;real;false;23.07.2024;2811021;1189128;;
 10122852;Muschgel;7028 St. Peter;3921;Arosa;GR;Area;real;false;23.07.2024;2770669;1192179;;
-10210965;Patschai;7554 Sent;3762;Scuol;GR;Street;real;false;23.07.2024;2819310;1194794;;
+10210965;Patschai;7554 Sent;3762;Scuol;GR;Area;real;false;18.12.2026;2819310;1194794;;
 10216451;Pizals;7445 Innerferrera;3713;Ferrera;GR;Area;real;true;11.06.2025;2754472.761;1154285.251;;
 10094295;Jaggemschs-Hus;7057 Langwies;3921;Arosa;GR;Area;real;false;23.07.2024;2775974;1190749;;
 10240249;Caplutta;7146 Vattiz;3618;Lumnezia;GR;Area;real;true;11.06.2025;2731772.942;1174525.808;;
@@ -171101,7 +171103,6 @@
 10183238;Suosta;7142 Cumbel;3618;Lumnezia;GR;Area;real;true;11.06.2025;2734292.373;1176743.1;;
 10197479;Vastol;7029 Peist;3921;Arosa;GR;Area;real;false;05.12.2024;2771489;1191768;;
 10211278;Station Versam;7104 Versam;3672;Safiental;GR;Area;real;true;19.08.2026;2742936;1185716;;
-10022682;Plattas;7550 Scuol;3762;Scuol;GR;Street;real;false;13.11.2025;2819797;1187925;;
 10022707;Tanter Saivs;7554 Sent;3762;Scuol;GR;Place;real;false;23.07.2024;2821040;1189153;;
 10196759;Mundaduris;7027 Lüen;3921;Arosa;GR;Area;real;false;05.12.2024;2767000;1190884;;
 10029538;Sutscheins;7113 Camuns;3618;Lumnezia;GR;Area;real;true;11.06.2025;2734784.693;1174259.414;;
@@ -171142,7 +171143,7 @@
 10210126;Craista Suttera;7546 Ardez;3762;Scuol;GR;Street;real;false;23.07.2024;2809205;1185127;;
 10029285;Cuschias;7144 Vella;3618;Lumnezia;GR;Area;real;true;11.06.2025;2731535.15;1176515.039;;
 10039711;Gärbi;7027 Lüen;3921;Arosa;GR;Area;real;false;23.07.2024;2766079;1189106;;
-10259819;Valforada;7551 Ftan;3762;Scuol;GR;Area;real;true;11.06.2025;2814400.31;1186290.261;;
+10259819;Valforada;7551 Ftan, 7553 Tarasp;3762;Scuol;GR;Area;real;true;11.06.2025;2814400.31;1186290.261;;
 10029288;Nurtatsch;7144 Vella;3618;Lumnezia;GR;Area;real;true;11.06.2025;2732691.615;1175567.219;;
 10101920;Cotongio;7743 Brusio;3551;Brusio;GR;Area;real;true;19.05.2026;2806673;1127850;;
 10250511;Rödè;7744 Campocologno;3551;Brusio;GR;Area;real;true;19.05.2026;2808708.885;1123540.359;;
@@ -171256,7 +171257,7 @@
 10039697;Pirigen;7057 Langwies;3921;Arosa;GR;Area;real;false;23.07.2024;2772900;1189439;;
 10077260;Dürri;7057 Langwies;3921;Arosa;GR;Area;real;false;23.07.2024;2775628;1190406;;
 10256535;Alpeliweg;7272 Davos Clavadel;3851;Davos;GR;Area;real;true;11.06.2025;2783664.328;1175826.077;;
-10128257;Paramuel;7546 Ardez;3762;Scuol;GR;Street;real;false;23.07.2024;2810926;1184158;;
+10128257;Paramuel;7546 Ardez;3762;Scuol;GR;Area;real;false;18.12.2026;2810926;1184158;;
 10176496;Muglin;7546 Ardez, 7551 Ftan;3762;Scuol;GR;Street;real;false;28.07.2024;2813977;1185586;;
 10235526;Iljahüs;7134 Obersaxen;3988;Obersaxen Mundaun;GR;Street;real;false;23.07.2024;2724353;1178530;;
 10178157;Tamangur;7550 Scuol;3762;Scuol;GR;Area;real;false;05.12.2024;2823021;1172698;;
@@ -171320,7 +171321,7 @@
 10250615;Plaz;7546 Ardez;3762;Scuol;GR;Place;real;false;23.07.2024;2811055;1184133;;
 10039707;Usser Haupt;7057 Langwies;3921;Arosa;GR;Area;real;false;23.07.2024;2778158;1188018;;
 10243316;Patiarm;7147 Vignogn;3618;Lumnezia;GR;Area;real;false;05.12.2024;2729194;1174004;;
-10210339;Marangun;7546 Ardez;3762;Scuol;GR;Street;real;false;23.07.2024;2809600;1180329;;
+10210339;Marangun;7546 Ardez;3762;Scuol;GR;Area;real;false;18.12.2026;2809600;1180329;;
 10197353;Bus-chès;7143 Morissen;3618;Lumnezia;GR;Area;real;true;12.11.2025;2732711.022;1176548.83;;
 10105525;Crestas;7147 Vignogn;3618;Lumnezia;GR;Area;real;true;11.06.2025;2731430.431;1173580.319;;
 10109498;Rüti;7107 Safien Platz;3672;Safiental;GR;Area;real;true;11.06.2025;2744271.585;1174232.359;;
@@ -171395,7 +171396,7 @@
 10056955;Verms;7424 Präz;3661;Cazis;GR;Area;real;true;23.07.2024;2749460;1177839;;
 10015467;Alp Prada;7134 Obersaxen;3988;Obersaxen Mundaun;GR;Area;real;false;23.07.2024;2725394;1175149;;
 10101456;Chantun;7542 Susch;3746;Zernez;GR;Area;real;true;11.06.2025;2801692.264;1180848.143;;
-10097478;Craista;7551 Ftan;3762;Scuol;GR;Area;real;true;28.07.2024;2808191;1184236;;
+10097478;Craista;7551 Ftan;3762;Scuol;GR;Area;real;false;18.12.2026;2808191;1184236;;
 10210899;Val Valorcha;7554 Sent;3762;Scuol;GR;Street;real;false;23.07.2024;2822581;1187096;;
 10123771;Curtins;7530 Zernez;3746;Zernez;GR;Area;real;true;11.06.2025;2803078.613;1175703.435;;
 10095208;Montoi;6534 S. Vittore;3835;San Vittore;GR;Area;real;true;22.12.2025;2727458;1120143;;
@@ -171429,13 +171430,13 @@
 10196758;Faseljusch;7029 Peist;3921;Arosa;GR;Area;real;false;05.12.2024;2771545;1189239;;
 10196037;Tial;7554 Sent;3762;Scuol;GR;Street;real;false;23.07.2024;2819122;1190736;;
 10175173;S-chadatsch;7558 Strada;3764;Valsot;GR;Area;real;true;11.06.2025;2829035.999;1195205.442;;
-10185256;Peidrettas;7551 Ftan;3762;Scuol;GR;Street;real;false;23.07.2024;2814975;1186731;;
+10185256;Peidrettas;7551 Ftan;3762;Scuol;GR;Area;real;false;18.12.2026;2814975;1186731;;
 10191393;Parpaner Rothorn;7078 Lenzerheide/Lai;3506;Vaz/Obervaz;GR;Area;real;true;12.11.2025;2764887.223;1179219.877;;
 10191136;Campsut;7447 Avers;3681;Avers;GR;Area;real;true;11.06.2025;2756583.865;1150399.691;;
 10169320;Forellenbach;7132 Vals;3603;Vals;GR;Area;real;true;12.11.2025;2733554.41;1164580.492;;
 10039618;Mühlihof;7302 Landquart;3955;Landquart;GR;Area;real;false;23.07.2024;2762672;1203009;;
 10196020;Valcapällis;7027 Castiel;3921;Arosa;GR;Area;real;false;05.12.2024;2765315;1190534;;
-10172635;Paradies;7551 Ftan;3762;Scuol;GR;Street;real;true;23.07.2024;2813783;1185526;;
+10172635;Paradies;7551 Ftan;3762;Scuol;GR;Street;real;false;18.12.2026;2813783;1185526;;
 10086194;Masauns;7113 Camuns;3618;Lumnezia;GR;Area;real;true;11.06.2025;2734651.368;1174562.512;;
 10210966;Tschainers;7554 Sent;3762;Scuol;GR;Area;real;false;05.12.2024;2819916;1196731;;
 10119491;Rappaflua;7303 Mastrils;3955;Landquart;GR;Area;real;true;12.11.2025;2760046;1204381;;
@@ -171446,7 +171447,7 @@
 10240273;Sut Gassa;7148 Lumbrein;3618;Lumnezia;GR;Area;real;true;11.06.2025;2730053.439;1171601.308;;
 10022380;Bain da Fans;7560 Martina;3764;Valsot;GR;Area;real;true;11.06.2025;2828048.752;1204801.544;;
 10259298;Carisch;7423 Sarn;3661;Cazis;GR;Street;real;true;13.11.2025;2750705;1176199;;
-10022685;Putschigls;7550 Scuol, 7554 Sent;3762;Scuol;GR;Area;real;true;13.11.2025;2816415;1186199;;
+10022685;Putschigls;7550 Scuol;3762;Scuol;GR;Area;real;true;13.11.2025;2816415;1186199;;
 10248188;Stumiaus;7148 Lumbrein;3618;Lumnezia;GR;Area;real;false;11.06.2025;2729731.5;1172114;;
 10101458;Pra Chastè;7553 Tarasp;3762;Scuol;GR;Area;real;false;23.07.2024;2815327;1184845;;
 10210125;Val Gronda;7546 Ardez;3762;Scuol;GR;Street;real;false;23.07.2024;2809512;1185254;;
@@ -171499,7 +171500,7 @@
 10171623;Degen Dado;7145 Degen;3618;Lumnezia;GR;Area;real;true;11.06.2025;2732451.739;1174374.581;;
 10022396;Suot Murütsch;7551 Ftan;3762;Scuol;GR;Area;real;false;23.07.2024;2814288;1186157;;
 10256642;Scentee de Mosghé;6542 Buseno;3804;Buseno;GR;Area;real;false;11.06.2025;2727132.103;1126463.068;;
-10068106;Craista;7545 Guarda;3762;Scuol;GR;Area;real;true;05.12.2024;2807653;1184228;;
+10068106;Craista;7545 Guarda;3762;Scuol;GR;Area;real;false;18.12.2026;2807653;1184228;;
 10056934;Schui;7144 Vella;3618;Lumnezia;GR;Area;real;true;11.06.2025;2732105.626;1176494.201;;
 10022388;Chalchera;7551 Ftan;3762;Scuol;GR;Area;real;false;23.07.2024;2813949;1186198;;
 10210976;S-chalanbert;7554 Sent;3762;Scuol;GR;Place;real;false;23.07.2024;2825398;1188275;;
@@ -171596,7 +171597,7 @@
 10215667;Giöch;7610 Soglio;3792;Bregaglia;GR;Area;real;true;05.05.2026;2764384;1136575;;
 10105500;Plam-Sporz;7078 Lenzerheide/Lai;3506;Vaz/Obervaz;GR;Area;real;true;23.07.2024;2760541;1174528;;
 10094290;Bim Neue Hus;7057 Langwies;3921;Arosa;GR;Area;real;false;23.07.2024;2776821;1191045;;
-10209939;Urezzas;7546 Ardez;3762;Scuol;GR;Street;real;true;18.10.2024;2813038;1184386;;
+10209939;Urezzas;7546 Ardez;3762;Scuol;GR;Street;real;false;18.12.2026;2813038;1184386;;
 10240279;Tuva;7147 Vignogn;3618;Lumnezia;GR;Area;real;true;11.06.2025;2731206.323;1173679.037;;
 10148180;Plaun;7148 Lumbrein;3618;Lumnezia;GR;Area;real;true;11.06.2025;2729717.248;1171785.104;;
 10194502;Suregns;7404 Feldis/Veulden;3673;Domleschg;GR;Area;real;true;12.11.2025;2752502.492;1184989.031;;
@@ -171723,7 +171724,7 @@
 10127412;Tais;7504 Pontresina;3784;Pontresina;GR;Area;real;true;12.11.2025;2788991;1151398;;
 10086197;Plaun Bi;7138 Surcuolm;3988;Obersaxen Mundaun;GR;Area;real;false;23.07.2024;2731990;1179634;;
 10013422;Casai;7748 Campascio;3551;Brusio;GR;Area;real;true;19.05.2026;2807326;1125305;;
-10196038;Plan da chavas;7554 Sent;3762;Scuol;GR;Street;real;false;23.07.2024;2819419;1189044;;
+10196038;Plan da chavas;7554 Sent;3762;Scuol;GR;Area;real;false;18.12.2026;2819419;1189044;;
 10250435;Brimschel;7303 Mastrils;3955;Landquart;GR;Area;real;true;12.11.2025;2759737.565;1203332.189;;
 10078373;Somvih;7525 S-chanf;3788;S-chanf;GR;Area;real;true;13.11.2025;2794652.298;1165310.491;;
 10029271;Sagabüel;7132 Vals;3603;Vals;GR;Area;real;true;12.11.2025;2733204.636;1164146.625;;
@@ -171733,7 +171734,7 @@
 10240257;Dado Baselgia;7149 Vrin;3618;Lumnezia;GR;Area;real;true;11.06.2025;2727116.174;1168459.639;;
 10260803;Lej da la Pêsch;7500 St. Moritz;3787;St. Moritz;GR;Street;real;true;13.11.2025;2779982;1153378;;
 10215746;Pravis;7605 Stampa;3792;Bregaglia;GR;Area;real;true;27.01.2026;2764138;1135460;;
-10022694;Archas Sot;7554 Sent;3762;Scuol;GR;Street;real;true;18.10.2024;2811225;1184239;;
+10022694;Archas Sot;7554 Sent;3762;Scuol;GR;Street;real;false;18.12.2026;2811225;1184239;;
 10197314;Los;7028 St. Peter;3921;Arosa;GR;Area;real;false;05.12.2024;2769745;1191756;;
 10183241;La Ruosna;7148 Lumbrein;3618;Lumnezia;GR;Area;real;true;11.06.2025;2730046.908;1171799.053;;
 10170306;Alpetta;7113 Camuns;3618;Lumnezia;GR;Area;real;false;05.12.2024;2735381;1173995;;
@@ -171862,7 +171863,7 @@
 10099813;Greicheralp;3987 Riederalp;6181;Riederalp;VS;Area;real;false;14.11.2025;2645494;1136296;;
 10105735;Forney;1873 Val-d'Illiez;6157;Val-d'Illiez;VS;Area;real;false;14.11.2025;2556563;1116728;;
 10191841;Clavadoiras;7078 Lenzerheide/Lai;3506;Vaz/Obervaz;GR;Area;real;true;22.07.2025;2762002;1176423;;
-10108835;Sot Baselgia;7554 Sent;3762;Scuol;GR;Place;real;true;18.10.2024;2807243;1184009;;
+10108835;Sot Baselgia;7554 Sent;3762;Scuol;GR;Place;real;false;18.12.2026;2807243;1184009;;
 10258324;Alp Nursera;7444 Ausserferrera;3713;Ferrera;GR;Area;real;true;11.06.2025;2751553.831;1157093.366;;
 10030143;Borgo;7743 Brusio;3551;Brusio;GR;Area;real;true;19.05.2026;2807188;1126483;;
 10191114;Craps;7149 Vrin;3618;Lumnezia;GR;Area;real;true;11.06.2025;2726987.499;1168278.79;;
@@ -171959,7 +171960,7 @@
 10029294;Ligiazun;7149 Vrin;3618;Lumnezia;GR;Area;real;true;11.06.2025;2726041.368;1167183.92;;
 10038251;Boden;7028 Pagig, 7057 Langwies;3921;Arosa;GR;Area;real;false;28.07.2024;2768509;1191778;;
 10256627;Fengst;7431 Obermutten;3668;Thusis;GR;Area;real;true;13.11.2025;2755307.823;1171500.096;;
-10210577;Panas-ch Sura;7554 Sent;3762;Scuol;GR;Street;real;false;13.11.2025;2822797;1189062;;
+10210577;Panas-ch Sura;7554 Sent;3762;Scuol;GR;Area;real;false;18.12.2026;2822797;1189062;;
 10061462;Plaschens;7028 St. Peter;3921;Arosa;GR;Area;real;false;23.07.2024;2767556;1188656;;
 10210440;Sunnaheim;7428 Tschappina;3669;Tschappina;GR;Area;real;true;12.11.2025;2748657.405;1172475.294;;
 10026358;Plazza Gronda;7545 Guarda;3762;Scuol;GR;Area;real;false;23.07.2024;2807183;1184041;;
@@ -172309,6 +172310,7 @@
 10215753;Puozas;7115 Surcasti;3618;Lumnezia;GR;Area;real;true;12.11.2025;2732615.475;1173141.578;;
 10174934;Blackten-Vogelboden;7057 Langwies;3921;Arosa;GR;Area;real;false;23.07.2024;2775491;1190381;;
 10260871;Stettlialpa;7447 Avers;3681;Avers;GR;Area;real;true;11.06.2025;2756454.426;1145698.748;;
+10259600;Jerätschweg;7204 Untervaz;3946;Untervaz;GR;Area;real;true;18.12.2026;2758973.014;1201528.007;;
 10259797;Zurtail;7083 Lantsch/Lenz;3513;Lantsch/Lenz;GR;Area;real;true;11.06.2025;2763938.196;1172007.27;;
 10123715;Alp Tamil;7416 Almens;3673;Domleschg;GR;Area;real;true;12.11.2025;2756423.409;1178968.061;;
 10174672;Garvleina;7147 Vignogn;3618;Lumnezia;GR;Area;real;true;11.06.2025;2731707.583;1173761.449;;
@@ -172500,7 +172502,7 @@
 10253061;Leiteborcard;1665 Estavannens;2162;Bas-Intyamon;FR;Area;real;true;12.11.2025;2575852.296;1157750.13;;
 10255830;La Cerniaula;1669 Les Sciernes-d'Albeuve;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2569360.33;1150381.883;;
 10024117;Les Troncs;1628 Vuadens;2160;Vuadens;FR;Area;real;true;14.11.2025;2565314;1162390;;
-10253716;La Campagne;1742 Autigny;2173;Autigny;FR;Area;real;true;12.11.2025;2567823;1177741;;
+10253716;La Campagne;1742 Autigny;2173;Autigny;FR;Area;real;true;12.11.2025;2567825.051;1177819.833;;
 10050597;Jordanna des Joncs;1619 Les Paccots;2325;Châtel-Saint-Denis;FR;Area;real;true;12.11.2025;2561990;1151189;;
 10253202;Prâ Puri;1684 Mézières FR;2087;Mézières (FR);FR;Area;real;true;11.06.2025;2560140.169;1169299.649;;
 10255875;Combe à la Loge;1669 Les Sciernes-d'Albeuve;2121;Haut-Intyamon;FR;Area;real;true;12.11.2025;2568707.694;1149530.669;;
@@ -177823,7 +177825,7 @@
 10180530;Sentmatthof;6247 Schötz;1143;Schötz;LU;Area;real;true;12.11.2025;2641897.674;1225256.479;;
 10166130;Ober Mistelegg;6162 Rengg;1002;Entlebuch;LU;Area;real;true;12.11.2025;2651195.289;1207884.02;;
 10120218;Hickernhüsli;6133 Hergiswil b. Willisau;1132;Hergiswil bei Willisau;LU;Area;real;true;12.11.2025;2637966.776;1215028.575;;
-10255028;Ärebolgentobel;6027 Römerswil LU;1039;Römerswil;LU;Area;real;true;12.11.2025;2661706;1225419;;
+10255028;Ärebolgentobel;6027 Römerswil LU;1039;Römerswil;LU;Area;real;true;12.11.2025;2661674.672;1225395.901;;
 10208448;Loikapelle;6173 Flühli LU;1004;Flühli;LU;Area;real;true;12.11.2025;2643994.052;1195033.021;;
 10082274;Gernetalp;6156 Luthern;1135;Luthern;LU;Area;real;true;12.11.2025;2635391.645;1212747.206;;
 10068920;Eichiberg;6354 Vitznau;1068;Vitznau;LU;Area;real;true;12.11.2025;2679580.146;1209137.165;;
@@ -184462,7 +184464,7 @@
 10248136;Zingel;8751 Urnerboden;1218;Spiringen;UR;Area;real;true;12.11.2025;2711214.565;1195474.458;;
 10159612;Rämseli;6468 Attinghausen;1203;Attinghausen;UR;Area;real;true;12.11.2025;2688648.8;1189002.318;;
 10162027;Bergkapelle Biel;6463 Bürglen UR;1205;Bürglen (UR);UR;Area;real;true;12.11.2025;2696858.616;1194999.106;;
-10208794;Förstli;6465 Unterschächen;1219;Unterschächen;UR;Area;real;true;11.06.2025;2700986.731;1192005.921;;
+10208794;Förstli;6465 Unterschächen;1219;Unterschächen;UR;Area;real;true;11.06.2025;2700997.006;1191998.491;;
 10169435;Gurgeli;6466 Bauen;1214;Seedorf (UR);UR;Area;real;true;12.11.2025;2686811.244;1198446.154;;
 10158368;Belmité;6460 Altdorf UR;1201;Altdorf (UR);UR;Area;real;true;12.11.2025;2692516.032;1192716.679;;
 10081192;Oberst Wang;8751 Urnerboden;1218;Spiringen;UR;Area;real;true;12.11.2025;2710523.484;1193341.634;;
@@ -185349,7 +185351,7 @@
 10146179;Mettlenberg;6472 Erstfeld;1206;Erstfeld;UR;Area;real;true;12.11.2025;2688423.705;1185014.326;;
 10058546;Stäfeli;6390 Engelberg;1203;Attinghausen;UR;Area;real;true;12.11.2025;2680470.608;1183695.469;;
 10062606;Untere Egg;6461 Isenthal;1211;Isenthal;UR;Area;real;true;12.11.2025;2681229.064;1194950.729;;
-10259205;Horenfelli;6487 Göschenen;1208;Göschenen;UR;Area;real;true;28.11.2025;2682096.494;1169960.585;;
+10259205;Horenfelli;6487 Göschenen;1208;Göschenen;UR;Area;real;true;28.11.2025;2682104.44;1169911.189;;
 10067904;Ittigen;6465 Unterschächen;1219;Unterschächen;UR;Area;real;true;12.11.2025;2702449.542;1191625.932;;
 10014266;Sigmanig;6463 Bürglen UR;1205;Bürglen (UR);UR;Area;real;true;12.11.2025;2695005.128;1192718.628;;
 10112658;Boden;6468 Attinghausen;1203;Attinghausen;UR;Area;real;true;12.11.2025;2690456.745;1189683.44;;
@@ -185713,7 +185715,7 @@
 10261367;Butzenstein;6469 Haldi b. Schattdorf;1213;Schattdorf;UR;Area;real;true;12.11.2025;2695604.459;1188244.973;;
 10252289;Läger Oberalp;6461 Isenthal;1211;Isenthal;UR;Area;real;true;12.11.2025;2678997.705;1192093.526;;
 10088117;Kulm;6468 Attinghausen;1203;Attinghausen;UR;Area;real;true;13.11.2025;2688255;1189062;;
-10259153;Blackenboden;6465 Unterschächen;1219;Unterschächen;UR;Place;real;false;28.11.2025;2705527;1190871;;
+10259153;Blackenboden;6465 Unterschächen;1219;Unterschächen;UR;Place;real;false;28.11.2025;2705527.96;1190873.398;;
 10014246;Hinteres Mättental;6463 Bürglen UR;1205;Bürglen (UR);UR;Area;real;true;12.11.2025;2696377.545;1195505.79;;
 10246628;Unter Axeli;6474 Amsteg, 6476 Intschi;1209;Gurtnellen;UR;Area;real;true;12.11.2025;2692907.422;1180706.916;;
 10143401;Felmis;6475 Bristen;1216;Silenen;UR;Area;real;true;12.11.2025;2697428.168;1179120.64;;
@@ -186191,7 +186193,7 @@
 10246649;Rosti;6482 Gurtnellen;1209;Gurtnellen;UR;Area;real;true;12.11.2025;2687397.355;1178265.273;;
 10243329;Ober Scharti;6461 Isenthal;1211;Isenthal;UR;Area;real;true;12.11.2025;2686137.052;1194918.233;;
 10195607;Baschiberg;6476 Intschi;1209;Gurtnellen;UR;Area;real;true;12.11.2025;2691941.716;1179836.344;;
-10205613;Lerche;6465 Unterschächen;1219;Unterschächen;UR;Area;real;true;11.06.2025;2700932.263;1192029.652;;
+10205613;Lerche;6465 Unterschächen;1219;Unterschächen;UR;Area;real;true;11.06.2025;2700922.239;1192017.611;;
 10259230;Chinzertal;6436 Muotathal;1205;Bürglen (UR);UR;Area;real;true;12.11.2025;2699359.755;1196448.488;;
 10259206;Schwändiwald;6487 Göschenen;1208;Göschenen;UR;Area;real;true;12.11.2025;2685214.332;1169390.694;;
 10062571;Giegen;6463 Bürglen UR;1205;Bürglen (UR);UR;Area;real;true;12.11.2025;2696294.014;1194539.519;;
@@ -186816,7 +186818,7 @@
 10014932;Unterer Graben;6463 Bürglen UR;1205;Bürglen (UR);UR;Area;real;true;12.11.2025;2696112.519;1192755.547;;
 10199523;Pfaffen;6461 Isenthal;1211;Isenthal;UR;Area;real;true;12.11.2025;2679123.284;1194704.384;;
 10014905;Ruberli;6468 Attinghausen;1203;Attinghausen;UR;Area;real;true;12.11.2025;2689654.092;1189659.621;;
-10019874;Regliberg;6487 Göschenen;1208;Göschenen;UR;Area;real;true;21.11.2025;2685960.5;1169444.528;;
+10019874;Regliberg;6487 Göschenen;1208;Göschenen;UR;Area;real;true;21.11.2025;2685884;1169454;;
 10014262;Schindleren;6463 Bürglen UR;1205;Bürglen (UR);UR;Area;real;true;12.11.2025;2695921.392;1194985.661;;
 10255969;Eggeli;6454 Flüelen;1207;Flüelen;UR;Place;real;true;12.11.2025;2691989.577;1196114.255;;
 10259203;Börtlistafel;6487 Göschenen;1208;Göschenen;UR;Area;real;true;12.11.2025;2684424.58;1167502.48;;
@@ -217313,7 +217315,7 @@
 10257523;Geberts Schwand;6388 Grafenort;1511;Wolfenschiessen;NW;Area;real;true;12.11.2025;2670748.304;1193321.574;;
 10151062;Sportanlage Eichli;6370 Stans;1509;Stans;NW;Area;real;true;12.11.2025;2670546.488;1202272.166;;
 10090438;Schürmatt;6387 Oberrickenbach;1511;Wolfenschiessen;NW;Area;real;true;12.11.2025;2674021.925;1193766.548;;
-10196333;Alte Gummenbahn;6383 Wiesenberg;1503;Dallenwil;NW;Area;real;true;24.11.2025;2669985;1195975;;
+10196333;Alte Gummenbahn;6383 Wiesenberg;1503;Dallenwil;NW;Area;real;true;24.11.2025;2669986.336;1195964.156;;
 10187840;Unterfell;6387 Oberrickenbach;1511;Wolfenschiessen;NW;Area;real;true;12.11.2025;2674789.526;1192949.553;;
 10021120;Sprengi;6375 Beckenried;1501;Beckenried;NW;Area;real;true;12.11.2025;2677528.011;1201826.483;;
 10104002;Honegg;6373 Ennetbürgen;1505;Ennetbürgen;NW;Area;real;true;12.11.2025;2673363.736;1205310.253;;
@@ -220207,7 +220209,7 @@
 10154632;Rebgebiet-Berg;4464 Maisprach;2853;Maisprach;BL;Area;real;true;12.11.2025;2630717.811;1264125.214;;
 10141156;Firmachrain;4451 Wintersingen;2866;Wintersingen;BL;Area;real;true;12.11.2025;2629941.496;1259876.072;;
 10161698;Hauberg;4438 Langenbruck;2888;Langenbruck;BL;Area;real;true;12.11.2025;2622302.234;1245467.054;;
-10245023;Unter der Ringelfluh;4467 Rothenfluh;2858;Rothenfluh;BL;Area;real;true;12.11.2025;2636455;1257089;;
+10245023;Unter der Ringelfluh;4467 Rothenfluh;2858;Rothenfluh;BL;Area;real;true;12.11.2025;2636450.773;1257089.761;;
 10168486;Birch;4434 Hölstein;2886;Hölstein;BL;Area;real;true;12.11.2025;2626321.692;1252451.521;;
 10141430;Bad;4467 Rothenfluh;2858;Rothenfluh;BL;Area;real;true;12.11.2025;2637103.212;1257447.426;;
 10161717;Vorder Dürstel;4438 Langenbruck;2888;Langenbruck;BL;Area;real;true;12.11.2025;2625502.549;1244729.388;;
@@ -221689,7 +221691,7 @@
 10018273;Zelgli;8425 Oberembrach;65;Oberembrach;ZH;Area;real;true;12.11.2025;2689401.92;1260476.73;;
 10164825;Cholgrueb;8442 Hettlingen;221;Hettlingen;ZH;Area;real;true;12.11.2025;2694336.644;1267280.854;;
 10065094;Chlausacher;8307 Ottikon b. Kemptthal;296;Illnau-Effretikon;ZH;Area;real;true;12.11.2025;2696894.506;1255683.482;;
-10150180;Wolau;8416 Flaach;28;Flaach;ZH;Area;real;true;12.11.2025;2688894.024;1272366.935;;
+10150180;Wolau;8416 Flaach;28;Flaach;ZH;Area;real;true;12.11.2025;2688894.025;1272366.935;;
 10248909;Rastplatz Baltenswil-Süd;8303 Bassersdorf;52;Bassersdorf;ZH;Area;real;true;12.11.2025;2691730.646;1253173.22;;
 10074702;Vorderuttenberg;8934 Knonau;7;Knonau;ZH;Area;real;true;12.11.2025;2676775.435;1231860.77;;
 10175267;Neumatt;8824 Schönenberg ZH;293;Wädenswil;ZH;Area;real;true;12.11.2025;2690192.229;1227144.922;;
